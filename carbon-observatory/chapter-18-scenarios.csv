@@ -1,0 +1,6 @@
+﻿Scenario,CAPEX lakh INR,OPEX lakh/yr,Other income lakh/yr,Gross tCO2e/yr,INR/unit,Retained %,First receipt year,Evidence status
+Forest aggregation,100,12,2,12000,500,70,3,Illustrative assumptions
+Coastal restoration,150,18,0,8000,700,65,4,Illustrative assumptions
+Farm aggregation,50,15,5,10000,450,75,2,Illustrative assumptions
+Industrial retrofit,200,20,55,15000,600,90,2,Illustrative assumptions
+Municipal methane,120,18,25,18000,500,85,2,Illustrative assumptions
