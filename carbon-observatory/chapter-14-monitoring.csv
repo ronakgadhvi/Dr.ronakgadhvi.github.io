@@ -1,0 +1,18 @@
+﻿indicator,unit,status
+Extent,ha,Proposed monitoring framework
+Species richness,count,Proposed monitoring framework
+Vegetation cover,%,Proposed monitoring framework
+Above-ground biomass,t dry matter/ha,Proposed monitoring framework
+Root biomass,t dry matter/ha,Proposed monitoring framework
+SOC,t C/ha by depth,Proposed monitoring framework
+Bulk density,g/cm3,Proposed monitoring framework
+Sediment carbon,t C/ha by depth,Proposed monitoring framework
+Electrical conductivity,dS/m,Proposed monitoring framework
+pH,pH,Proposed monitoring framework
+Dissolved oxygen,mg/L,Proposed monitoring framework
+Hydroperiod,days,Proposed monitoring framework
+Methane flux,kg/ha/year,Proposed monitoring framework
+Nitrous oxide flux,kg/ha/year,Proposed monitoring framework
+Grazing pressure,animal-days/ha,Proposed monitoring framework
+Invasive cover,%,Proposed monitoring framework
+Livelihoods,documented indicators,Proposed monitoring framework

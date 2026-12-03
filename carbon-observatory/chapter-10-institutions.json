@@ -1,0 +1,818 @@
+[
+  {
+    "name": "UNFCCC",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "International climate agreements and Article 6",
+    "website": "https://unfccc.int/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IPCC",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Scientific assessment and inventory guidance",
+    "website": "https://ipcc.ch/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "UNCCD",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Land degradation governance",
+    "website": "https://unccd.int/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "FAO",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Agriculture and forestry guidance",
+    "website": "https://fao.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "UNEP",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Environmental cooperation",
+    "website": "https://unep.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "UNDP",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Development support",
+    "website": "https://undp.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IUCN",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Conservation guidance",
+    "website": "https://iucn.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GIZ",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Technical cooperation",
+    "website": "https://giz.de/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ICIMOD",
+    "jurisdiction": "International",
+    "category": "Climate governance",
+    "role": "Regional ecosystem research",
+    "website": "https://icimod.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Ministry of Power",
+    "jurisdiction": "National",
+    "category": "Statutory market",
+    "role": "Scheme policy",
+    "website": "https://powermin.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "MoEFCC",
+    "jurisdiction": "National",
+    "category": "Statutory market",
+    "role": "Environmental regulation and notified targets",
+    "website": "https://moef.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "BEE",
+    "jurisdiction": "National",
+    "category": "Statutory market",
+    "role": "CCTS administration and eligible issuance",
+    "website": "https://beeindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GRID-INDIA",
+    "jurisdiction": "National",
+    "category": "Statutory market",
+    "role": "Registry operation",
+    "website": "https://grid-india.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CERC",
+    "jurisdiction": "National",
+    "category": "Statutory market",
+    "role": "Trading regulation",
+    "website": "https://cercind.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "MNRE",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Renewable energy",
+    "website": "https://mnre.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Agriculture Ministry",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Agricultural programmes",
+    "website": "https://agriwelfare.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Ministry of Rural Development",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Rural assets",
+    "website": "https://rural.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Ministry of Tribal Affairs",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Forest rights and tribal development",
+    "website": "https://tribal.nic.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Ministry of Panchayati Raj",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Local governance",
+    "website": "https://panchayat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "NITI Aayog",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Policy research",
+    "website": "https://niti.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CPCB",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Pollution regulation",
+    "website": "https://cpcb.nic.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CEA",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Electricity data",
+    "website": "https://cea.nic.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "National Biodiversity Authority",
+    "jurisdiction": "National",
+    "category": "Supporting government",
+    "role": "Biodiversity governance",
+    "website": "https://nbaindia.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Climate Change Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Climate coordination",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Forest Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Forest administration",
+    "website": "https://forests.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Revenue Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Land tenure and allocation",
+    "website": "https://revenuedepartment.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Energy and Petrochemicals Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Energy policy",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Agriculture and Cooperation Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Farm programmes",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Industries and Mines Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Industrial policy",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Tribal Development Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Tribal development",
+    "website": "https://tribal.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Rural Development Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Rural assets",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Water Resources Department",
+    "jurisdiction": "Gujarat",
+    "category": "State governance",
+    "role": "Water infrastructure",
+    "website": "https://gujaratindia.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GEDA",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Energy conservation",
+    "website": "https://geda.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GPCB",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Pollution regulation",
+    "website": "https://gpcb.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GEC",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Ecological programmes",
+    "website": "https://gec.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GEER Foundation",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Ecological research",
+    "website": "https://geerfoundation.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GIDC",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Industrial infrastructure",
+    "website": "https://gidc.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GERC",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Electricity regulation",
+    "website": "https://gercin.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GUVNL",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Electricity coordination",
+    "website": "https://guvnl.com/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Gujarat Biodiversity Board",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Biodiversity governance",
+    "website": "https://gsbb.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Gujarat Maritime Board",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Port infrastructure",
+    "website": "https://gmbports.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GIDM",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Disaster risk research",
+    "website": "https://gidm.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GSDMA",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Disaster management",
+    "website": "https://gsdma.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GUJCOST",
+    "jurisdiction": "Gujarat",
+    "category": "State agencies",
+    "role": "Scientific outreach",
+    "website": "https://gujcost.gujarat.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "FSI",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Forest inventory",
+    "website": "https://fsi.nic.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ICFRE",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Forestry research",
+    "website": "https://icfre.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ICAR",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Agricultural research",
+    "website": "https://icar.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ISRO SAC",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Earth observation",
+    "website": "https://sac.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "BISAG-N",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Geospatial applications",
+    "website": "https://bisag-n.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "PRL",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Atmospheric science",
+    "website": "https://prl.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "NRSC",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Remote sensing",
+    "website": "https://nrsc.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CAZRI",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Dryland research",
+    "website": "https://cazri.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CSSRI",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Salinity research",
+    "website": "https://cssri.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CSMCRI",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Coastal research",
+    "website": "https://csmcri.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "NIO",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Marine science",
+    "website": "https://nio.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "NCSCM",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Coastal management",
+    "website": "https://ncscm.res.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "AFRI",
+    "jurisdiction": "National",
+    "category": "Science and MRV",
+    "role": "Dryland forestry",
+    "website": "https://afri.icfre.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Gujarat University",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Ecology",
+    "website": "https://gujaratuniversity.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "MS University of Baroda",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Ecology and social science",
+    "website": "https://msubaroda.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Anand Agricultural University",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Agriculture",
+    "website": "https://aau.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Junagadh Agricultural University",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Dryland agriculture",
+    "website": "https://jau.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Navsari Agricultural University",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Agroforestry",
+    "website": "https://nau.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "SDAU",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Arid agriculture",
+    "website": "https://sdau.edu.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IIT Gandhinagar",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Engineering",
+    "website": "https://iitgn.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IIM Ahmedabad",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Economics",
+    "website": "https://iima.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GNLU",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Environmental law",
+    "website": "https://gnlu.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "PDEU",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Energy",
+    "website": "https://pdpu.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CEPT University",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Urban planning",
+    "website": "https://cept.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Central University of Gujarat",
+    "jurisdiction": "Gujarat",
+    "category": "Academic",
+    "role": "Interdisciplinary research",
+    "website": "https://cug.ac.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "TERI",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Climate and energy research",
+    "website": "https://teriin.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CEE",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Environmental education",
+    "website": "https://ceeindia.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "FES",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Commons restoration",
+    "website": "https://fes.org.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "BAIF",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Agroforestry",
+    "website": "https://baif.org.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "AKRSP India",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Rural development",
+    "website": "https://akrspindia.org.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "WRI India",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Climate research",
+    "website": "https://wri-india.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CEEW",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Energy policy",
+    "website": "https://ceew.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CSTEP",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Technology policy",
+    "website": "https://cstep.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Development Alternatives",
+    "jurisdiction": "National",
+    "category": "Civil society and research",
+    "role": "Sustainable livelihoods",
+    "website": "https://devalt.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Verra",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "VCS programme",
+    "website": "https://verra.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Gold Standard",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Independent certification",
+    "website": "https://goldstandard.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ACR",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Crediting programme",
+    "website": "https://acrcarbon.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Climate Action Reserve",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Offset programme",
+    "website": "https://climateactionreserve.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Puro.earth",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Removal crediting",
+    "website": "https://puro.earth/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ICVCM",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Credit integrity guidance",
+    "website": "https://icvcm.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "VCMI",
+    "jurisdiction": "International",
+    "category": "Crediting programmes",
+    "role": "Claims guidance",
+    "website": "https://vcmintegrity.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "NABARD",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "Rural finance",
+    "website": "https://nabard.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "SIDBI",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "MSME finance",
+    "website": "https://sidbi.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IREDA",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "Renewable finance",
+    "website": "https://ireda.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "PFC",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "Energy finance",
+    "website": "https://pfcindia.com/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "REC",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "Infrastructure finance",
+    "website": "https://recindia.nic.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "SBI",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "Commercial finance",
+    "website": "https://sbi.co.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "IFSCA",
+    "jurisdiction": "National",
+    "category": "Finance",
+    "role": "International financial services regulation",
+    "website": "https://ifsca.gov.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "World Bank",
+    "jurisdiction": "International",
+    "category": "Finance",
+    "role": "Development finance",
+    "website": "https://worldbank.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GCF",
+    "jurisdiction": "International",
+    "category": "Finance",
+    "role": "Climate finance",
+    "website": "https://greenclimate.fund/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "GEF",
+    "jurisdiction": "International",
+    "category": "Finance",
+    "role": "Environmental finance",
+    "website": "https://thegef.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "ADB",
+    "jurisdiction": "International",
+    "category": "Finance",
+    "role": "Development finance",
+    "website": "https://adb.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "CII",
+    "jurisdiction": "National",
+    "category": "Industry associations",
+    "role": "Industry coordination",
+    "website": "https://cii.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "FICCI",
+    "jurisdiction": "National",
+    "category": "Industry associations",
+    "role": "Policy engagement",
+    "website": "https://ficci.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Indian Chemical Council",
+    "jurisdiction": "National",
+    "category": "Industry associations",
+    "role": "Chemical sector",
+    "website": "https://indianchemicalcouncil.com/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Cement Manufacturers Association",
+    "jurisdiction": "National",
+    "category": "Industry associations",
+    "role": "Cement sector",
+    "website": "https://cmaindia.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "Gujarat Chamber of Commerce and Industry",
+    "jurisdiction": "Gujarat",
+    "category": "Industry associations",
+    "role": "Business coordination",
+    "website": "https://gujaratchamber.org/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  },
+  {
+    "name": "SGCCI",
+    "jurisdiction": "Gujarat",
+    "category": "Industry associations",
+    "role": "Regional industry engagement",
+    "website": "https://sgcci.in/",
+    "verification": "Compiled from chapter draft; live link and mandate review pending"
+  }
+]
