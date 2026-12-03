@@ -1,0 +1,72 @@
+[
+  {
+    "activity": "Farm and agroforestry",
+    "lead": "Landowner, revenue office and agricultural extension",
+    "steps": [
+      "Verify title and tenure",
+      "Consult KVK or district agriculture office",
+      "Check methodology and contracts",
+      "Arrange independent assessment"
+    ]
+  },
+  {
+    "activity": "Gauchar restoration",
+    "lead": "Panchayat and competent revenue authority",
+    "steps": [
+      "Check vesting and grazing rights",
+      "Consult affected users and Gram Sabha as applicable",
+      "Obtain permissions",
+      "Assess ecology and entitlement"
+    ]
+  },
+  {
+    "activity": "Forest restoration",
+    "lead": "Forest authority and recognised rights holders",
+    "steps": [
+      "Check forest classification and FRA claims",
+      "Review public funding and additionality",
+      "Obtain permissions",
+      "Arrange monitoring"
+    ]
+  },
+  {
+    "activity": "Mangrove restoration",
+    "lead": "Land, forest and coastal authorities",
+    "steps": [
+      "Check operative CZMP and tenure",
+      "Assess fishing access and hydrology",
+      "Check methodology",
+      "Document entitlement"
+    ]
+  },
+  {
+    "activity": "Industrial mitigation",
+    "lead": "Facility and BEE for applicable CCTS matters",
+    "steps": [
+      "Check notified entity status",
+      "Review targets and MRV",
+      "Assess mitigation costs",
+      "Use eligible verifier and applicable trading procedures"
+    ]
+  },
+  {
+    "activity": "Climate finance",
+    "lead": "Project proponent and eligible finance institutions",
+    "steps": [
+      "Prepare feasibility",
+      "Check entitlement",
+      "Identify funding windows",
+      "Assess delivery risks"
+    ]
+  },
+  {
+    "activity": "Research",
+    "lead": "University or scientific institution",
+    "steps": [
+      "Define research question",
+      "Identify public datasets",
+      "Obtain field permissions",
+      "Document methods and limitations"
+    ]
+  }
+]
