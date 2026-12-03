@@ -1,0 +1,4 @@
+scenario,annual_credits_sold,price_INR,initial_cost_INR,annual_cost_INR,years,delay_years,discount_rate,NPV_INR,evidence
+Conservative,1500,500,5000000,500000,15,2,0.1,-4400133.02,Hypothetical
+Moderate,2500,1000,5000000,500000,15,2,0.1,5873316.04,Hypothetical
+Optimistic,4000,2000,5000000,500000,15,2,0.1,38161298.78,Hypothetical
