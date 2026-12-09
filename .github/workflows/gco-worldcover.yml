@@ -1,0 +1,22 @@
+name: GCO open land cover computation
+on:
+  pull_request:
+    paths:
+      - 'scripts/gco_worldcover_screen.py'
+      - '.github/workflows/gco-worldcover.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install rasterio shapely numpy pyproj
+      - run: curl --fail --location --retry 3 https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson -o /tmp/gj.geojson
+      - run: python scripts/gco_worldcover_screen.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: open-worldcover-screening
+          path: worldcover-screening.json
