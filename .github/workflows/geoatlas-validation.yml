@@ -39,16 +39,18 @@ jobs:
         run: |
           npm install --no-save playwright leaflet@1.9.4
           npx playwright install --with-deps chromium
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/atlas-http.log 2>&1 &
           node --input-type=module <<'JS'
           import {chromium} from 'playwright';
           import fs from 'node:fs';
           const browser=await chromium.launch({headless:true});
           const page=await browser.newPage();
+          page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+          page.on('console',m=>console.log('BROWSER',m.text()));
           await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
-          await page.route('**/chapter-07-projects.json',r=>r.fulfill({path:'carbon-observatory/chapter-07-projects.json',contentType:'application/json'}));
-          await page.goto('file://'+process.cwd()+'/carbon-observatory/open-geoatlas.html');
+          await page.goto('http://127.0.0.1:8765/carbon-observatory/open-geoatlas.html');
           await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
           await page.selectOption('#district',{index:1});
           await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
