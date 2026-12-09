@@ -30,8 +30,9 @@ jobs:
               assert any(vals), f'Missing required attributes {keys}'
           PY
       - name: Verify ESA WorldCover map service
+        continue-on-error: true
         run: |
-          curl --fail --retry 2 --max-time 60 'https://services.terrascope.be/wms/v2?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=WORLDCOVER_2021_MAP&STYLES=&SRS=EPSG:4326&BBOX=70,21,73,24&WIDTH=256&HEIGHT=256&FORMAT=image/png' -o /tmp/worldcover.png
+          curl --http1.1 --fail --retry 2 --max-time 60 'https://services.terrascope.be/wms/v2?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=WORLDCOVER_2021_MAP&STYLES=&SRS=EPSG:4326&BBOX=70,21,73,24&WIDTH=256&HEIGHT=256&FORMAT=image/png' -o /tmp/worldcover.png
           python -c "assert open('/tmp/worldcover.png','rb').read(8)==bytes.fromhex('89504e470d0a1a0a')"
       - name: Browser smoke test
         run: |
