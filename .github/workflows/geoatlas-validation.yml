@@ -8,6 +8,9 @@ on:
       - 'carbon-observatory/open-cover.js'
       - 'carbon-observatory/worldcover-screening.json'
       - 'carbon-observatory/census-crosswalk.js'
+      - 'carbon-observatory/local-demographics.js'
+      - 'carbon-observatory/census-screening.json'
+      - 'carbon-observatory/pdd-readiness.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
 permissions:
@@ -76,6 +79,13 @@ jobs:
             await page.getByText(/1 of 1 selected polygons matched/).waitFor({timeout:30000});
           }
           await page.getByRole('heading',{name:'Land-cover statistics'}).waitFor();
+          await page.getByRole('heading',{name:'Carbon project development and PDD readiness'}).waitFor();
+          await page.getByRole('heading',{name:'Official Census 2011 demographics'}).waitFor();
+          await page.getByText(/distinct Census village records matched across 1 selected/).waitFor({timeout:60000});
+          const download=page.waitForEvent('download');
+          await page.getByRole('button',{name:'Export preliminary PDD evidence checklist'}).click();
+          const file=await download;
+          if(!file.suggestedFilename().includes('PDD'))throw Error('PDD export failed');
           await page.getByRole('heading',{name:'Census demographic baseline — 2011'}).waitFor();
           await page.locator('#scenarioArea').fill('10');
           await page.locator('#scenarioRate').fill('2');
