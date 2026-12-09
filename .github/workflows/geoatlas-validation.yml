@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
+      - 'carbon-observatory/district-evidence.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
 permissions:
@@ -46,11 +47,18 @@ jobs:
           await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
+          await page.route('**/chapter-07-projects.json',r=>r.fulfill({path:'carbon-observatory/chapter-07-projects.json',contentType:'application/json'}));
           await page.goto('file://'+process.cwd()+'/carbon-observatory/open-geoatlas.html');
           await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
           await page.selectOption('#district',{index:1});
           await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
           await page.selectOption('#taluka',{index:1});
+          await page.waitForFunction(()=>document.querySelector('#village').options.length>1);
+          await page.selectOption('#village',{index:1});
+          await page.waitForFunction(()=>document.querySelector('#detail').textContent.includes('Census 2001 code:'));
+          await page.selectOption('#researchDistrict','Sabarkantha');
+          await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
+          await page.screenshot({path:'geoatlas-village-preview.png'});
           await page.click('#reset');
           await page.screenshot({path:'geoatlas-preview.png'});
           await browser.close();
@@ -58,4 +66,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: geoatlas-browser-preview
-          path: geoatlas-preview.png
+          path: |
+            geoatlas-preview.png
+            geoatlas-village-preview.png
