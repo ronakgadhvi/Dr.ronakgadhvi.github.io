@@ -4,6 +4,8 @@ on:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/district-evidence.js'
+      - 'carbon-observatory/local-research.js'
+      - 'carbon-observatory/census-crosswalk.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
 permissions:
@@ -45,7 +47,8 @@ jobs:
           import fs from 'node:fs';
           const browser=await chromium.launch({headless:true});
           const page=await browser.newPage();
-          page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+          const errors=[];
+          page.on('pageerror',e=>{errors.push(e.message);console.log('PAGE ERROR',e.message)});
           page.on('console',m=>console.log('BROWSER',m.text()));
           await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
@@ -60,6 +63,13 @@ jobs:
           await page.waitForFunction(()=>document.querySelector('#detail').textContent.includes('Census 2001 code:'));
           await page.selectOption('#researchDistrict','Sabarkantha');
           await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
+          await page.getByRole('heading',{name:'Government support screening'}).waitFor();
+          await page.getByRole('heading',{name:'Land-cover statistics'}).waitFor();
+          await page.getByRole('heading',{name:'Census demographic baseline — 2011'}).waitFor();
+          await page.locator('#scenarioArea').fill('10');
+          await page.locator('#scenarioRate').fill('2');
+          if(!(await page.locator('#scenarioResult').textContent()).includes('20 tCO'))throw Error('Scenario calculation failed');
+          if(errors.length)throw Error(errors.join('; '));
           await page.screenshot({path:'geoatlas-village-preview.png'});
           await page.click('#reset');
           await page.screenshot({path:'geoatlas-preview.png'});
