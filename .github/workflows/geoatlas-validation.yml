@@ -93,6 +93,8 @@ jobs:
           await page.getByRole('button',{name:'Export preliminary PDD evidence checklist'}).click();
           const file=await download;
           if(!file.suggestedFilename().includes('PDD'))throw Error('PDD export failed');
+          const report=fs.readFileSync(await file.path(),'utf8');
+          for(const token of ['Source register:','https://verra.org/','Exported UTC:','Not a validated PDD']) if(!report.includes(token))throw Error('PDD export missing '+token);
           await page.getByRole('heading',{name:'Census demographic baseline — 2011'}).waitFor();
           await page.locator('#scenarioArea').fill('10');
           await page.locator('#scenarioRate').fill('2');
