@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
+      - 'carbon-observatory/district-evidence.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
 permissions:
@@ -29,23 +30,37 @@ jobs:
               print(keys,'populated:',sum(v is not None for v in vals),'unique:',len(set(map(str,vals))))
               assert any(vals), f'Missing required attributes {keys}'
           PY
+      - name: Verify ESA WorldCover map service
+        continue-on-error: true
+        run: |
+          curl --http1.1 --fail --retry 2 --max-time 60 'https://services.terrascope.be/wms/v2?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=WORLDCOVER_2021_MAP&STYLES=&SRS=EPSG:4326&BBOX=70,21,73,24&WIDTH=256&HEIGHT=256&FORMAT=image/png' -o /tmp/worldcover.png
+          python -c "assert open('/tmp/worldcover.png','rb').read(8)==bytes.fromhex('89504e470d0a1a0a')"
       - name: Browser smoke test
         run: |
           npm install --no-save playwright leaflet@1.9.4
           npx playwright install --with-deps chromium
+          python -m http.server 8765 --bind 127.0.0.1 >/tmp/atlas-http.log 2>&1 &
           node --input-type=module <<'JS'
           import {chromium} from 'playwright';
           import fs from 'node:fs';
           const browser=await chromium.launch({headless:true});
           const page=await browser.newPage();
+          page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+          page.on('console',m=>console.log('BROWSER',m.text()));
           await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
-          await page.goto('file://'+process.cwd()+'/carbon-observatory/open-geoatlas.html');
+          await page.goto('http://127.0.0.1:8765/carbon-observatory/open-geoatlas.html');
           await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
           await page.selectOption('#district',{index:1});
           await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
           await page.selectOption('#taluka',{index:1});
+          await page.waitForFunction(()=>document.querySelector('#village').options.length>1);
+          await page.selectOption('#village',{index:1});
+          await page.waitForFunction(()=>document.querySelector('#detail').textContent.includes('Census 2001 code:'));
+          await page.selectOption('#researchDistrict','Sabarkantha');
+          await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
+          await page.screenshot({path:'geoatlas-village-preview.png'});
           await page.click('#reset');
           await page.screenshot({path:'geoatlas-preview.png'});
           await browser.close();
@@ -53,4 +68,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: geoatlas-browser-preview
-          path: geoatlas-preview.png
+          path: |
+            geoatlas-preview.png
+            geoatlas-village-preview.png
