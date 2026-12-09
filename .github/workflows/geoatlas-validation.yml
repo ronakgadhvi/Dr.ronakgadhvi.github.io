@@ -12,6 +12,7 @@ on:
       - 'carbon-observatory/census-screening.json'
       - 'carbon-observatory/pdd-readiness.js'
       - 'carbon-observatory/farm-baseline.js'
+      - 'carbon-observatory/funding-convergence.js'
       - 'carbon-observatory/forest-baseline.js'
       - 'carbon-observatory/stakeholder-directory.js'
       - '.github/workflows/geoatlas-validation.yml'
@@ -86,6 +87,8 @@ jobs:
           await page.getByRole('heading',{name:'Official Census 2011 demographics'}).waitFor();
           await page.getByText(/distinct Census village records matched across 1 selected/).waitFor({timeout:60000});
           for(const name of ['Women operational holders — Agriculture Census 2015–16','FSI district forest cover — 2023','Recorded forest area — Gujarat, ISFR 2023','District stakeholder consultation directory','State land-use baseline — 2021–22']) await page.getByRole('heading',{name,exact:true}).waitFor();
+          await page.getByRole('heading',{name:'Funding convergence and project economics',exact:true}).waitFor();
+          await page.getByRole('heading',{name:'Gujarat CAMPA historical finance — statewide, INR crore',exact:true}).waitFor();
           const download=page.waitForEvent('download');
           await page.getByRole('button',{name:'Export preliminary PDD evidence checklist'}).click();
           const file=await download;
