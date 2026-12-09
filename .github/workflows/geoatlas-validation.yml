@@ -4,6 +4,10 @@ on:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/district-evidence.js'
+      - 'carbon-observatory/local-research.js'
+      - 'carbon-observatory/open-cover.js'
+      - 'carbon-observatory/worldcover-screening.json'
+      - 'carbon-observatory/census-crosswalk.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
 permissions:
@@ -45,13 +49,20 @@ jobs:
           import fs from 'node:fs';
           const browser=await chromium.launch({headless:true});
           const page=await browser.newPage();
-          page.on('pageerror',e=>console.log('PAGE ERROR',e.message));
+          const errors=[];
+          page.on('pageerror',e=>{errors.push(e.message);console.log('PAGE ERROR',e.message)});
           page.on('console',m=>console.log('BROWSER',m.text()));
           await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
           await page.goto('http://127.0.0.1:8765/carbon-observatory/open-geoatlas.html');
           await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
+          const districtOptions=await page.locator('#district option').evaluateAll(es=>es.map(e=>e.value));
+          const sabar=districtOptions.find(v=>v.toLowerCase().replace(/[^a-z]/g,'')==='sabarkantha');
+          if(!sabar)throw Error('Sabarkantha historical district missing');
+          await page.selectOption('#district',sabar);
+          await page.getByText(/Historical district reference: Sabarkantha/).waitFor();
+          if(!(await page.getByText(/Historical district reference: Sabarkantha/).textContent()).includes('24,28,589'))throw Error('Historical district population mismatch');
           await page.selectOption('#district',{index:1});
           await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
           await page.selectOption('#taluka',{index:1});
@@ -60,6 +71,16 @@ jobs:
           await page.waitForFunction(()=>document.querySelector('#detail').textContent.includes('Census 2001 code:'));
           await page.selectOption('#researchDistrict','Sabarkantha');
           await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
+          await page.getByRole('heading',{name:'Government support screening'}).waitFor();
+          if(fs.existsSync('carbon-observatory/worldcover-screening.json')){
+            await page.getByText(/1 of 1 selected polygons matched/).waitFor({timeout:30000});
+          }
+          await page.getByRole('heading',{name:'Land-cover statistics'}).waitFor();
+          await page.getByRole('heading',{name:'Census demographic baseline — 2011'}).waitFor();
+          await page.locator('#scenarioArea').fill('10');
+          await page.locator('#scenarioRate').fill('2');
+          if(!(await page.locator('#scenarioResult').textContent()).includes('20 tCO'))throw Error('Scenario calculation failed');
+          if(errors.length)throw Error(errors.join('; '));
           await page.screenshot({path:'geoatlas-village-preview.png'});
           await page.click('#reset');
           await page.screenshot({path:'geoatlas-preview.png'});
