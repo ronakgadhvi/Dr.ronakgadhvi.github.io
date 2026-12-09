@@ -55,6 +55,12 @@ jobs:
           await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
           await page.goto('http://127.0.0.1:8765/carbon-observatory/open-geoatlas.html');
           await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
+          const districtOptions=await page.locator('#district option').evaluateAll(es=>es.map(e=>e.value));
+          const sabar=districtOptions.find(v=>v.toLowerCase().replace(/[^a-z]/g,'')==='sabarkantha');
+          if(!sabar)throw Error('Sabarkantha historical district missing');
+          await page.selectOption('#district',sabar);
+          await page.getByText(/Historical district reference: Sabarkantha/).waitFor();
+          if(!(await page.getByText(/Historical district reference: Sabarkantha/).textContent()).includes('24,28,589'))throw Error('Historical district population mismatch');
           await page.selectOption('#district',{index:1});
           await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
           await page.selectOption('#taluka',{index:1});
