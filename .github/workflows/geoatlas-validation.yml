@@ -68,6 +68,12 @@ jobs:
           const sabar=districtOptions.find(v=>v.toLowerCase().replace(/[^a-z]/g,'')==='sabarkantha');
           if(!sabar)throw Error('Sabarkantha historical district missing');
           await page.selectOption('#district',sabar);
+          if(await page.locator('#coastalSwitch').isVisible())throw Error('Inland coastal controls visible');
+          const coastal=districtOptions.find(v=>v.toLowerCase().replace(/[^a-z]/g,'')==='bhavnagar');
+          if(!coastal)throw Error('Bhavnagar missing');
+          await page.selectOption('#district',coastal);
+          if(!(await page.locator('#coastalPanel').isVisible()))throw Error('Coastal panel missing');
+          await page.selectOption('#district',sabar);
           await page.getByText(/Historical district reference: Sabarkantha/).waitFor();
           if(!(await page.getByText(/Historical district reference: Sabarkantha/).textContent()).includes('24,28,589'))throw Error('Historical district population mismatch');
           await page.selectOption('#district',{index:1});
@@ -89,6 +95,7 @@ jobs:
             await page.getByText(/1 of 1 selected polygons matched/).waitFor({timeout:30000});
           }
           await page.getByRole('heading',{name:'Land-cover statistics'}).waitFor();
+          await page.getByRole('heading',{name:'Location-specific carbon opportunity screening'}).waitFor();
           await page.getByRole('heading',{name:'Carbon project development and PDD readiness'}).waitFor();
           await page.getByRole('heading',{name:'Official Census 2011 demographics'}).waitFor();
           await page.getByText(/distinct Census village records matched across 1 selected/).waitFor({timeout:60000});
