@@ -76,6 +76,12 @@ jobs:
           await page.waitForFunction(()=>document.querySelector('#village').options.length>1);
           await page.selectOption('#village',{index:1});
           await page.waitForFunction(()=>document.querySelector('#detail').textContent.includes('Census 2001 code:'));
+          if(!(await page.locator('#status').textContent()).includes('selected village only'))throw Error('Village isolation failed');
+          await page.locator('#boundaryToggle').uncheck();
+          await page.locator('#boundaryToggle').check();
+          await page.locator('#satToggle').uncheck();
+          if(await page.locator('#cover').isChecked())throw Error('Layer controls out of sync');
+          await page.locator('#satToggle').check();
           await page.selectOption('#researchDistrict','Sabarkantha');
           await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
           await page.getByRole('heading',{name:'Government support screening'}).waitFor();
