@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/gco_census_acquire.py'
+      - 'scripts/gco_census_extract.py'
       - '.github/workflows/gco-census.yml'
   workflow_dispatch:
 permissions:
@@ -15,6 +16,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: pip install requests beautifulsoup4 openpyxl
       - run: python scripts/gco_census_acquire.py
+      - run: python scripts/gco_census_extract.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validated-census-screening
+          path: census-screening.json
       - uses: actions/upload-artifact@v4
         with:
           name: official-census-input
