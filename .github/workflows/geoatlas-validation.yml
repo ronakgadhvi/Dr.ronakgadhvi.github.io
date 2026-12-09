@@ -29,3 +29,28 @@ jobs:
               print(keys,'populated:',sum(v is not None for v in vals),'unique:',len(set(map(str,vals))))
               assert any(vals), f'Missing required attributes {keys}'
           PY
+      - name: Browser smoke test
+        run: |
+          npm install --no-save playwright leaflet@1.9.4
+          npx playwright install --with-deps chromium
+          node --input-type=module <<'JS'
+          import {chromium} from 'playwright';
+          import fs from 'node:fs';
+          const browser=await chromium.launch({headless:true});
+          const page=await browser.newPage();
+          await page.route('https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson',r=>r.fulfill({path:'/tmp/gj.geojson',contentType:'application/json'}));
+          await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.js',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.js',contentType:'application/javascript'}));
+          await page.route('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css',r=>r.fulfill({path:'node_modules/leaflet/dist/leaflet.css',contentType:'text/css'}));
+          await page.goto('file://'+process.cwd()+'/carbon-observatory/open-geoatlas.html');
+          await page.waitForFunction(()=>document.querySelector('#status').textContent.includes('source features displayed'),{},{timeout:120000});
+          await page.selectOption('#district',{index:1});
+          await page.waitForFunction(()=>document.querySelector('#taluka').options.length>1);
+          await page.selectOption('#taluka',{index:1});
+          await page.click('#reset');
+          await page.screenshot({path:'geoatlas-preview.png'});
+          await browser.close();
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: geoatlas-browser-preview
+          path: geoatlas-preview.png
