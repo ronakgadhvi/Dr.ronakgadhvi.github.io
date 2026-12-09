@@ -5,6 +5,8 @@ on:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/district-evidence.js'
       - 'carbon-observatory/local-research.js'
+      - 'carbon-observatory/open-cover.js'
+      - 'carbon-observatory/worldcover-screening.json'
       - 'carbon-observatory/census-crosswalk.js'
       - '.github/workflows/geoatlas-validation.yml'
   workflow_dispatch:
@@ -70,6 +72,9 @@ jobs:
           await page.selectOption('#researchDistrict','Sabarkantha');
           await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
           await page.getByRole('heading',{name:'Government support screening'}).waitFor();
+          if(fs.existsSync('carbon-observatory/worldcover-screening.json')){
+            await page.getByText(/1 of 1 selected polygons matched/).waitFor({timeout:30000});
+          }
           await page.getByRole('heading',{name:'Land-cover statistics'}).waitFor();
           await page.getByRole('heading',{name:'Census demographic baseline — 2011'}).waitFor();
           await page.locator('#scenarioArea').fill('10');
