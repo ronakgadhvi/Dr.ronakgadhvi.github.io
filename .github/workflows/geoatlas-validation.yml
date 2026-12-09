@@ -1,0 +1,31 @@
+name: Open GeoAtlas validation
+on:
+  pull_request:
+    paths:
+      - 'carbon-observatory/open-geoatlas.html'
+      - '.github/workflows/geoatlas-validation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download open source
+        run: curl --fail --location --retry 3 --max-time 180 https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson -o /tmp/gj.geojson
+      - name: Validate source schema
+        run: |
+          python - <<'PY'
+          import json, collections
+          d=json.load(open('/tmp/gj.geojson'))
+          rows=[f for f in d['features'] if (f.get('geometry') or {}).get('type') in ('Polygon','MultiPolygon')]
+          assert rows, 'No polygons'
+          print('Polygon features:',len(rows))
+          print('Attribute keys:',collections.Counter(k for f in rows for k in f.get('properties',{})))
+          for keys in [('DISTRICT',),('SUB_DIST','SUB_DISTRICT'),('NAME',)]:
+              vals=[next((f.get('properties',{}).get(k) for k in keys if f.get('properties',{}).get(k)),None) for f in rows]
+              print(keys,'populated:',sum(v is not None for v in vals),'unique:',len(set(map(str,vals))))
+              assert any(vals), f'Missing required attributes {keys}'
+          PY
