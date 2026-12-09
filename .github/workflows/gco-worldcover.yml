@@ -4,9 +4,12 @@ on:
     paths:
       - 'scripts/gco_worldcover_screen.py'
       - '.github/workflows/gco-worldcover.yml'
+  push:
+    branches: [gco-v4.4-local-decision-support]
+    paths: ['.github/workflows/gco-worldcover.yml']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
 jobs:
   compute:
     runs-on: ubuntu-latest
@@ -16,6 +19,16 @@ jobs:
       - run: pip install rasterio shapely numpy pyproj
       - run: curl --fail --location --retry 3 https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson -o /tmp/gj.geojson
       - run: python scripts/gco_worldcover_screen.py
+      - name: Validate and save open screening data to development branch
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        run: |
+          python -c "import json; d=json.load(open('worldcover-screening.json')); assert len(d['rows'])==18797; assert all(v>=0 for r in d['rows'] for v in r['classes'].values())"
+          cp worldcover-screening.json carbon-observatory/worldcover-screening.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add carbon-observatory/worldcover-screening.json
+          git diff --cached --quiet || git commit -m 'Generate open historical land-cover screening dataset'
+          git push origin HEAD:gco-v4.4-local-decision-support
       - uses: actions/upload-artifact@v4
         with:
           name: open-worldcover-screening
