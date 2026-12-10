@@ -1,0 +1,524 @@
+{
+  "taluka": {
+    "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/subdistricts/LGD_Subdistricts.parquet",
+    "sha256": "b3cf1812423c63644d59cc37c7bb291e90ceec49a00db6bdb71001c3b4bd4329",
+    "retrieved": "2026-12-10",
+    "source_rows": 252,
+    "skipped": 0,
+    "districts": [
+      {
+        "file": "taluka-438.geojson",
+        "name": "Ahmadabad",
+        "count": 10
+      },
+      {
+        "file": "taluka-439.geojson",
+        "name": "Amreli",
+        "count": 11
+      },
+      {
+        "file": "taluka-440.geojson",
+        "name": "Anand",
+        "count": 8
+      },
+      {
+        "file": "taluka-672.geojson",
+        "name": "Arvalli",
+        "count": 6
+      },
+      {
+        "file": "taluka-441.geojson",
+        "name": "Banas Kantha",
+        "count": 14
+      },
+      {
+        "file": "taluka-442.geojson",
+        "name": "Bharuch",
+        "count": 9
+      },
+      {
+        "file": "taluka-443.geojson",
+        "name": "Bhavnagar",
+        "count": 10
+      },
+      {
+        "file": "taluka-676.geojson",
+        "name": "Botad",
+        "count": 5
+      },
+      {
+        "file": "taluka-668.geojson",
+        "name": "Chhotaudepur",
+        "count": 6
+      },
+      {
+        "file": "taluka-444.geojson",
+        "name": "Dang",
+        "count": 4
+      },
+      {
+        "file": "taluka-674.geojson",
+        "name": "Devbhumi Dwarka",
+        "count": 4
+      },
+      {
+        "file": "taluka-445.geojson",
+        "name": "Dohad",
+        "count": 8
+      },
+      {
+        "file": "taluka-446.geojson",
+        "name": "Gandhinagar",
+        "count": 4
+      },
+      {
+        "file": "taluka-675.geojson",
+        "name": "Gir Somnath",
+        "count": 6
+      },
+      {
+        "file": "taluka-447.geojson",
+        "name": "Jamnagar",
+        "count": 6
+      },
+      {
+        "file": "taluka-448.geojson",
+        "name": "Junagadh",
+        "count": 10
+      },
+      {
+        "file": "taluka-449.geojson",
+        "name": "Kachchh",
+        "count": 11
+      },
+      {
+        "file": "taluka-450.geojson",
+        "name": "Kheda",
+        "count": 10
+      },
+      {
+        "file": "taluka-451.geojson",
+        "name": "Mahesana",
+        "count": 10
+      },
+      {
+        "file": "taluka-669.geojson",
+        "name": "Mahisagar",
+        "count": 6
+      },
+      {
+        "file": "taluka-673.geojson",
+        "name": "Morbi",
+        "count": 5
+      },
+      {
+        "file": "taluka-452.geojson",
+        "name": "Narmada",
+        "count": 5
+      },
+      {
+        "file": "taluka-453.geojson",
+        "name": "Navsari",
+        "count": 6
+      },
+      {
+        "file": "taluka-454.geojson",
+        "name": "Panch Mahals",
+        "count": 7
+      },
+      {
+        "file": "taluka-455.geojson",
+        "name": "Patan",
+        "count": 9
+      },
+      {
+        "file": "taluka-456.geojson",
+        "name": "Porbandar",
+        "count": 3
+      },
+      {
+        "file": "taluka-457.geojson",
+        "name": "Rajkot",
+        "count": 12
+      },
+      {
+        "file": "taluka-458.geojson",
+        "name": "Sabar Kantha",
+        "count": 8
+      },
+      {
+        "file": "taluka-459.geojson",
+        "name": "Surat",
+        "count": 10
+      },
+      {
+        "file": "taluka-460.geojson",
+        "name": "Surendranagar",
+        "count": 10
+      },
+      {
+        "file": "taluka-641.geojson",
+        "name": "Tapi",
+        "count": 5
+      },
+      {
+        "file": "taluka-461.geojson",
+        "name": "Vadodara",
+        "count": 8
+      },
+      {
+        "file": "taluka-462.geojson",
+        "name": "Valsad",
+        "count": 6
+      }
+    ]
+  },
+  "village": {
+    "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/villages/LGD_Villages.parquet",
+    "sha256": "a63d22fb5de46e9e08b60fa4270072352550b9ca1fe2a63a283ef0f362edcaa4",
+    "retrieved": "2026-12-10",
+    "source_rows": 18763,
+    "skipped": 0,
+    "districts": [
+      {
+        "file": "village-438.geojson",
+        "name": "Ahmadabad",
+        "count": 558
+      },
+      {
+        "file": "village-439.geojson",
+        "name": "Amreli",
+        "count": 617
+      },
+      {
+        "file": "village-440.geojson",
+        "name": "Anand",
+        "count": 360
+      },
+      {
+        "file": "village-672.geojson",
+        "name": "Arvalli",
+        "count": 714
+      },
+      {
+        "file": "village-441.geojson",
+        "name": "Banas Kantha",
+        "count": 1234
+      },
+      {
+        "file": "village-442.geojson",
+        "name": "Bharuch",
+        "count": 677
+      },
+      {
+        "file": "village-443.geojson",
+        "name": "Bhavnagar",
+        "count": 699
+      },
+      {
+        "file": "village-676.geojson",
+        "name": "Botad",
+        "count": 190
+      },
+      {
+        "file": "village-668.geojson",
+        "name": "Chhotaudepur",
+        "count": 898
+      },
+      {
+        "file": "village-444.geojson",
+        "name": "Dang",
+        "count": 311
+      },
+      {
+        "file": "village-674.geojson",
+        "name": "Devbhumi Dwarka",
+        "count": 261
+      },
+      {
+        "file": "village-445.geojson",
+        "name": "Dohad",
+        "count": 698
+      },
+      {
+        "file": "village-446.geojson",
+        "name": "Gandhinagar",
+        "count": 292
+      },
+      {
+        "file": "village-675.geojson",
+        "name": "Gir Somnath",
+        "count": 348
+      },
+      {
+        "file": "village-447.geojson",
+        "name": "Jamnagar",
+        "count": 429
+      },
+      {
+        "file": "village-448.geojson",
+        "name": "Junagadh",
+        "count": 536
+      },
+      {
+        "file": "village-449.geojson",
+        "name": "Kachchh",
+        "count": 908
+      },
+      {
+        "file": "village-450.geojson",
+        "name": "Kheda",
+        "count": 546
+      },
+      {
+        "file": "village-451.geojson",
+        "name": "Mahesana",
+        "count": 622
+      },
+      {
+        "file": "village-669.geojson",
+        "name": "Mahisagar",
+        "count": 727
+      },
+      {
+        "file": "village-673.geojson",
+        "name": "Morbi",
+        "count": 342
+      },
+      {
+        "file": "village-452.geojson",
+        "name": "Narmada",
+        "count": 673
+      },
+      {
+        "file": "village-453.geojson",
+        "name": "Navsari",
+        "count": 388
+      },
+      {
+        "file": "village-454.geojson",
+        "name": "Panch Mahals",
+        "count": 619
+      },
+      {
+        "file": "village-455.geojson",
+        "name": "Patan",
+        "count": 521
+      },
+      {
+        "file": "village-456.geojson",
+        "name": "Porbandar",
+        "count": 163
+      },
+      {
+        "file": "village-457.geojson",
+        "name": "Rajkot",
+        "count": 613
+      },
+      {
+        "file": "village-458.geojson",
+        "name": "Sabar Kantha",
+        "count": 742
+      },
+      {
+        "file": "village-459.geojson",
+        "name": "Surat",
+        "count": 802
+      },
+      {
+        "file": "village-460.geojson",
+        "name": "Surendranagar",
+        "count": 601
+      },
+      {
+        "file": "village-641.geojson",
+        "name": "Tapi",
+        "count": 513
+      },
+      {
+        "file": "village-461.geojson",
+        "name": "Vadodara",
+        "count": 690
+      },
+      {
+        "file": "village-462.geojson",
+        "name": "Valsad",
+        "count": 471
+      }
+    ]
+  },
+  "panchayat": {
+    "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/panchayats/LGD_panchayats.parquet",
+    "sha256": "10ecf3b3aedd5cb6390195b5c007e2a21e5e497ca7e1b92a6af542368b552d4f",
+    "retrieved": "2026-12-10",
+    "source_rows": 15133,
+    "skipped": 0,
+    "districts": [
+      {
+        "file": "panchayat-438.geojson",
+        "name": "Ahmadabad",
+        "count": 535
+      },
+      {
+        "file": "panchayat-439.geojson",
+        "name": "Amreli",
+        "count": 608
+      },
+      {
+        "file": "panchayat-440.geojson",
+        "name": "Anand",
+        "count": 382
+      },
+      {
+        "file": "panchayat-672.geojson",
+        "name": "Arvalli",
+        "count": 396
+      },
+      {
+        "file": "panchayat-441.geojson",
+        "name": "Banas Kantha",
+        "count": 913
+      },
+      {
+        "file": "panchayat-442.geojson",
+        "name": "Bharuch",
+        "count": 594
+      },
+      {
+        "file": "panchayat-443.geojson",
+        "name": "Bhavnagar",
+        "count": 683
+      },
+      {
+        "file": "panchayat-676.geojson",
+        "name": "Botad",
+        "count": 188
+      },
+      {
+        "file": "panchayat-668.geojson",
+        "name": "Chhotaudepur",
+        "count": 402
+      },
+      {
+        "file": "panchayat-444.geojson",
+        "name": "Dang",
+        "count": 111
+      },
+      {
+        "file": "panchayat-674.geojson",
+        "name": "Devbhumi Dwarka",
+        "count": 310
+      },
+      {
+        "file": "panchayat-445.geojson",
+        "name": "Dohad",
+        "count": 529
+      },
+      {
+        "file": "panchayat-446.geojson",
+        "name": "Gandhinagar",
+        "count": 297
+      },
+      {
+        "file": "panchayat-675.geojson",
+        "name": "Gir Somnath",
+        "count": 339
+      },
+      {
+        "file": "panchayat-447.geojson",
+        "name": "Jamnagar",
+        "count": 504
+      },
+      {
+        "file": "panchayat-448.geojson",
+        "name": "Junagadh",
+        "count": 533
+      },
+      {
+        "file": "panchayat-449.geojson",
+        "name": "Kachchh",
+        "count": 616
+      },
+      {
+        "file": "panchayat-450.geojson",
+        "name": "Kheda",
+        "count": 514
+      },
+      {
+        "file": "panchayat-451.geojson",
+        "name": "Mahesana",
+        "count": 578
+      },
+      {
+        "file": "panchayat-669.geojson",
+        "name": "Mahisagar",
+        "count": 384
+      },
+      {
+        "file": "panchayat-673.geojson",
+        "name": "Morbi",
+        "count": 339
+      },
+      {
+        "file": "panchayat-452.geojson",
+        "name": "Narmada",
+        "count": 272
+      },
+      {
+        "file": "panchayat-453.geojson",
+        "name": "Navsari",
+        "count": 361
+      },
+      {
+        "file": "panchayat-454.geojson",
+        "name": "Panch Mahals",
+        "count": 478
+      },
+      {
+        "file": "panchayat-455.geojson",
+        "name": "Patan",
+        "count": 477
+      },
+      {
+        "file": "panchayat-456.geojson",
+        "name": "Porbandar",
+        "count": 149
+      },
+      {
+        "file": "panchayat-457.geojson",
+        "name": "Rajkot",
+        "count": 613
+      },
+      {
+        "file": "panchayat-458.geojson",
+        "name": "Sabar Kantha",
+        "count": 494
+      },
+      {
+        "file": "panchayat-459.geojson",
+        "name": "Surat",
+        "count": 618
+      },
+      {
+        "file": "panchayat-460.geojson",
+        "name": "Surendranagar",
+        "count": 579
+      },
+      {
+        "file": "panchayat-641.geojson",
+        "name": "Tapi",
+        "count": 361
+      },
+      {
+        "file": "panchayat-461.geojson",
+        "name": "Vadodara",
+        "count": 578
+      },
+      {
+        "file": "panchayat-462.geojson",
+        "name": "Valsad",
+        "count": 398
+      }
+    ]
+  }
+}
