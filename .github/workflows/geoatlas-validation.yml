@@ -88,6 +88,10 @@ jobs:
           await page.locator('#satToggle').uncheck();
           if(await page.locator('#cover').isChecked())throw Error('Layer controls out of sync');
           await page.locator('#satToggle').check();
+          await page.waitForFunction(()=>Number(document.querySelector('#map').dataset.classifiedPixels)>0,{},{timeout:120000});
+          await page.locator('img.gco-local-raster').first().waitFor({state:'visible'});
+          await page.waitForFunction(()=>[...document.querySelectorAll('img.gco-local-raster')].some(i=>i.complete&&i.naturalWidth>0));
+          await page.locator('#profile').getByText('Postal PIN',{exact:true}).waitFor();
           await page.selectOption('#researchDistrict','Sabarkantha');
           await page.waitForFunction(()=>document.querySelector('#evidenceStatus').textContent.includes('candidate registry records'));
           await page.getByRole('heading',{name:'Government support screening'}).waitFor();
