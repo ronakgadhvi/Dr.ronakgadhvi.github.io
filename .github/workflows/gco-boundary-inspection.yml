@@ -1,0 +1,30 @@
+name: Gujarat boundary source inspection
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/gco-boundary-inspection.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyarrow
+      - name: Download and inspect upstream geographical schemas
+        run: |
+          mkdir -p inspection
+          for item in subdistricts/LGD_Subdistricts.parquet villages/LGD_Villages.parquet panchayats/LGD_panchayats.parquet; do
+            file="${item##*/}"
+            curl --fail --location --retry 3 --output "$file" "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/$item"
+            python -c 'import pyarrow.parquet as p,sys; f=p.ParquetFile(sys.argv[1]); print(f.schema); print("rows:",f.metadata.num_rows); print("metadata:",f.schema_arrow.metadata)' "$file" | tee "inspection/$file.txt"
+            rm "$file"
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: boundary-schema-inspection
+          path: inspection/
