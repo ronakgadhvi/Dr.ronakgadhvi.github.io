@@ -1,0 +1,24 @@
+name: Build Gujarat LGD crosswalk
+on:
+  push:
+    branches: [gco-v6-lgd]
+    paths: [scripts/gco_lgd.py, .github/workflows/gco-lgd.yml]
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pyarrow
+      - run: python scripts/gco_lgd.py
+      - run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add carbon-observatory/lgd-screening.json
+          git commit -m "Generate checksum-verified Gujarat LGD crosswalk"
+          git pull --rebase
+          git push
