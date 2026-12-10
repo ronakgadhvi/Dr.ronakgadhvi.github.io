@@ -1,0 +1,22 @@
+name: Build local WorldCover map
+on:
+  push:
+    branches: [gco-v5.7-local-evidence]
+    paths: ['.github/workflows/gco-local-map.yml','scripts/gco_worldcover_tiles.py']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install rasterio shapely numpy pillow
+      - run: curl --fail --location --retry 3 https://raw.githubusercontent.com/datameet/indian_village_boundaries/master/gj/gj.geojson -o /tmp/gj.geojson
+      - run: python scripts/gco_worldcover_tiles.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add carbon-observatory/worldcover-map
+          git diff --cached --quiet || git commit -m 'Publish local ESA WorldCover classified map assets'
+          git push origin HEAD:gco-v5.7-local-evidence
