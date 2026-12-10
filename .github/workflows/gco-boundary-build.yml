@@ -1,0 +1,74 @@
+name: Gujarat boundary build
+on:
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/gco-boundary-build.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install pyarrow shapely
+      - name: Extract and validate
+        run: |
+          python - <<'PY'
+          import pyarrow.parquet as pq
+          import shapely, json, pathlib, urllib.request, datetime, collections, hashlib
+          out=pathlib.Path('carbon-observatory/admin-data')
+          out.mkdir(exist_ok=True)
+          manifest={}
+          specs=[('taluka','subdistricts/LGD_Subdistricts.parquet','state_lgd','dist_lgd','sdtname','subdt_lgd'),('village','villages/LGD_Villages.parquet','state_lgd','dist_lgd','vilname11','vil_lgd'),('panchayat','panchayats/LGD_panchayats.parquet','st_lgd','dt_lgd','gpname','gpcode')]
+          for kind,asset,state,dist,name,code in specs:
+              url='https://github.com/ramSeraph/indian_admin_boundaries/releases/download/'+asset
+              urllib.request.urlretrieve(url,'/tmp/boundary.parquet')
+              digest=hashlib.file_digest(open('/tmp/boundary.parquet','rb'),'sha256').hexdigest()
+              cols=[state,dist,name,code,'dtname','geometry']
+              extra=['gp_code','gp_name','subdt_lgd','sdtname'] if kind=='village' else []
+              rows=pq.read_table('/tmp/boundary.parquet',columns=cols+extra,filters=[(state,'=',24)]).to_pylist()
+              groups=collections.defaultdict(list)
+              names={}
+              skipped=0
+              for r in rows:
+                  if not r['geometry']:
+                      skipped+=1
+                      continue
+                  g=shapely.from_wkb(r['geometry'])
+                  if not g.is_valid: g=shapely.make_valid(g)
+                  if g.geom_type not in ('Polygon','MultiPolygon'):
+                      parts=[p for p in getattr(g,'geoms',[]) if p.geom_type in ('Polygon','MultiPolygon')]
+                      g=shapely.union_all(parts)
+                  g=g.simplify(0.00008,preserve_topology=True)
+                  if g.is_empty or not g.is_valid or g.geom_type not in ('Polygon','MultiPolygon'):
+                      skipped+=1
+                      continue
+                  assert 67<g.bounds[0]<76 and 19<g.bounds[1]<26 and g.bounds[2]<76 and g.bounds[3]<26, g.bounds
+                  key=str(r[dist] or 'unknown')
+                  names[key]=r['dtname'] or 'Unknown district'
+                  props={'name':r[name],'LGD identifier':r[code],'district':r['dtname'],'district LGD':r[dist],**{k:r[k] for k in extra}}
+                  groups[key].append({'type':'Feature','properties':props,'geometry':shapely.geometry.mapping(g)})
+              assert len(groups)>20 and sum(map(len,groups.values()))>(100 if kind=='taluka' else 5000),kind
+              entries=[]
+              for key,features in groups.items():
+                  file=kind+'-'+key+'.geojson'
+                  (out/file).write_text(json.dumps({'type':'FeatureCollection','features':features},ensure_ascii=False,separators=(',',':')))
+                  assert (out/file).stat().st_size<90_000_000
+                  entries.append({'file':file,'name':names[key],'count':len(features)})
+              manifest[kind]={'source':url,'sha256':digest,'retrieved':datetime.date.today().isoformat(),'source_rows':len(rows),'skipped':skipped,'districts':sorted(entries,key=lambda x:x['name'])}
+              print(kind,len(rows),skipped,len(groups))
+          (out/'manifest.json').write_text(json.dumps(manifest,indent=2))
+          PY
+      - name: Commit validated output
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add carbon-observatory/admin-data
+          git diff --cached --quiet && exit 0
+          git commit -m 'Build Gujarat administrative polygon layers'
+          git pull --rebase origin main
+          git push origin main
