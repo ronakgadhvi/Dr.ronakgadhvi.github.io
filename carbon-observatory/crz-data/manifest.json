@@ -1,125 +1,58 @@
 {
-  "retrieved": "2026-12-11T09:05:11.240058+00:00",
+  "retrieved": "2026-12-11T11:36:34.772822+00:00",
   "bbox": [
     68,
     19.8,
     75,
     25
   ],
-  "warning": "Regional bounding box includes neighboring states and marine waters. Source classifications and legal applicability not validated.",
+  "warning": "Filtered by explicit Gujarat source-state attributes; missing or inconsistent state labels may omit features. Simplified display geometry; not suitable for legal area measurement.",
   "datasets": [
     {
       "name": "Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.geojsonl.7z",
       "sha256": "18746b135ca1019a7cfdcfdec72a54cc8f8973df052bcb4ae10e8baf37beec0f",
-      "features": 132,
-      "fields": [
-        "category",
-        "objectid",
-        "st_length(shape)",
-        "state"
-      ],
-      "examples": {
-        "objectid": "242",
-        "category": "CRZ Boundary",
-        "state": "Maharashtra",
-        "st_length(shape)": "939.802438825951"
-      },
-      "bytes": 12670383,
-      "publication": "Regional bounding box extract; not Gujarat-only"
+      "features": 0,
+      "fields": [],
+      "examples": {},
+      "bytes": 0,
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     },
     {
       "name": "Bharatmaps_Parivesh_CRZ2019_Regulatory_Zones",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ2019_Regulatory_Zones.geojsonl.7z",
       "sha256": "ce18de029de7e36e891eeea80b5616ba89ad56c203feeb9b425aeec0bf39e9f0",
-      "features": 691,
-      "fields": [
-        "area_sqm",
-        "category",
-        "name",
-        "objectid",
-        "st_area(shape)",
-        "st_length(shape)",
-        "state"
-      ],
-      "examples": {
-        "objectid": "450",
-        "category": "CRZ - IA",
-        "state": "Maharashtra",
-        "st_area(shape)": "2484.900997445",
-        "st_length(shape)": "207.45525775543865",
-        "name": "CRZ IVA (Upto 12 NM)"
-      },
-      "bytes": 9661276,
-      "publication": "Regional bounding box extract; not Gujarat-only"
+      "features": 0,
+      "fields": [],
+      "examples": {},
+      "bytes": 0,
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     },
     {
       "name": "Bharatmaps_Parivesh_CRZ_Regulatory_Lines",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Lines.geojsonl.7z",
       "sha256": "e13a63926dbdd7a59237c90f80cc053564c64d68e34fb25a8f3c225781a4eca5",
-      "features": 3811,
-      "fields": [
-        "class",
-        "objectid",
-        "st_length(shape)",
-        "state"
-      ],
-      "examples": {
-        "objectid": "9968",
-        "class": "CRZ Boundary",
-        "state": "Maharashtra",
-        "st_length(shape)": "4.382762259158783"
-      },
-      "bytes": 112678332,
-      "publication": "Withheld: exceeds repository file size safety limit"
+      "features": 0,
+      "fields": [],
+      "examples": {},
+      "bytes": 0,
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     },
     {
       "name": "Bharatmaps_Parivesh_CRZ_Regulatory_Zones",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.geojsonl.7z",
       "sha256": "f6b480ff38d237eb0870cef8fc6965246ece4ce85593bf8c6276177492c3b28c",
-      "features": 12647,
-      "fields": [
-        "class",
-        "crz_class",
-        "distname",
-        "layer",
-        "name",
-        "objectid",
-        "st_area(shape)",
-        "st_length(shape)",
-        "state",
-        "state_1"
-      ],
-      "examples": {
-        "objectid": "4",
-        "st_area(shape)": "128368212214.40758",
-        "st_length(shape)": "12345844.637072517",
-        "layer": "Nautical_Miles_12_From_CRZ_IV_A",
-        "crz_class": "CRZ-II",
-        "state": "Daman",
-        "name": "Waterbody",
-        "distname": "",
-        "class": "200m to 500m from HTL",
-        "state_1": "Daman"
-      },
-      "bytes": 377919591,
-      "publication": "Withheld: exceeds repository file size safety limit"
-    },
-    {
-      "name": "CZMP_2019_Goa_Hazard_Lines",
-      "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/CZMP_2019_Goa_Hazard_Lines.geojsonl.7z",
-      "sha256": "fe902af24b0b4badfeeb2d564af2eeeac3196987949e61d6e31b40fa8420b7f3",
       "features": 0,
       "fields": [],
       "examples": {},
       "bytes": 0,
-      "publication": "Regional bounding box extract; not Gujarat-only"
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     },
     {
       "name": "NCSCM_CRZ_Regulation_Lines",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/NCSCM_CRZ_Regulation_Lines.geojsonl.7z",
       "sha256": "0e849c2e3b757ac276af9a070189d248bc4a407c44b2e07a27d962f5adcb0d14",
-      "features": 5367,
+      "features": 5153,
       "fields": [
         "Elevation",
         "FEATURE_NA",
@@ -129,7 +62,6 @@
         "Layer",
         "Length",
         "Length_m",
-        "Name",
         "OBJECTID",
         "OBJECTID_1",
         "OBJECTID_12",
@@ -148,17 +80,12 @@
         "state"
       ],
       "examples": {
-        "OBJECTID": "1",
-        "Shape_Length": "428.4271496242199",
-        "Name": "High Tide Line",
-        "state": "Dadra Nagar and Haveli and Daman and Diu",
-        "part_of_state": "Diu",
-        "full_layer_name": "CZMP_STATES/CZMP_Diu/MapServer/Regulatory Lines/High Tide Line (HTL)",
-        "layer": "High Tide Line",
         "OBJECTID_12": "1",
+        "Shape_Length": "199.16935696634957",
         "OBJECTID_1": "1",
         "OBJECTID_2": "5235",
         "OBJECTID_3": "2",
+        "OBJECTID": "9366",
         "LENGTH": "262.2739626",
         "FEATURE_NA": "HTL",
         "STATE_NAME": "Gujarat",
@@ -166,6 +93,9 @@
         "Shape_Leng": "0.185830880659",
         "Shape_Le_1": "185.830880659",
         "Shape_Le_2": "185.830880659",
+        "state": "Gujarat",
+        "full_layer_name": "CZMP_STATES/CZMP_Gujarat/MapServer/Regulatory Lines/High Tide Line",
+        "layer": "High Tide Line",
         "FEAUTURE": "LTL",
         "Id": "0",
         "Layer": "Gujarat_State_Hazard_Line",
@@ -173,23 +103,20 @@
         "Length": "16933.7742636",
         "Length_m": "18614"
       },
-      "bytes": 449461363,
-      "publication": "Withheld: exceeds repository file size safety limit"
+      "bytes": 20125511,
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     },
     {
       "name": "NCSCM_CRZ_Regulation_Zones",
       "source": "https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/NCSCM_CRZ_Regulation_Zones.geojsonl.7z",
       "sha256": "d683860d38d50cad05986bc7c6e1ede4ffef3e650ca68cc76ed352c1ead47b6e",
-      "features": 21927,
+      "features": 20987,
       "fields": [
         "AREA",
-        "CRZ_Class",
-        "DISTNAME",
         "DISTRICT",
         "FEATURE_NA",
         "FEAUTURE",
         "Id",
-        "Name",
         "OBJECTID",
         "OBJECTID_1",
         "OBJECTID_12",
@@ -205,29 +132,25 @@
         "state"
       ],
       "examples": {
-        "Shape_Length": "75638.93661072681",
-        "Shape_Area": "7583835.2810969725",
-        "OBJECTID": "1",
-        "STATE_NAME": "Daman & Diu UT",
-        "FEATURE_NA": "Mangrove",
-        "DISTNAME": "Diu",
-        "state": "Dadra Nagar and Haveli and Daman and Diu",
-        "part_of_state": "Diu",
-        "full_layer_name": "CZMP_STATES/CZMP_Diu/MapServer/Coastal Regulation Zone/CRZ - IA",
-        "layer": "CRZ - IA",
         "OBJECTID_1": "1",
+        "Shape_Length": "1743.3641248674464",
+        "Shape_Area": "99048.28171106742",
+        "OBJECTID": "0",
         "Shape_Leng": "0",
-        "CRZ_Class": "CRZ - IA",
+        "state": "Gujarat",
+        "full_layer_name": "CZMP_STATES/CZMP_Gujarat/MapServer/Coastal Regulation Zone/CRZ - IA",
+        "layer": "CRZ - IA",
         "AREA": "0",
         "FEAUTURE": "GULF OF KHAMBHAT",
-        "Name": "Arabian Sea",
         "OBJECTID_12": "1",
         "Shape_Le_1": "201.045226425",
         "Id": "0",
+        "STATE_NAME": "Gujarat",
+        "FEATURE_NA": "Sand Dunes",
         "DISTRICT": "Navsari"
       },
-      "bytes": 433722366,
-      "publication": "Withheld: exceeds repository file size safety limit"
+      "bytes": 56638541,
+      "publication": "Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
     }
   ]
 }
