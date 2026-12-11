@@ -5,6 +5,8 @@ on:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/open-cover.js'
+      - 'carbon-observatory/detail-map.js'
+      - 'carbon-observatory/district-visuals.js'
       - '.github/workflows/gco-atlas-check.yml'
 permissions:
   contents: read
@@ -42,6 +44,17 @@ jobs:
             await page.waitForFunction(()=>document.querySelector('#adminDistrict').options.length>1);
             await page.selectOption('#adminDistrict',{label:'Amreli'});
             await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('newer polygon features'),{},{timeout:90000});
+            await page.selectOption('#adminOverlay','');
+            await page.selectOption('#district',{label:'Bhavnagar'});
+            await page.waitForFunction(()=>document.body.innerText.includes('Bhavnagar — detailed map'),{},{timeout:90000});
+            assert(await page.getByText('CZMP 1:25,000 map sheets',{exact:true}).count() || await page.locator('.leaflet-control-layers').count()>0);
+            const taluka=await page.locator('#taluka option').nth(1).getAttribute('value');
+            await page.selectOption('#taluka',taluka);
+            await page.waitForFunction(()=>document.querySelector('#village').options.length>1);
+            const village=await page.locator('#village option').nth(1).getAttribute('value');
+            await page.selectOption('#village',village);
+            await page.waitForFunction(()=>document.querySelectorAll('.leaflet-container').length>=2);
+            assert(await page.locator('.leaflet-container').nth(1).isVisible());
             assert.deepEqual(errors,[]);
             console.log('Atlas links, mode filters and administrative overlay passed');
           } finally {await browser.close()}
