@@ -1,6 +1,10 @@
 name: GCO coastal data extraction
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/gco_crz_extract.py'
+      - '.github/workflows/gco-crz-extract.yml'
 permissions:
   contents: write
 jobs:
