@@ -5,7 +5,7 @@ from shapely import make_valid
 from datetime import datetime, timezone
 out=pathlib.Path("carbon-observatory/crz-data");out.mkdir(exist_ok=True)
 base="https://github.com/ramSeraph/indian_admin_boundaries/releases/download/coastal/"
-names=["Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines","Bharatmaps_Parivesh_CRZ2019_Regulatory_Zones","Bharatmaps_Parivesh_CRZ_Regulatory_Lines","Bharatmaps_Parivesh_CRZ_Regulatory_Zones","CZMP_2019_Goa_Hazard_Lines","NCSCM_CRZ_Regulation_Lines","NCSCM_CRZ_Regulation_Zones"]
+names=["Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines","Bharatmaps_Parivesh_CRZ2019_Regulatory_Zones","Bharatmaps_Parivesh_CRZ_Regulatory_Lines","Bharatmaps_Parivesh_CRZ_Regulatory_Zones","NCSCM_CRZ_Regulation_Lines","NCSCM_CRZ_Regulation_Zones"]
 manifest=[]
 for name in names:
     url=base+name+".geojsonl.7z"
