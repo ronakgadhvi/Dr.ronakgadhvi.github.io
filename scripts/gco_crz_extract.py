@@ -27,10 +27,14 @@ for name in names:
                     if not line.strip(): continue
                     f=json.loads(line)
                     if not f.get("geometry"): continue
+                    props=f.get("properties") or {}
+                    states=[str(props.get(k,"")).strip().lower() for k in ("state","STATE_NAME","state_1")]
+                    if "gujarat" not in states: continue
                     g=shape(f["geometry"])
                     if g.is_empty or not g.intersects(region): continue
                     g=make_valid(g).intersection(region)
                     if g.is_empty: continue
+                    g=g.simplify(0.000025,preserve_topology=True)
                     f["geometry"]=mapping(g)
                     props=f.get("properties") or {}
                     fields.update(props)
@@ -43,7 +47,18 @@ for name in names:
     shutil.rmtree(folder)
     print(name,count,flush=True)
     if target.stat().st_size>90_000_000:
+        parts=[]
+        with target.open() as src:
+            dst=None; size=0
+            for line in src:
+                n=len(line.encode("utf-8"))
+                if dst is None or size+n>25_000_000:
+                    if dst: dst.close()
+                    part=out/(name+"-"+str(len(parts)+1)+".geojsonl");parts.append(part.name);dst=part.open("w");size=0
+                dst.write(line);size+=n
+            if dst: dst.close()
         target.unlink()
-        manifest[-1]["publication"]="Withheld: exceeds repository file size safety limit"
-    else: manifest[-1]["publication"]="Regional bounding box extract; not Gujarat-only"
-(out/"manifest.json").write_text(json.dumps(dict(retrieved=datetime.now(timezone.utc).isoformat(),bbox=[68,19.8,75,25],warning="Regional bounding box includes neighboring states and marine waters. Source classifications and legal applicability not validated.",datasets=manifest),indent=2))
+        manifest[-1]["parts"]=parts
+        manifest[-1]["publication"]="Gujarat filtered split display geometry"
+    else: manifest[-1]["publication"]="Gujarat source-state filtered regional extract; simplified 0.000025 degrees"
+(out/"manifest.json").write_text(json.dumps(dict(retrieved=datetime.now(timezone.utc).isoformat(),bbox=[68,19.8,75,25],warning="Filtered by explicit Gujarat source-state attributes; missing or inconsistent state labels may omit features. Simplified display geometry; not suitable for legal area measurement.",datasets=manifest),indent=2))
