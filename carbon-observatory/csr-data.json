@@ -1,1 +1,345 @@
-{"unit":"INR crore","years":["2021–22","2022–23","2023–24"],"districts":[{"name":"Ahmedabad","values":[518.36,834.85,760.99]},{"name":"Amreli","values":[10.37,12.6,19.21]},{"name":"Anand","values":[21.51,23.35,41.4]},{"name":"Aravalli","values":[0.22,null,null]},{"name":"Banaskantha","values":[13.2,25.06,31.19]},{"name":"Bharuch","values":[78.66,136.4,123.74]},{"name":"Bhavnagar","values":[48.65,86.63,103.67]},{"name":"Botad","values":[0.7,0.51,0.74]},{"name":"Chhota Udepur","values":[0.91,0.52,null]},{"name":"Dahod","values":[28.73,24.47,22.95]},{"name":"Dang","values":[8.89,4.74,4.53]},{"name":"Devbhumi Dwarka","values":[0.52,null,0.08]},{"name":"Gandhinagar","values":[43.77,93.79,299.13]},{"name":"Gir Somnath","values":[1.81,null,0.01]},{"name":"Jamnagar","values":[61.29,28.49,206.15]},{"name":"Junagadh","values":[7.37,13,17.51]},{"name":"Kachchh","values":[76.07,82.72,90.69]},{"name":"Kheda","values":[13.97,14.42,11.18]},{"name":"Mehsana","values":[21.88,25.53,32.53]},{"name":"Mahisagar","values":[null,null,null]},{"name":"Morbi","values":[2.12,null,null]},{"name":"Narmada","values":[26.95,10,25.74]},{"name":"Navsari","values":[8.56,5.31,12.01]},{"name":"Panchmahal","values":[17.67,30.12,29.95]},{"name":"Patan","values":[6.52,2.94,10.69]},{"name":"Porbandar","values":[4.46,7.27,7.37]},{"name":"Rajkot","values":[35.03,64.5,76.36]},{"name":"Sabarkantha","values":[9.29,6.13,13.37]},{"name":"Surat","values":[101.97,153.95,175.44]},{"name":"Surendranagar","values":[59.98,18.08,8.32]},{"name":"Tapi","values":[3.29,null,null]},{"name":"Vadodara","values":[138.9,151.3,349.92]},{"name":"Valsad","values":[61.45,85.62,129]},{"name":"District not classified elsewhere","values":[180.12,117.74,103.67]}],"sector":[{"name":"Environmental sustainability","values":[206.9,116.85,219.25]},{"name":"Natural resource conservation","values":[15.25,40.68,23.84]},{"name":"Agroforestry","values":[5.55,10.13,14.21]},{"name":"Rural development","values":[76.03,91.26,113.96]},{"name":"Livelihood enhancement","values":[36.98,98.83,333.92]}],"stateYears":["2020–21","2021–22","2022–23","2023–24","2024–25"],"state":[1461.6,1613.18,2066.67,2780.14,4549.1],"olderTotals":[1613.18,2060.02,2707.54],"source":"https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3758_KfcB7n.pdf?source=lsapps","stateSource":"https://sansad.in/getFile/loksabhaquestions/annex/188/AU2515_Ag3oWb.pdf?source=lsapps","history":{"years":["2014–15","2015–16","2016–17","2017–18","2018–19","2019–20","2020–21","2021–22","2022–23","2023–24"],"districts":[{"name":"Ahmedabad","values":[88.4,126.9,110.9,77.38,49.23,145.56,210.78,518.36,834.85,760.99]},{"name":"Amreli","values":[0.92,0.02,0.11,8.97,10.38,9.4,7.38,10.37,12.6,19.21]},{"name":"Anand","values":[3.07,3.37,3.2,1.87,4.88,7.02,11.13,21.51,23.35,41.4]},{"name":"Aravalli","values":[0.21,0.2,0.11,null,null,null,0.52,0.22,null,null]},{"name":"Banaskantha","values":[1,0.35,0.73,2.45,0.45,4.31,6.2,13.2,25.06,31.19]},{"name":"Bharuch","values":[10.58,18.05,18.24,13.1,17.86,28.95,60.03,78.66,136.4,123.74]},{"name":"Bhavnagar","values":[2.07,1.82,5.17,4.03,11.46,11.46,40.75,48.65,86.63,103.67]},{"name":"Botad","values":[null,0.02,null,null,null,0.11,2.1,0.7,0.51,0.74]},{"name":"Chhota Udepur","values":[null,null,null,null,null,0.26,2.46,0.91,0.52,null]},{"name":"Dahod","values":[null,0.58,7.21,null,26.72,31.36,93,28.73,24.47,22.95]},{"name":"Dang","values":[1.19,0.05,null,0.11,0.07,0.41,1.57,8.89,4.74,4.53]},{"name":"Devbhumi Dwarka","values":[0.28,null,null,null,null,3.4,2.94,0.52,null,0.08]},{"name":"Gandhinagar","values":[1.63,4.08,3.3,15.24,58.11,9.91,20.74,43.77,93.79,299.13]},{"name":"Gir Somnath","values":[null,null,0.02,null,null,5,7.93,1.81,null,0.01]},{"name":"Jamnagar","values":[1.27,5.42,0.45,1.94,0.99,2.05,33.85,61.29,28.49,206.15]},{"name":"Junagadh","values":[0.04,0.22,0.56,0.15,0.68,1.19,2.25,7.37,13,17.51]},{"name":"Kachchh","values":[3.57,8.59,4.51,22.44,10.58,18.28,34.69,76.07,82.72,90.69]},{"name":"Kheda","values":[0.68,0.97,1.33,0.76,0.6,4.38,6.71,13.97,14.42,11.18]},{"name":"Mehsana","values":[2.11,1.25,1.46,0.63,3.2,17,15.73,21.88,25.53,32.53]},{"name":"Mahisagar","values":[null,0.21,null,0.14,0.05,null,0.02,null,null,null]},{"name":"Morbi","values":[1.45,0.33,1.73,1.4,0.18,2.49,1.68,2.12,null,null]},{"name":"Narmada","values":[0.06,3.9,23.06,45,0.17,1.81,3.4,26.95,10,25.74]},{"name":"Navsari","values":[0.19,0.8,2.25,0.85,5.02,1.36,2.27,8.56,5.31,12.01]},{"name":"Panchmahal","values":[0.03,1.74,0.11,0.14,1.12,1.44,7.64,17.67,30.12,29.95]},{"name":"Patan","values":[5.28,0.36,1.6,0.3,1.61,5.4,1.03,6.52,2.94,10.69]},{"name":"Porbandar","values":[0.1,0.8,0.96,null,null,0.65,1.17,4.46,7.27,7.37]},{"name":"Rajkot","values":[7.12,9.97,9.15,1.57,12.65,15.42,22.65,35.03,64.5,76.36]},{"name":"Sabarkantha","values":[null,3.24,3.88,11.07,7,5.75,4.06,9.29,6.13,13.37]},{"name":"Surat","values":[21.93,14.98,39.74,16.14,29.55,44.93,70.43,101.97,153.95,175.44]},{"name":"Surendranagar","values":[2.95,5.26,1.66,1.31,2.21,9.56,40.98,59.98,18.08,8.32]},{"name":"Tapi","values":[0.67,null,0.16,0.12,7.28,1,3.18,3.29,null,null]},{"name":"Vadodara","values":[9.19,26.22,30.74,19.79,33.68,58.33,78.63,138.9,151.3,349.92]},{"name":"Valsad","values":[4.77,8.07,18.39,14.34,8.05,25.4,34.86,61.45,85.62,129]},{"name":"District not classified elsewhere","values":[142.65,300.17,575.11,706.74,778.4,510.73,628.83,180.12,117.74,103.67]}],"totals":[313.41,547.94,865.81,967.97,1082.18,984.37,1461.6,1613.18,2060.02,2707.54],"source":"https://sansad.in/getFile/loksabhaquestions/annex/187/AU5789_DRpkhS.pdf?source=pqals#page=6","asOf":"2025-03-31","note":"Annexure IV, 30 March 2026. Blank and dash cells preserved as null; district boundaries historical."}}
+{
+  "unit": "INR crore",
+  "years": [
+    "2021–22",
+    "2022–23",
+    "2023–24"
+  ],
+  "districts": [
+    {
+      "name": "Ahmedabad",
+      "values": [
+        518.36,
+        834.85,
+        760.99
+      ]
+    },
+    {
+      "name": "Amreli",
+      "values": [
+        10.37,
+        12.6,
+        19.21
+      ]
+    },
+    {
+      "name": "Anand",
+      "values": [
+        21.51,
+        23.35,
+        41.4
+      ]
+    },
+    {
+      "name": "Aravalli",
+      "values": [
+        0.22,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "Banaskantha",
+      "values": [
+        13.2,
+        25.06,
+        31.19
+      ]
+    },
+    {
+      "name": "Bharuch",
+      "values": [
+        78.66,
+        136.4,
+        123.74
+      ]
+    },
+    {
+      "name": "Bhavnagar",
+      "values": [
+        48.65,
+        86.63,
+        103.67
+      ]
+    },
+    {
+      "name": "Botad",
+      "values": [
+        0.7,
+        0.51,
+        0.74
+      ]
+    },
+    {
+      "name": "Chhota Udepur",
+      "values": [
+        0.91,
+        0.52,
+        null
+      ]
+    },
+    {
+      "name": "Dahod",
+      "values": [
+        28.73,
+        24.47,
+        22.95
+      ]
+    },
+    {
+      "name": "Dang",
+      "values": [
+        8.89,
+        4.74,
+        4.53
+      ]
+    },
+    {
+      "name": "Devbhumi Dwarka",
+      "values": [
+        0.52,
+        null,
+        0.08
+      ]
+    },
+    {
+      "name": "Gandhinagar",
+      "values": [
+        43.77,
+        93.79,
+        299.13
+      ]
+    },
+    {
+      "name": "Gir Somnath",
+      "values": [
+        1.81,
+        null,
+        0.01
+      ]
+    },
+    {
+      "name": "Jamnagar",
+      "values": [
+        61.29,
+        28.49,
+        206.15
+      ]
+    },
+    {
+      "name": "Junagadh",
+      "values": [
+        7.37,
+        13,
+        17.51
+      ]
+    },
+    {
+      "name": "Kachchh",
+      "values": [
+        76.07,
+        82.72,
+        90.69
+      ]
+    },
+    {
+      "name": "Kheda",
+      "values": [
+        13.97,
+        14.42,
+        11.18
+      ]
+    },
+    {
+      "name": "Mehsana",
+      "values": [
+        21.88,
+        25.53,
+        32.53
+      ]
+    },
+    {
+      "name": "Mahisagar",
+      "values": [
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "Morbi",
+      "values": [
+        2.12,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "Narmada",
+      "values": [
+        26.95,
+        10,
+        25.74
+      ]
+    },
+    {
+      "name": "Navsari",
+      "values": [
+        8.56,
+        5.31,
+        12.01
+      ]
+    },
+    {
+      "name": "Panchmahal",
+      "values": [
+        17.67,
+        30.12,
+        29.95
+      ]
+    },
+    {
+      "name": "Patan",
+      "values": [
+        6.52,
+        2.94,
+        10.69
+      ]
+    },
+    {
+      "name": "Porbandar",
+      "values": [
+        4.46,
+        7.27,
+        7.37
+      ]
+    },
+    {
+      "name": "Rajkot",
+      "values": [
+        35.03,
+        64.5,
+        76.36
+      ]
+    },
+    {
+      "name": "Sabarkantha",
+      "values": [
+        9.29,
+        6.13,
+        13.37
+      ]
+    },
+    {
+      "name": "Surat",
+      "values": [
+        101.97,
+        153.95,
+        175.44
+      ]
+    },
+    {
+      "name": "Surendranagar",
+      "values": [
+        59.98,
+        18.08,
+        8.32
+      ]
+    },
+    {
+      "name": "Tapi",
+      "values": [
+        3.29,
+        null,
+        null
+      ]
+    },
+    {
+      "name": "Vadodara",
+      "values": [
+        138.9,
+        151.3,
+        349.92
+      ]
+    },
+    {
+      "name": "Valsad",
+      "values": [
+        61.45,
+        85.62,
+        129
+      ]
+    },
+    {
+      "name": "District not classified elsewhere",
+      "values": [
+        180.12,
+        117.74,
+        103.67
+      ]
+    }
+  ],
+  "sector": [
+    {
+      "name": "Environmental sustainability",
+      "values": [
+        206.9,
+        116.85,
+        219.25
+      ]
+    },
+    {
+      "name": "Natural resource conservation",
+      "values": [
+        15.25,
+        40.68,
+        23.84
+      ]
+    },
+    {
+      "name": "Agroforestry",
+      "values": [
+        5.55,
+        10.13,
+        14.21
+      ]
+    },
+    {
+      "name": "Rural development",
+      "values": [
+        76.03,
+        91.26,
+        113.96
+      ]
+    },
+    {
+      "name": "Livelihood enhancement",
+      "values": [
+        36.98,
+        98.83,
+        333.92
+      ]
+    }
+  ],
+  "stateYears": [
+    "2020–21",
+    "2021–22",
+    "2022–23",
+    "2023–24",
+    "2024–25"
+  ],
+  "state": [
+    1461.6,
+    1613.18,
+    2066.67,
+    2780.14,
+    4549.1
+  ],
+  "olderTotals": [
+    1613.18,
+    2060.02,
+    2707.54
+  ],
+  "source": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3758_KfcB7n.pdf?source=lsapps",
+  "stateSource": "https://sansad.in/getFile/loksabhaquestions/annex/188/AU2515_Ag3oWb.pdf?source=lsapps"
+}
