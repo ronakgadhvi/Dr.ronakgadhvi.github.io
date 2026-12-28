@@ -2,8 +2,10 @@ name: GCO VROD acquisition audit
 on:
   push:
     branches: [gco-v8-home]
-    paths: ['scripts/gco_vrod_audit.py', '.github/workflows/gco-vrod-audit.yml']
+    paths: ['scripts/gco_vrod_audit.py', '.github/workflows/gco-vrod-audit.yml', 'scripts/gco_vrod_extract.py']
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   audit:
     runs-on: ubuntu-latest
@@ -13,8 +15,16 @@ jobs:
         with:
           python-version: '3.12'
       - run: pip install requests==2.32.5 openpyxl==3.1.5
-      - run: python scripts/gco_vrod_audit.py
+      - run: python scripts/gco_vrod_extract.py
+      - name: Publish validated dataset
+        if: github.ref == 'refs/heads/gco-v8-home'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add carbon-observatory/registry-data
+          git diff --cached --quiet || git commit -m 'Publish validated Berkeley VROD snapshot'
+          git push origin HEAD:gco-v8-home
       - uses: actions/upload-artifact@v4
         with:
           name: vrod-schema-audit
-          path: vrod-schema-audit.json
+          path: carbon-observatory/registry-data
