@@ -1,0 +1,21 @@
+name: GCO coastal intersection audit
+on:
+  workflow_dispatch:
+  push:
+    branches: [gco-v7.5-location]
+    paths: [scripts/gco_coastal_screening.py, .github/workflows/gco-coastal-audit.yml]
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install shapely==2.1.2
+      - run: python scripts/gco_coastal_screening.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: coastal-screening-audit
+          path: coastal-screening-audit.json
