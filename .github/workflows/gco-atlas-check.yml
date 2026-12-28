@@ -96,7 +96,7 @@ jobs:
             assert((await local.innerText()).includes('Postal PIN not imported'));
             assert.equal(await page.locator('#district').inputValue(),historicalDistrict);
             await local.getByRole('button',{name:'View linked GP polygon'}).click();
-            await page.waitForFunction(()=>document.querySelector('#adminCurrentProfile').textContent.includes('157701'),{},{timeout:90000});
+            await page.waitForFunction(()=>!document.querySelector('#adminCurrentProfile').hidden&&document.querySelector('#adminCurrentProfile h3')?.textContent==='BAKHALKA'&&document.querySelector('#adminCurrentProfile').textContent.includes('157701'),{},{timeout:90000});
             assert.equal(await page.locator('#adminOverlay').inputValue(),'panchayat');
             const coverage=await browser.newPage();
             await coverage.goto('http://localhost:8765/carbon-observatory/geoatlas-status.html');
