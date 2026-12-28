@@ -1,0 +1,651 @@
+{
+  "version": 1,
+  "directoryDate": "2026-05-25T10:12:47.864334+00:00",
+  "geometryRetrieved": {
+    "taluka": "2026-12-10",
+    "village": "2026-12-10"
+  },
+  "directorySourceRows": 19105,
+  "indexedRows": 18489,
+  "censusKeys": 18479,
+  "ambiguousCensusKeys": 2,
+  "indexOmittedRows": 616,
+  "districtCount": 34,
+  "talukaConflicts": [],
+  "villageConflicts": [],
+  "layers": {
+    "taluka": {
+      "features": 252,
+      "missingGeometry": 0,
+      "manifestCountMismatches": [],
+      "statuses": {
+        "sameParents": 237,
+        "talukaChanged": 0,
+        "districtChanged": 6,
+        "districtAndTalukaChanged": 0,
+        "missingCode": 3,
+        "duplicateGeometryCode": 2,
+        "notInIndex": 4,
+        "directoryConflict": 0
+      },
+      "duplicateCodes": [
+        "3851"
+      ],
+      "matched": 243,
+      "directoryOnly": 32
+    },
+    "village": {
+      "features": 18763,
+      "missingGeometry": 0,
+      "manifestCountMismatches": [],
+      "statuses": {
+        "sameParents": 16523,
+        "talukaChanged": 990,
+        "districtChanged": 331,
+        "districtAndTalukaChanged": 120,
+        "missingCode": 417,
+        "duplicateGeometryCode": 2,
+        "notInIndex": 380,
+        "directoryConflict": 0
+      },
+      "duplicateCodes": [
+        "524132"
+      ],
+      "matched": 17964,
+      "directoryOnly": 525
+    }
+  },
+  "districts": {
+    "438": {
+      "name": "Ahmedabad",
+      "taluka": {
+        "directory": 11,
+        "mapped": 9,
+        "files": [
+          "taluka-438.geojson"
+        ]
+      },
+      "village": {
+        "directory": 482,
+        "mapped": 474,
+        "files": [
+          "village-438.geojson",
+          "village-460.geojson"
+        ]
+      }
+    },
+    "439": {
+      "name": "Amreli",
+      "taluka": {
+        "directory": 11,
+        "mapped": 11,
+        "files": [
+          "taluka-439.geojson"
+        ]
+      },
+      "village": {
+        "directory": 618,
+        "mapped": 610,
+        "files": [
+          "village-439.geojson",
+          "village-443.geojson"
+        ]
+      }
+    },
+    "440": {
+      "name": "Anand",
+      "taluka": {
+        "directory": 8,
+        "mapped": 8,
+        "files": [
+          "taluka-440.geojson"
+        ]
+      },
+      "village": {
+        "directory": 349,
+        "mapped": 346,
+        "files": [
+          "village-440.geojson",
+          "village-450.geojson"
+        ]
+      }
+    },
+    "441": {
+      "name": "Banas Kantha",
+      "taluka": {
+        "directory": 12,
+        "mapped": 8,
+        "files": [
+          "taluka-441.geojson"
+        ]
+      },
+      "village": {
+        "directory": 832,
+        "mapped": 810,
+        "files": [
+          "village-441.geojson"
+        ]
+      }
+    },
+    "442": {
+      "name": "Bharuch",
+      "taluka": {
+        "directory": 9,
+        "mapped": 9,
+        "files": [
+          "taluka-442.geojson"
+        ]
+      },
+      "village": {
+        "directory": 666,
+        "mapped": 662,
+        "files": [
+          "village-442.geojson"
+        ]
+      }
+    },
+    "443": {
+      "name": "Bhavnagar",
+      "taluka": {
+        "directory": 10,
+        "mapped": 9,
+        "files": [
+          "taluka-443.geojson"
+        ]
+      },
+      "village": {
+        "directory": 682,
+        "mapped": 678,
+        "files": [
+          "village-443.geojson"
+        ]
+      }
+    },
+    "444": {
+      "name": "Dangs",
+      "taluka": {
+        "directory": 3,
+        "mapped": 3,
+        "files": [
+          "taluka-444.geojson"
+        ]
+      },
+      "village": {
+        "directory": 310,
+        "mapped": 310,
+        "files": [
+          "village-444.geojson"
+        ]
+      }
+    },
+    "445": {
+      "name": "Dahod",
+      "taluka": {
+        "directory": 11,
+        "mapped": 8,
+        "files": [
+          "taluka-445.geojson"
+        ]
+      },
+      "village": {
+        "directory": 696,
+        "mapped": 692,
+        "files": [
+          "village-445.geojson"
+        ]
+      }
+    },
+    "446": {
+      "name": "Gandhinagar",
+      "taluka": {
+        "directory": 4,
+        "mapped": 4,
+        "files": [
+          "taluka-446.geojson"
+        ]
+      },
+      "village": {
+        "directory": 285,
+        "mapped": 280,
+        "files": [
+          "village-446.geojson"
+        ]
+      }
+    },
+    "447": {
+      "name": "Jamnagar",
+      "taluka": {
+        "directory": 6,
+        "mapped": 6,
+        "files": [
+          "taluka-447.geojson"
+        ]
+      },
+      "village": {
+        "directory": 423,
+        "mapped": 415,
+        "files": [
+          "village-447.geojson"
+        ]
+      }
+    },
+    "448": {
+      "name": "Junagadh",
+      "taluka": {
+        "directory": 9,
+        "mapped": 9,
+        "files": [
+          "taluka-448.geojson"
+        ]
+      },
+      "village": {
+        "directory": 550,
+        "mapped": 504,
+        "files": [
+          "village-448.geojson"
+        ]
+      }
+    },
+    "449": {
+      "name": "Kachchh",
+      "taluka": {
+        "directory": 10,
+        "mapped": 10,
+        "files": [
+          "taluka-449.geojson"
+        ]
+      },
+      "village": {
+        "directory": 933,
+        "mapped": 852,
+        "files": [
+          "village-449.geojson"
+        ]
+      }
+    },
+    "450": {
+      "name": "Kheda",
+      "taluka": {
+        "directory": 11,
+        "mapped": 10,
+        "files": [
+          "taluka-450.geojson"
+        ]
+      },
+      "village": {
+        "directory": 523,
+        "mapped": 519,
+        "files": [
+          "village-440.geojson",
+          "village-450.geojson"
+        ]
+      }
+    },
+    "451": {
+      "name": "Mahesana",
+      "taluka": {
+        "directory": 10,
+        "mapped": 10,
+        "files": [
+          "taluka-451.geojson"
+        ]
+      },
+      "village": {
+        "directory": 612,
+        "mapped": 607,
+        "files": [
+          "village-451.geojson"
+        ]
+      }
+    },
+    "452": {
+      "name": "Narmada",
+      "taluka": {
+        "directory": 6,
+        "mapped": 5,
+        "files": [
+          "taluka-452.geojson"
+        ]
+      },
+      "village": {
+        "directory": 612,
+        "mapped": 599,
+        "files": [
+          "village-452.geojson"
+        ]
+      }
+    },
+    "453": {
+      "name": "Navsari",
+      "taluka": {
+        "directory": 6,
+        "mapped": 6,
+        "files": [
+          "taluka-453.geojson"
+        ]
+      },
+      "village": {
+        "directory": 389,
+        "mapped": 382,
+        "files": [
+          "village-439.geojson",
+          "village-453.geojson"
+        ]
+      }
+    },
+    "454": {
+      "name": "Panch Mahals",
+      "taluka": {
+        "directory": 7,
+        "mapped": 7,
+        "files": [
+          "taluka-454.geojson"
+        ]
+      },
+      "village": {
+        "directory": 594,
+        "mapped": 589,
+        "files": [
+          "village-669.geojson",
+          "village-454.geojson"
+        ]
+      }
+    },
+    "455": {
+      "name": "Patan",
+      "taluka": {
+        "directory": 10,
+        "mapped": 9,
+        "files": [
+          "taluka-455.geojson"
+        ]
+      },
+      "village": {
+        "directory": 521,
+        "mapped": 513,
+        "files": [
+          "village-455.geojson"
+        ]
+      }
+    },
+    "456": {
+      "name": "Porbandar",
+      "taluka": {
+        "directory": 3,
+        "mapped": 3,
+        "files": [
+          "taluka-456.geojson"
+        ]
+      },
+      "village": {
+        "directory": 183,
+        "mapped": 151,
+        "files": [
+          "village-456.geojson"
+        ]
+      }
+    },
+    "457": {
+      "name": "Rajkot",
+      "taluka": {
+        "directory": 11,
+        "mapped": 11,
+        "files": [
+          "taluka-457.geojson"
+        ]
+      },
+      "village": {
+        "directory": 598,
+        "mapped": 593,
+        "files": [
+          "village-457.geojson",
+          "village-460.geojson"
+        ]
+      }
+    },
+    "458": {
+      "name": "Sabar Kantha",
+      "taluka": {
+        "directory": 8,
+        "mapped": 8,
+        "files": [
+          "taluka-458.geojson"
+        ]
+      },
+      "village": {
+        "directory": 713,
+        "mapped": 706,
+        "files": [
+          "village-672.geojson",
+          "village-458.geojson"
+        ]
+      }
+    },
+    "459": {
+      "name": "Surat",
+      "taluka": {
+        "directory": 11,
+        "mapped": 9,
+        "files": [
+          "taluka-459.geojson"
+        ]
+      },
+      "village": {
+        "directory": 732,
+        "mapped": 722,
+        "files": [
+          "village-452.geojson",
+          "village-459.geojson"
+        ]
+      }
+    },
+    "460": {
+      "name": "Surendranagar",
+      "taluka": {
+        "directory": 10,
+        "mapped": 10,
+        "files": [
+          "taluka-460.geojson"
+        ]
+      },
+      "village": {
+        "directory": 571,
+        "mapped": 563,
+        "files": [
+          "village-460.geojson"
+        ]
+      }
+    },
+    "461": {
+      "name": "Vadodara",
+      "taluka": {
+        "directory": 11,
+        "mapped": 8,
+        "files": [
+          "taluka-461.geojson"
+        ]
+      },
+      "village": {
+        "directory": 671,
+        "mapped": 663,
+        "files": [
+          "village-461.geojson"
+        ]
+      }
+    },
+    "462": {
+      "name": "Valsad",
+      "taluka": {
+        "directory": 7,
+        "mapped": 5,
+        "files": [
+          "taluka-462.geojson"
+        ]
+      },
+      "village": {
+        "directory": 459,
+        "mapped": 455,
+        "files": [
+          "village-462.geojson"
+        ]
+      }
+    },
+    "641": {
+      "name": "Tapi",
+      "taluka": {
+        "directory": 8,
+        "mapped": 5,
+        "files": [
+          "taluka-641.geojson"
+        ]
+      },
+      "village": {
+        "directory": 490,
+        "mapped": 474,
+        "files": [
+          "village-641.geojson"
+        ]
+      }
+    },
+    "668": {
+      "name": "Chhotaudepur",
+      "taluka": {
+        "directory": 7,
+        "mapped": 6,
+        "files": [
+          "taluka-668.geojson"
+        ]
+      },
+      "village": {
+        "directory": 896,
+        "mapped": 895,
+        "files": [
+          "village-668.geojson"
+        ]
+      }
+    },
+    "669": {
+      "name": "Mahisagar",
+      "taluka": {
+        "directory": 8,
+        "mapped": 6,
+        "files": [
+          "taluka-669.geojson"
+        ]
+      },
+      "village": {
+        "directory": 720,
+        "mapped": 714,
+        "files": [
+          "village-669.geojson",
+          "village-454.geojson"
+        ]
+      }
+    },
+    "672": {
+      "name": "Arvalli",
+      "taluka": {
+        "directory": 8,
+        "mapped": 6,
+        "files": [
+          "taluka-672.geojson"
+        ]
+      },
+      "village": {
+        "directory": 674,
+        "mapped": 671,
+        "files": [
+          "village-672.geojson",
+          "village-458.geojson"
+        ]
+      }
+    },
+    "673": {
+      "name": "Morbi",
+      "taluka": {
+        "directory": 6,
+        "mapped": 5,
+        "files": [
+          "taluka-673.geojson"
+        ]
+      },
+      "village": {
+        "directory": 345,
+        "mapped": 336,
+        "files": [
+          "village-673.geojson"
+        ]
+      }
+    },
+    "674": {
+      "name": "Devbhumi Dwarka",
+      "taluka": {
+        "directory": 4,
+        "mapped": 4,
+        "files": [
+          "taluka-674.geojson"
+        ]
+      },
+      "village": {
+        "directory": 282,
+        "mapped": 246,
+        "files": [
+          "village-674.geojson"
+        ]
+      }
+    },
+    "675": {
+      "name": "Gir Somnath",
+      "taluka": {
+        "directory": 7,
+        "mapped": 6,
+        "files": [
+          "taluka-675.geojson"
+        ]
+      },
+      "village": {
+        "directory": 480,
+        "mapped": 340,
+        "files": [
+          "village-675.geojson",
+          "village-448.geojson"
+        ]
+      }
+    },
+    "676": {
+      "name": "Botad",
+      "taluka": {
+        "directory": 4,
+        "mapped": 4,
+        "files": [
+          "taluka-676.geojson"
+        ]
+      },
+      "village": {
+        "directory": 186,
+        "mapped": 186,
+        "files": [
+          "village-676.geojson",
+          "village-460.geojson"
+        ]
+      }
+    },
+    "789": {
+      "name": "Vav-Tharad",
+      "taluka": {
+        "directory": 8,
+        "mapped": 6,
+        "files": [
+          "taluka-441.geojson"
+        ]
+      },
+      "village": {
+        "directory": 412,
+        "mapped": 407,
+        "files": [
+          "village-441.geojson"
+        ]
+      }
+    }
+  }
+}

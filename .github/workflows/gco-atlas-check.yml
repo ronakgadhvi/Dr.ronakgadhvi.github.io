@@ -1,9 +1,22 @@
 name: GCO atlas browser checks
 on:
   workflow_dispatch:
+  pull_request:
+    paths:
+      - 'carbon-observatory/open-geoatlas.html'
+      - 'carbon-observatory/admin-reconciliation*.js'
+      - 'carbon-observatory/admin-data/**'
+      - 'carbon-observatory/lgd-screening.json'
+      - 'carbon-observatory/geoatlas-status.html'
+      - 'scripts/gco_admin_reconcile*'
+      - '.github/workflows/gco-atlas-check.yml'
   push:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
+      - 'carbon-observatory/admin-reconciliation*.js'
+      - 'carbon-observatory/admin-data/**'
+      - 'carbon-observatory/lgd-screening.json'
+      - 'scripts/gco_admin_reconcile*'
       - 'carbon-observatory/open-cover.js'
       - 'carbon-observatory/detail-map.js'
       - 'carbon-observatory/district-visuals.js'
@@ -19,6 +32,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify administrative reconciliation
+        run: |
+          node scripts/gco_admin_reconcile.test.cjs
+          node scripts/gco_admin_reconcile.cjs --check
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - name: Test atlas and local links
@@ -44,6 +61,25 @@ jobs:
             await page.waitForFunction(()=>document.querySelector('#adminDistrict').options.length>1);
             await page.selectOption('#adminDistrict',{label:'Amreli'});
             await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('newer polygon features'),{},{timeout:90000});
+            assert.equal(await page.locator('#adminDistrict option').count(),35);
+            const historicalDistrict=await page.locator('#district').inputValue();
+            await page.selectOption('#adminDistrict','789');
+            await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('6 newer polygon features'),{},{timeout:90000});
+            assert((await page.locator('#adminCurrentProfile').innerText()).includes('6 / 8'));
+            await page.selectOption('#adminTaluka','7543');
+            await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('Directory-only'),{},{timeout:90000});
+            assert((await page.locator('#adminCurrentProfile').innerText()).includes('Raah'));
+            await page.selectOption('#adminDistrict','458');
+            await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('8 newer polygon features'),{},{timeout:90000});
+            await page.selectOption('#adminOverlay','village');
+            await page.selectOption('#adminDistrict','443');
+            await page.waitForFunction(()=>document.querySelector('#adminStatus').textContent.includes('678 newer polygon features'),{},{timeout:90000});
+            await page.selectOption('#adminTaluka','3859');
+            await page.waitForFunction(()=>document.querySelector('#adminVillage').options.length>1);
+            await page.selectOption('#adminVillage','516559');
+            await page.waitForFunction(()=>document.querySelector('#adminCurrentProfile').textContent.includes('Bakhalka — LGD village'),{},{timeout:90000});
+            assert((await page.locator('#adminCurrentProfile').innerText()).includes('516559'));
+            assert.equal(await page.locator('#district').inputValue(),historicalDistrict);
             await page.selectOption('#adminOverlay','');
             await page.selectOption('#district',{label:'Bhavnagar'});
             await page.waitForFunction(()=>document.body.innerText.includes('Bhavnagar — detailed map'),{},{timeout:90000});
