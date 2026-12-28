@@ -64,3 +64,32 @@ exact={"directoryDate":recon["directoryDate"],"geometryRetrieved":recon["geometr
 pathlib.Path("coastal-village-screening.json").write_text(json.dumps(exact,separators=(",",":")))
 assert len(matched)+len(invalid)==exact["expectedLinked"],"LGD reconciliation mismatch"
 print("Exact LGD village matches",len(matched),"invalid",len(invalid))
+
+# Audit explicit NDZ labels separately; never manufacture a regulatory buffer.
+import re
+def is_ndz(value):
+    return bool(re.search(r"\bNDZ\b|\bNO[\s_-]*DEVELOPMENT[\s_-]*ZONE\b",str(value),re.I))
+ndz_geoms=[]; inventory=collections.Counter(); ndz_labels=collections.Counter()
+for kind in ("Zones","Lines"):
+    for line in (root/f"crz-data/NCSCM_CRZ_Regulation_{kind}.geojsonl").open():
+        f=json.loads(line); p=f.get("properties",{})
+        fields=[str(p.get(k) or "") for k in ("layer","full_layer_name","FEATURE_NA","FEAUTURE","Layer")]
+        inventory[(kind,fields[0])]+=1
+        if any(is_ndz(v) for v in fields):
+            ndz_labels[(kind,fields[0])]+=1
+            if kind=="Zones":
+                g=make_valid(shape(f["geometry"]))
+                if not g.is_empty and g.geom_type in ("Polygon","MultiPolygon"): ndz_geoms.append(g)
+ndz_tree=STRtree(ndz_geoms)
+ndz_hits={}
+if ndz_geoms:
+    for item in manifest["village"]["districts"]:
+        for f in json.loads((root/"admin-data"/item["file"]).read_text())["features"]:
+            v=code(f.get("properties",{}).get("LGD identifier"))
+            if v not in matched: continue
+            g=make_valid(shape(f["geometry"]))
+            hits=ndz_tree.query(g,predicate="intersects")
+            if len(hits): ndz_hits[v]=int(len(hits))
+audit={"source":"https://czmp.ncscm.res.in/","method":"Explicit NDZ labels only; polygon intersection includes boundary touches. No derived buffer or legal determination.","layerInventory":[{"kind":k,"layer":l,"features":n} for (k,l),n in sorted(inventory.items())],"ndzLabels":[{"kind":k,"layer":l,"features":n} for (k,l),n in sorted(ndz_labels.items())],"ndzPolygonFeatures":len(ndz_geoms),"intersectingVillageCodes":ndz_hits,"status":"research extract only" if ndz_geoms else "no explicitly labelled NDZ polygons identified in extract"}
+pathlib.Path("coastal-ndz-audit.json").write_text(json.dumps(audit,indent=2))
+print("NDZ audit",audit["status"],len(ndz_geoms),len(ndz_hits))
