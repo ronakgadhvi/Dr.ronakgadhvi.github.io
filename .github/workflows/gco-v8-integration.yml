@@ -1,0 +1,35 @@
+name: GCO V8 integration audit
+on:
+  push:
+    branches: [gco-v8-home]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
+      - run: |
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const b=await chromium.launch({headless:true});
+            const p=await b.newPage({viewport:{width:390,height:844}});
+            const errors=[];p.on('pageerror',e=>errors.push(e.message));
+            const base='http://localhost:8000/carbon-observatory/';
+            async function go(path){const r=await p.goto(base+path);if(!r.ok())throw Error(path+' HTTP '+r.status());}
+            async function has(sel,s){await p.waitForFunction(([sel,s])=>document.querySelector(sel)?.textContent.includes(s),[sel,s]);}
+            await go('global-projects.html');await has('#status','12,015 matching');
+            await go('methodology-evidence.html');await has('#status','476 source labels');
+            await go('gujarat-projects.html');await p.waitForFunction(()=>document.body.innerText.includes('101'));
+            await go('farmer-opportunity.html?district=458&taluka=3722');await p.click('#run');await has('#result','Agroforestry');await p.click('#lang');await has('#result','કૃષિ');await p.click('#econ');await has('#count','0/6');await p.check('#c0');await has('#count','1/6');await p.click('#lang');await has('#count','તૈયારી');
+            await go('project-economics.html');await p.waitForURL('**/project-readiness.html');
+            await go('funding-proximity.html?district=458');await has('#count','23 candidate');await has('#locContext','458');
+            await go('location-intelligence.html?district=458');await p.waitForFunction(()=>document.querySelector('#district')?.value==='458');await p.waitForFunction(()=>document.querySelector('#developer-pathway a[data-path]')?.href.includes('district=458'));
+            if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
