@@ -1,4 +1,111 @@
 {
+  "candidateStats": {
+    "records": 0,
+    "sourceStatuses": {},
+    "explicitRegisteredCertified": 0,
+    "issuingProjects": 0,
+    "issued": 0,
+    "retired": 0,
+    "remaining": 0,
+    "missingIssued": 0,
+    "missingRetired": 0,
+    "missingRemaining": 0
+  },
+  "screenedTitleStats": {
+    "records": 0,
+    "sourceStatuses": {},
+    "explicitRegisteredCertified": 0,
+    "issuingProjects": 0,
+    "issued": 0,
+    "retired": 0,
+    "remaining": 0,
+    "missingIssued": 0,
+    "missingRetired": 0,
+    "missingRemaining": 0
+  },
+  "screenedByRegistry": {
+    "ACR": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    },
+    "ART": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    },
+    "CAR": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    },
+    "GOLD": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    },
+    "ISO": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    },
+    "VCS": {
+      "records": 0,
+      "sourceStatuses": {},
+      "explicitRegisteredCertified": 0,
+      "issuingProjects": 0,
+      "issued": 0,
+      "retired": 0,
+      "remaining": 0,
+      "missingIssued": 0,
+      "missingRetired": 0,
+      "missingRemaining": 0
+    }
+  },
+  "excludedTitleIDs": [
+    "GS2422",
+    "GS2424",
+    "VCS297"
+  ],
+  "ambiguousTitleIDs": [
+    "VCS733"
+  ],
+  "screenedRecords": [],
   "source": "https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx",
   "cutoff": "2026-10-31",
   "sha256": "abf766875418ac9d855a225771fca1901d86a4181094d2593d5c00d1d66bb8cf",
