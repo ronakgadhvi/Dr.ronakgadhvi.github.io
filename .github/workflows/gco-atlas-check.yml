@@ -6,6 +6,9 @@ on:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/admin-reconciliation*.js'
       - 'carbon-observatory/location-evidence*'
+      - 'carbon-observatory/environment-profile*'
+      - 'carbon-observatory/environment-data/**'
+      - 'scripts/gco_environment*'
       - 'carbon-observatory/census-screening.json'
       - 'scripts/gco_location_evidence*'
       - 'carbon-observatory/admin-data/**'
@@ -18,6 +21,9 @@ on:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/admin-reconciliation*.js'
       - 'carbon-observatory/location-evidence*'
+      - 'carbon-observatory/environment-profile*'
+      - 'carbon-observatory/environment-data/**'
+      - 'scripts/gco_environment*'
       - 'carbon-observatory/census-screening.json'
       - 'scripts/gco_location_evidence*'
       - 'carbon-observatory/admin-data/**'
@@ -44,6 +50,7 @@ jobs:
           node scripts/gco_admin_reconcile.cjs --check
           node scripts/gco_location_evidence.test.cjs
           node scripts/gco_location_evidence.cjs --check
+          node scripts/gco_environment_check.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - name: Test atlas and local links
@@ -94,6 +101,25 @@ jobs:
             assert(await local.getByRole('link',{name:'PCA 6672'}).count());
             assert((await local.innerText()).includes('BAKHALKA · LGD 157701'));
             assert((await local.innerText()).includes('Postal PIN not imported'));
+            const env=local.locator('.gco-env');
+            await env.locator('.gco-env-donut').waitFor({timeout:30000});
+            assert((await env.innerText()).includes('968 ha'));
+            assert((await env.innerText()).includes('619.9 ha'));
+            assert((await env.innerText()).includes('1 / 1 indexed villages classified'));
+            assert(await env.getByRole('link',{name:'Zanaga et al. (2022) · ESA WorldCover 2021 v200'}).count());
+            await page.getByLabel('Land-cover theme').selectOption('dominant');
+            await page.waitForFunction(()=>document.querySelector('#map').dataset.environmentTheme==='dominant',{},{timeout:30000});
+            assert((await page.locator('#adminThemeStatus').innerText()).includes('Dominant') || (await page.locator('#adminThemeStatus').innerText()).includes('Cropland'));
+            await page.getByLabel('Land-cover theme').selectOption('40');
+            await page.waitForFunction(()=>document.querySelector('#map').dataset.environmentTheme==='40',{},{timeout:30000});
+            assert((await page.locator('#adminThemeStatus').innerText()).includes('75–100%'));
+            await page.getByLabel('Land-cover theme').selectOption('');
+
+            await env.getByText('Restoration screening considerations',{exact:true}).click();
+            await env.getByRole('button',{name:'View farm map'}).click();
+            assert.equal(await page.locator('#atlasMode').inputValue(),'farm');
+            assert.equal(await page.locator('#legend input:checked').count(),1);
+
             assert.equal(await page.locator('#district').inputValue(),historicalDistrict);
             await local.getByRole('button',{name:'View linked GP polygon'}).click();
             await page.waitForFunction(()=>!document.querySelector('#adminCurrentProfile').hidden&&document.querySelector('#adminCurrentProfile h3')?.textContent==='BAKHALKA'&&document.querySelector('#adminCurrentProfile').textContent.includes('157701'),{},{timeout:90000});
@@ -102,6 +128,13 @@ jobs:
             await coverage.goto('http://localhost:8765/carbon-observatory/geoatlas-status.html');
             await coverage.locator('#gcoStateCoverage .gco-evidence-metric').first().waitFor({timeout:30000});
             assert.equal(await coverage.locator('.gco-district-coverage').count(),34);
+            await coverage.locator('#gcoEnvironmentalCoverage .gco-env-district-row').first().waitFor({timeout:30000});
+            assert.equal(await coverage.locator('#gcoEnvironmentalCoverage .gco-env-district-row').count(),34);
+            await coverage.getByLabel('Compare land-cover class').selectOption('95');
+            await coverage.getByLabel('Comparison measure').selectOption('ha');
+            assert((await coverage.locator('#gcoEnvironmentalCoverage .gco-env-district-row').first().innerText()).includes('ha'));
+            assert((await coverage.locator('#gcoEnvironmentalCoverage').innerText()).includes('17,964 / 18,489 indexed villages classified'));
+
             await coverage.close();
             await page.selectOption('#adminOverlay','');
             await page.selectOption('#district',{label:'Bhavnagar'});

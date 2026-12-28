@@ -70,7 +70,7 @@ async function render(host,context){
   else g=context.kind==="taluka"?ev.talukas[context.code]:context.kind==="district"?ev.districts[context.code]:ev.state;
   if(!g)throw Error("No evidence group");if(!host.isConnected)return;host.replaceChildren();
   const banner=make("div",null,"gco-evidence-banner");banner.append(make("span",context.kind==="state"?"ADMINISTRATIVE COVERAGE":"SOURCE YEARS"),make("strong",context.kind==="state"?"Gujarat":"Census 2011 · LGD 2026"));host.append(banner);
-  renderCoverage(host,g,ev);demographic(host,g,ev,context,v?.m.row,v?.m.status);gpInfo(host,g,ev,context,v);
+  renderCoverage(host,g,ev);const env=make("div");host.append(env);window.GCOEnvironment.render(env,{...context,indexed:g.indexed,geometryRetrieved:ev.gisRetrieved.village});demographic(host,g,ev,context,v?.m.row,v?.m.status);gpInfo(host,g,ev,context,v);
  }catch(e){if(host.isConnected)host.replaceChildren(make("p","Location evidence unavailable: "+e.message,"gco-evidence-warn"))}
 }
 async function stateCoverage(host){
