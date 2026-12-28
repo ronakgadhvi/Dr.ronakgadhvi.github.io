@@ -5,6 +5,9 @@ on:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/admin-reconciliation*.js'
+      - 'carbon-observatory/location-evidence*'
+      - 'carbon-observatory/census-screening.json'
+      - 'scripts/gco_location_evidence*'
       - 'carbon-observatory/admin-data/**'
       - 'carbon-observatory/lgd-screening.json'
       - 'carbon-observatory/geoatlas-status.html'
@@ -14,6 +17,9 @@ on:
     paths:
       - 'carbon-observatory/open-geoatlas.html'
       - 'carbon-observatory/admin-reconciliation*.js'
+      - 'carbon-observatory/location-evidence*'
+      - 'carbon-observatory/census-screening.json'
+      - 'scripts/gco_location_evidence*'
       - 'carbon-observatory/admin-data/**'
       - 'carbon-observatory/lgd-screening.json'
       - 'scripts/gco_admin_reconcile*'
@@ -36,6 +42,8 @@ jobs:
         run: |
           node scripts/gco_admin_reconcile.test.cjs
           node scripts/gco_admin_reconcile.cjs --check
+          node scripts/gco_location_evidence.test.cjs
+          node scripts/gco_location_evidence.cjs --check
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - name: Test atlas and local links
@@ -79,7 +87,22 @@ jobs:
             await page.selectOption('#adminVillage','516559');
             await page.waitForFunction(()=>document.querySelector('#adminCurrentProfile').textContent.includes('Bakhalka — LGD village'),{},{timeout:90000});
             assert((await page.locator('#adminCurrentProfile').innerText()).includes('516559'));
+            await page.locator('#adminCurrentProfile .gco-evidence-metric').filter({hasText:'Population'}).waitFor({timeout:30000});
+            const local=page.locator('#adminCurrentProfile');
+            assert((await local.innerText()).includes('1,510'));
+            assert((await local.innerText()).includes('250'));
+            assert(await local.getByRole('link',{name:'PCA 6672'}).count());
+            assert((await local.innerText()).includes('BAKHALKA · LGD 157701'));
+            assert((await local.innerText()).includes('Postal PIN not imported'));
             assert.equal(await page.locator('#district').inputValue(),historicalDistrict);
+            await local.getByRole('button',{name:'View linked GP polygon'}).click();
+            await page.waitForFunction(()=>document.querySelector('#adminCurrentProfile').textContent.includes('157701'),{},{timeout:90000});
+            assert.equal(await page.locator('#adminOverlay').inputValue(),'panchayat');
+            const coverage=await browser.newPage();
+            await coverage.goto('http://localhost:8765/carbon-observatory/geoatlas-status.html');
+            await coverage.locator('#gcoStateCoverage .gco-evidence-metric').first().waitFor({timeout:30000});
+            assert.equal(await coverage.locator('.gco-district-coverage').count(),34);
+            await coverage.close();
             await page.selectOption('#adminOverlay','');
             await page.selectOption('#district',{label:'Bhavnagar'});
             await page.waitForFunction(()=>document.body.innerText.includes('Bhavnagar — detailed map'),{},{timeout:90000});

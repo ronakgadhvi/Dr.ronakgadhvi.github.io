@@ -1,0 +1,10 @@
+"use strict";
+const assert=require("node:assert/strict"),e=require("../carbon-observatory/location-evidence-core.js");
+const c={fields:["TOT_P"],villages:{"001":{name:"Bakhalka",values:[100],catalog:"x"},"002":{name:"Test (A)",values:[200],catalog:"x"},"003":{name:"Changed",values:[300],catalog:"x"},"004":{name:"Empty",values:[0],catalog:"x"}}};
+assert.equal(e.censusMatch({name:"BAKHALKA",census:"001",censusUnique:true},c).status,"linked");
+assert.equal(e.censusMatch({name:"Test A",census:"002",censusUnique:true},c).status,"linked");
+assert.equal(e.censusMatch({name:"New name",census:"003",censusUnique:true},c).status,"nameReview");
+assert.equal(e.censusMatch({name:"Bakhalka",census:"001",censusUnique:false},c).status,"ambiguous");
+assert.equal(e.censusMatch({name:"Not found",census:"999",censusUnique:true},c).status,"absent");
+assert.equal(e.censusMatch({name:"Empty",census:"004",censusUnique:true},c).row.values[0],0);
+console.log("Census match safeguards passed");
