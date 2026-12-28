@@ -17,6 +17,7 @@ function bar(host,label,n,d,color,unit=""){
  const p=pct(n,d),row=make("div",null,"gco-evidence-bar"),h=make("div",null,"gco-evidence-bar-head");h.append(make("span",label),make("b",p===null?"Unavailable":fmt(n)+" / "+fmt(d)+(unit?" "+unit:"")+" · "+fmt(p)+"%"));const track=make("div",null,"gco-evidence-track"),fill=make("div",null,"gco-evidence-fill "+color);fill.style.width=(p===null?0:Math.max(0,Math.min(100,p)))+"%";track.append(fill);row.append(h,track);host.append(row);
 }
 function citations(host,catalogs){
+ if(catalogs.length===1){line(host,["Official district source: ",link("https://censusindia.gov.in/nada/index.php/catalog/"+encodeURIComponent(catalogs[0]),"PCA "+catalogs[0])]);return}
  const d=make("details",null,"gco-citations"),s=make("summary","Census 2011 source catalogue"+(catalogs.length!==1?"s":"")+" ("+catalogs.length+")");d.append(s);const p=make("div",null,"gco-citation-list");
  for(const id of catalogs)p.append(link("https://censusindia.gov.in/nada/index.php/catalog/"+encodeURIComponent(id),"PCA "+id));d.append(p);host.append(d);
 }
