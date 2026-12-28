@@ -1,0 +1,62 @@
+name: GCO V7.5 browser validation
+on:
+  push:
+    branches: [gco-v7.5-location]
+  pull_request:
+    paths: ['carbon-observatory/**', '.github/workflows/gco-v75-check.yml']
+  workflow_dispatch:
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8765 > /tmp/gco-server.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          const assert=require('node:assert/strict');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            try{
+              const page=await browser.newPage({viewport:{width:1280,height:900}});
+              const errors=[];page.on('pageerror',e=>errors.push(e.message));
+              const url='http://localhost:8765/carbon-observatory/location-intelligence.html';
+              await page.goto(url);
+              await page.waitForFunction(()=>!document.querySelector('#district').disabled);
+              assert.equal(await page.locator('#district option').count(),35);
+              await page.selectOption('#district','458');
+              assert.equal(await page.locator('#taluka option').count(),9);
+              await page.waitForFunction(()=>document.querySelector('#finance-data').textContent.includes('13.37'));
+              await page.waitForFunction(()=>document.querySelector('#restoration-data').textContent.includes('77,315.32'));
+              await page.waitForFunction(()=>document.querySelector('#evidence').textContent.includes('1,163,824')||document.querySelector('#evidence').textContent.includes('11,63,824'));
+              await page.selectOption('#taluka',{index:1});
+              await page.selectOption('#village',{index:1});
+              await page.waitForFunction(()=>document.querySelector('#evidence').textContent.includes('Historical demographics'));
+              await page.fill('#plat','23');await page.fill('#plon','72');
+              await page.fill('#facilities','Test facility,23,72,https://example.com');
+              await page.click('#screen');
+              assert.match(await page.locator('#industrial-status').innerText(),/1 within radius/);
+              await page.click('#reset');
+              await page.waitForFunction(()=>document.querySelector('#heading').textContent==='Gujarat');
+              await page.evaluate(()=>{window.print=()=>{}});
+              await page.click('#print-report');
+              await page.emulateMedia({media:'print'});
+              assert.equal(await page.locator('#report-brand').isVisible(),true);
+              await page.pdf({path:'gco-test-report.pdf',format:'A4',printBackground:true});
+              await page.emulateMedia({media:'screen'});
+              await page.setViewportSize({width:390,height:844});
+              assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
+              assert.deepEqual(errors,[]);
+            }finally{await browser.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gco-test-report
+          path: gco-test-report.pdf
