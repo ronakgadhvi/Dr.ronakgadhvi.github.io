@@ -52,6 +52,27 @@ jobs:
               await page.setViewportSize({width:390,height:844});
               assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true);
               assert.deepEqual(errors,[]);
+              await page.goto(url+'?district=449&taluka=3722&village=506426');
+              await page.waitForFunction(()=>document.querySelector('#coastal-measurements').textContent.includes('64.3358')||document.querySelector('#coastal-measurements').textContent.includes('64.336'));
+              assert.match(await page.locator('#coastal-measurements').innerText(),/6.7722%/);
+              await page.waitForFunction(()=>!document.querySelector('#print-report').disabled);
+              await page.emulateMedia({media:'print'});
+              assert.equal(await page.locator('#coastal-measurements').isVisible(),true);
+              await page.pdf({path:'gco-coastal-test-report.pdf',format:'A4',printBackground:true});
+              await page.emulateMedia({media:'screen'});
+              assert.deepEqual(errors,[]);
+              const atlas=await browser.newPage({viewport:{width:1280,height:900}});
+              const atlasErrors=[];atlas.on('pageerror',e=>atlasErrors.push(e.message));
+              await atlas.goto('http://localhost:8765/carbon-observatory/open-geoatlas.html',{waitUntil:'domcontentloaded'});
+              await atlas.locator('#ndzResearchToggle').check();
+              await atlas.waitForFunction(()=>document.querySelector('#ndzResearchStatus').textContent.includes('source polygon features displayed'),{},{timeout:120000});
+              assert.ok(await atlas.locator('.leaflet-ndzResearch-pane path').count()>0);
+              await atlas.locator('#ndzResearchToggle').uncheck();
+              assert.equal(await atlas.locator('.leaflet-ndzResearch-pane path').count(),0);
+              await atlas.getByLabel('CRZ-IA · 50 m mangrove buffer',{exact:false}).check();
+              await atlas.waitForFunction(()=>document.querySelector('#crzResearchControls').textContent.includes('4,624 features'),{},{timeout:120000});
+              assert.deepEqual(atlasErrors,[]);
+
             }finally{await browser.close()}
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
@@ -59,4 +80,6 @@ jobs:
         if: always()
         with:
           name: gco-test-report
-          path: gco-test-report.pdf
+          path: |
+            gco-test-report.pdf
+            gco-coastal-test-report.pdf
