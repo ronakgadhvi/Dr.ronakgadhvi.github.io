@@ -18,4 +18,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: coastal-screening-audit
-          path: coastal-screening-audit.json
+          path: |
+            coastal-screening-audit.json
+            coastal-village-screening.json
