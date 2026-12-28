@@ -21,3 +21,4 @@ jobs:
           path: |
             coastal-screening-audit.json
             coastal-village-screening.json
+            coastal-ndz-audit.json
