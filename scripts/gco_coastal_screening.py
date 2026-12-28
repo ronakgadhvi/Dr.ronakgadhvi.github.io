@@ -93,3 +93,25 @@ if ndz_geoms:
 audit={"source":"https://czmp.ncscm.res.in/","method":"Explicit NDZ labels only; polygon intersection includes boundary touches. No derived buffer or legal determination.","layerInventory":[{"kind":k,"layer":l,"features":n} for (k,l),n in sorted(inventory.items())],"ndzLabels":[{"kind":k,"layer":l,"features":n} for (k,l),n in sorted(ndz_labels.items())],"ndzPolygonFeatures":len(ndz_geoms),"intersectingVillageCodes":ndz_hits,"status":"research extract only" if ndz_geoms else "no explicitly labelled NDZ polygons identified in extract"}
 pathlib.Path("coastal-ndz-audit.json").write_text(json.dumps(audit,indent=2))
 print("NDZ audit",audit["status"],len(ndz_geoms),len(ndz_hits))
+
+# Equal-area measurement of the union of NDZ overlaps, avoiding double counting.
+from shapely.ops import transform, unary_union
+from pyproj import Transformer
+project=Transformer.from_crs("EPSG:4326","EPSG:6933",always_xy=True).transform
+areas={}
+for item in manifest["village"]["districts"]:
+    for f in json.loads((root/"admin-data"/item["file"]).read_text())["features"]:
+        v=code(f.get("properties",{}).get("LGD identifier"))
+        if v not in ndz_hits: continue
+        g=make_valid(shape(f["geometry"]))
+        pieces=[g.intersection(ndz_geoms[int(i)]) for i in ndz_tree.query(g,predicate="intersects")]
+        overlap=unary_union(pieces)
+        village_area=transform(project,g).area/10000
+        area=transform(project,overlap).area/10000
+        assert area<=village_area+0.01
+        areas[v]={"district":matched[v]["district"],"taluka":matched[v]["taluka"],"ndzHa":round(area,4),"villageHa":round(village_area,4),"sharePct":round(100*area/village_area,4) if village_area else None}
+audit["areas"]=areas
+audit["areaMethod"]="Union of intersected simplified source polygons, EPSG:6933 equal-area projection; approximate research measurement, not cadastral or legal area."
+audit["positiveAreaVillages"]=sum(r["ndzHa"]>0 for r in areas.values())
+pathlib.Path("coastal-ndz-audit.json").write_text(json.dumps(audit,indent=2))
+print("NDZ measured villages",len(areas),"positive area",audit["positiveAreaVillages"])
