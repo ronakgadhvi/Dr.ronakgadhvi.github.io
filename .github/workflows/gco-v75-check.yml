@@ -66,9 +66,9 @@ jobs:
               await atlas.goto('http://localhost:8765/carbon-observatory/open-geoatlas.html',{waitUntil:'domcontentloaded'});
               await atlas.locator('#ndzResearchToggle').check();
               await atlas.waitForFunction(()=>document.querySelector('#ndzResearchStatus').textContent.includes('source polygon features displayed'),{},{timeout:120000});
-              assert.ok(await atlas.locator('.leaflet-ndzResearch-pane path').count()>0);
+              assert.ok(await atlas.locator('.leaflet-ndzResearch-pane path.leaflet-interactive').count()>0);
               await atlas.locator('#ndzResearchToggle').uncheck();
-              assert.equal(await atlas.locator('.leaflet-ndzResearch-pane path').count(),0);
+              assert.equal(await atlas.locator('.leaflet-ndzResearch-pane path.leaflet-interactive').count(),0);
               await atlas.getByLabel('CRZ-IA · 50 m mangrove buffer',{exact:false}).check();
               await atlas.waitForFunction(()=>document.querySelector('#crzResearchControls').textContent.includes('4,624 features'),{},{timeout:120000});
               assert.deepEqual(atlasErrors,[]);
