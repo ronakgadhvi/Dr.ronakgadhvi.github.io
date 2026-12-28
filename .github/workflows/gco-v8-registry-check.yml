@@ -1,0 +1,19 @@
+name: GCO V8 registry browser checks
+on:
+  push:
+    branches: [gco-v8-home]
+    paths: ['carbon-observatory/global-projects.html', '.github/workflows/gco-v8-registry-check.yml']
+  workflow_dispatch:
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python -m http.server 8000 > /tmp/gco-server.log 2>&1 &
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{const b=await chromium.launch({headless:true});try{const p=await b.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://localhost:8000/carbon-observatory/global-projects.html');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('12,015 matching'));await p.click('#india');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('2,019 matching'));await p.click('#gujarat');console.log('Gujarat:',await p.locator('#status').innerText());await p.click('#reset');await p.check('#registered');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('4,613 matching'));await p.click('#reset');if(await p.locator('#methods button').count()===0)throw Error('No methodology controls');await p.locator('#methods button').first().click();console.log('Methodology filter:',await p.locator('#status').innerText());await p.goto('http://localhost:8000/carbon-observatory/global-projects.html?registry=VCS');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('5,352 matching'));if(errors.length)throw Error(errors.join(';'));}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})
+          JS
