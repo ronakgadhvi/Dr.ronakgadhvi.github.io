@@ -4,7 +4,7 @@
 window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictChange}){
  const panel=document.createElement("section");panel.id="adminCurrentProfile";panel.hidden=true;right.insertBefore(panel,heading);
  const layerSelect=el("adminOverlay"),districtSelect=el("adminDistrict"),talukaSelect=el("adminTaluka"),villageSelect=el("adminVillage"),status=el("adminStatus");
- const api=window.GCOAdmin,cache=new Map();let manifest,audit,dir,adminLayer,selectedLayer,seq=0,features=[],ready=false;
+ const api=window.GCOAdmin,cache=new Map();let manifest,audit,dir,adminLayer,selectedLayer,seq=0,features=[],ready=false,themeEpoch=0;
  map.createPane("newAdmin");map.getPane("newAdmin").style.zIndex=625;
  const normalize=x=>String(x||"").toLowerCase().replace(/[^a-z]/g,"").replace(/^ahmadabad$/,"ahmedabad").replace(/^kutch$/,"kachchh").replace(/^aravalli$/,"arvalli").replace(/^sabarkantha$/,"sabarkantha").replace(/^dohad$/,"dahod").replace(/^dang$/,"dangs");
  const sorted=xs=>xs.sort((a,b)=>a.name.localeCompare(b.name,"en")||a.code.localeCompare(b.code));
@@ -14,7 +14,7 @@ window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictCh
  const activeTaluka=()=>dir?.talukas.get(talukaSelect.value);
  const activeVillage=()=>dir?.villages.get(villageSelect.value);
  function removeSelected(){if(selectedLayer)map.removeLayer(selectedLayer);selectedLayer=null}
- function removeLayers(){if(adminLayer)map.removeLayer(adminLayer);adminLayer=null;removeSelected()}
+ function removeLayers(){themeEpoch++;if(adminLayer)map.removeLayer(adminLayer);adminLayer=null;removeSelected();el("adminThemeStatus").replaceChildren();el("map").dataset.environmentTheme=""}
  function info(title,entries,kind,note,context){
   panel.hidden=false;panel.replaceChildren();
   const h=document.createElement("h3");h.textContent=title;panel.append(h);if(context){const host=document.createElement("div");panel.append(host);window.GCOLocationUI.render(host,{...context,lgdDate:audit.directoryDate})}
@@ -48,6 +48,7 @@ window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictCh
   villageSelect.disabled=!activeTaluka();
  }
  function rebuildDistricts(wanted="",wantedTaluka=""){
+  el("adminThemeLabel").hidden=!current();el("adminThemeStatus").hidden=!current();
   districtSelect.replaceChildren(new Option("Select district",""));
   el("adminTalukaLabel").hidden=!current();el("adminVillageLabel").hidden=layerSelect.value!=="village";
   if(!ready||!layerSelect.value)return;
@@ -73,6 +74,26 @@ window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictCh
    map.fitBounds(layer.getBounds(),{padding:[25,25]});
   }
  }
+ const outlineStyle={color:"#075985",weight:1.5,fillColor:"#38bdf8",fillOpacity:.12,dashArray:null};
+ async function updateTheme(){
+  const e=++themeEpoch,target=adminLayer,mode=el("adminTheme").value,kind=layerSelect.value;
+  const status=el("adminThemeStatus");status.replaceChildren();el("map").dataset.environmentTheme="";
+  if(!target||!current())return;
+  const byFeature=new Map(features.map(x=>[x.feature,x.match?.record]));
+  function restore(){target.eachLayer(l=>{l.setStyle(outlineStyle);const tip=document.createElement("span");tip.textContent=byFeature.get(l.feature)?.name||l.feature.properties.name||"Unnamed";l.getTooltip()?.setContent(tip)})}
+  restore();if(!mode)return;
+  status.textContent="Loading linked thematic data…";
+  try{
+   const data=await window.GCOEnvironment.thematic(kind,districtSelect.value,audit.directoryDate,audit.geometryRetrieved.village);
+   if(e!==themeEpoch||target!==adminLayer)return;
+   target.eachLayer(l=>{
+    const record=byFeature.get(l.feature);const v=window.GCOEnvironment.symbol(data[record?.code],mode);
+    l.setStyle({color:"#325e50",weight:1.1,fillColor:v.color,fillOpacity:v.missing ? .42 : .8,dashArray:v.missing?"3 3":null});
+    const tip=document.createElement("span");tip.textContent=(record?.name||"Unnamed")+" · "+v.label;l.getTooltip()?.setContent(tip);
+   });
+   window.GCOEnvironment.legend(status,mode,kind);el("map").dataset.environmentTheme=mode;
+  }catch(err){if(e===themeEpoch){status.textContent="Thematic map unavailable: "+err.message;restore()}}
+ }
  function mapFeatures(items){
   removeLayers();
   if(!items.length)return;
@@ -81,7 +102,7 @@ window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictCh
    const item=lookup.get(f),tip=document.createElement("span");tip.textContent=item?.match?.record?.name||f.properties.name||"Unnamed";l.bindTooltip(tip,{sticky:true});
    l.on("click",e=>{L.DomEvent.stopPropagation(e);if(item)chooseFeature(item,l)})
   }}).addTo(map);
-  if(adminLayer.getBounds().isValid())map.fitBounds(adminLayer.getBounds(),{padding:[25,25]});
+  if(adminLayer.getBounds().isValid())map.fitBounds(adminLayer.getBounds(),{padding:[25,25]});updateTheme();
  }
  function drawCurrent(){
   const kind=layerSelect.value,d=activeDistrict();if(!d)return;
@@ -135,6 +156,7 @@ window.initGCOAdminOverlay=function({map,right,heading,el,onHistoricalDistrictCh
  districtSelect.onchange=()=>{rebuildTalukas();loadDistrict()};
  talukaSelect.onchange=()=>{rebuildVillages();loadDistrict()};
  villageSelect.onchange=()=>loadDistrict();
+ el("adminTheme").onchange=updateTheme;
  onHistoricalDistrictChange(historicalDistrict);
  Promise.all(["admin-data/manifest.json","admin-data/reconciliation.json","lgd-screening.json"].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error(url+" HTTP "+r.status);return r.json()}))).then(([m,a,d])=>{
   manifest=m;audit=a;dir=api.directory(d);
