@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate district and registry evidence models
-        run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs tests/gco-project-roadmap.test.cjs tests/gco-connection-hub.test.cjs
+        run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs tests/gco-project-roadmap.test.cjs tests/gco-connection-hub.test.cjs tests/gco-documentation-toolkit.test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -74,6 +74,24 @@ jobs:
             await go('discover.html');await p.selectOption('#kind','3');await p.selectOption('#district','Jamnagar');await p.waitForFunction(()=>document.querySelector('#hubDiscover')?.href.includes('path=biochar')&&document.querySelector('#hubDiscover')?.href.includes('district=447'));
             await go('index.html');await p.waitForFunction(()=>document.querySelector('#farmerHub')?.href.includes('role=farmer'));await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#developerHub')?.href.includes('lang=gu'));
             console.log('Connection hub: role-specific marks, 13 pathways, 34 districts, bilingual, print, mobile and safe handoffs verified');
+            await go('documentation-toolkit.html?template=baseline&path=biochar&district=458&lang=gu');
+            await has('#sheetTitle','ક્ષેત્ર સર્વે અને આધારરેખા યોજના');await has('#preview','કાચા માલ');await has('#locContext','સાબરકાંઠા');await has('#docCount','51');
+            if(await p.locator('#docList button').count()!==8||await p.locator('#path option').count()!==14)throw Error('Toolkit structure mismatch');
+            if(await p.locator('input,form,textarea').count()!==0)throw Error('Toolkit contains sensitive inputs or forms');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Toolkit mobile overflow');
+            await p.click('#lang');await has('#sheetTitle','Field survey and baseline plan');await has('#preview','feedstock origin');
+            await p.locator('#docList button[data-id="pdd"]').click();await has('#sheetTitle','Project design document');await p.selectOption('#exportScope','all');await p.selectOption('#exportLang','both');
+            await p.emulateMedia({media:'print'});if(!(await p.locator('#printReport').isVisible())||await p.locator('#printReport .print-doc').count()!==8)throw Error('Full printable pack missing');await p.emulateMedia({media:'screen'});
+            const [dl]=await Promise.all([p.waitForEvent('download'),p.click('#download')]);if(dl.suggestedFilename()!=='GCO-documentation-pack-both.txt')throw Error('Wrong worksheet export filename');
+            const data=require('node:fs').readFileSync(await dl.path(),'utf8');if(!data.includes('Project concept note')||!data.includes('પ્રોજેક્ટ વિચાર નોંધ')||!data.includes('Project design document (PDD) outline')||!data.includes('Not an official programme form')||data.includes('district=458'))throw Error('Worksheet pack missing or contained unwanted context');
+            await p.selectOption('#exportScope','current');await p.selectOption('#exportLang','gu');
+            const [one]=await Promise.all([p.waitForEvent('download'),p.click('#download')]);if(one.suggestedFilename()!=='GCO-pdd-gu.txt')throw Error('Wrong single worksheet filename');
+            await p.selectOption('#path','erw');await has('#preview','weathering evidence');await p.waitForFunction(()=>document.querySelector('#hub')?.href.includes('path=erw'));
+            await go('documentation-toolkit.html?template=bad&path=bad&district=999999');await has('#selectionNotice','Unknown template');
+            await go('project-roadmap.html?path=rice&district=458&lang=gu');await p.click('#steps button:nth-child(3)');await p.waitForFunction(()=>document.querySelector('#toolkit')?.href.includes('template=baseline')&&document.querySelector('#toolkit')?.href.includes('path=rice'));
+            await go('connection-hub.html?role=farmer&path=soil&district=458');await p.waitForFunction(()=>document.querySelector('#toolkitLink')?.href.includes('template=farmer')&&document.querySelector('#toolkitLink')?.href.includes('district=458'));await p.click('#developer');await p.waitForFunction(()=>document.querySelector('#toolkitLink')?.href.includes('template=concept'));
+            await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#toolkitHome')?.href.includes('lang=gu'));
+            console.log('Documentation toolkit: 8 worksheets, 51 prompts, 13 pathways, bilingual text downloads, print pack, mobile and context handoffs verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
