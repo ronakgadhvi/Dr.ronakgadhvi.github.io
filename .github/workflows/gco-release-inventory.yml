@@ -1,0 +1,48 @@
+name: GCO release inventory (diagnostic, not clearance)
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'carbon-observatory/**'
+      - 'scripts/gco_release_*'
+      - 'tests/test_gco_release_inventory.py'
+      - '.github/workflows/gco-release-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Test static inventory rules
+        run: python tests/test_gco_release_inventory.py
+      - name: Inventory current GCO assets and ancestor-history paths
+        run: python scripts/gco_release_inventory.py --out /tmp/gco-release-inventory.json
+      - run: npm install --no-save playwright
+      - run: npx playwright install --with-deps chromium
+      - name: Review all current GCO HTML landing states without external requests
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 >/tmp/gco-release-http.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for i in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:8000/carbon-observatory/index.html >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --silent --fail http://127.0.0.1:8000/carbon-observatory/index.html >/dev/null
+          node scripts/gco_release_browser.cjs /tmp/gco-release-inventory.json /tmp/gco-release-browser.json
+      - name: Archive diagnostic findings
+        uses: actions/upload-artifact@v4
+        with:
+          name: gco-release-diagnostics
+          path: |
+            /tmp/gco-release-inventory.json
+            /tmp/gco-release-browser.json
+          retention-days: 14
+      - name: Record release decision
+        run: |
+          echo '## Release decision: HOLD' >> "$GITHUB_STEP_SUMMARY"
+          echo 'A successful diagnostic workflow means inventory and landing-state review executed, not that findings are resolved. Review the JSON artifacts and issue #21. Public deployment and source-rights clearance remain blocked.' >> "$GITHUB_STEP_SUMMARY"
