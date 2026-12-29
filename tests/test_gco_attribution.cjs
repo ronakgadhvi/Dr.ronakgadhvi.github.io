@@ -1,0 +1,14 @@
+const assert=require('node:assert/strict');
+const api=require('../carbon-observatory/gco-attribution.js');
+const meta=api.info('Original resource','documentation-toolkit.html',new Date('2026-12-29T00:00:00Z'));
+assert.match(meta.preferred_citation,/Gujarat Carbon Observatory/);
+assert.match(meta.page,/documentation-toolkit\.html$/);
+assert.match(meta.rights,/not ownership/);
+const t=api.text(Array.from({length:32},(_,i)=>'line '+i).join('\n'),meta);
+assert.match(t,/સૂચિત સંદર્ભ/);assert.equal((t.match(/Prepared with GCO/g)||[]).length,2);
+assert.match(t,/Source rights/);assert.match(t,/line 31/);
+const j=JSON.parse(api.json({value:12},meta));assert.equal(j.data.value,12);assert.equal(j.gco_attribution.version,meta.version);
+const c=api.csv([['Title','URL'],['Test, "quoted"','https://example.org'],['=HYPERLINK("bad")','source']],meta);
+assert.match(c,/"Test, ""quoted"""/);assert.match(c,/"GCO publisher/);assert.match(c,/"'=HYPERLINK/);
+assert.equal(api.info('x','page.html?private=123').page.endsWith('/index.html'),true);
+console.log('GCO attribution format, preservation, repeated credit and citation tests passed');

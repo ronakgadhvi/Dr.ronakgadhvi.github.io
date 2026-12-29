@@ -12,6 +12,10 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validate district and registry evidence models
         run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs tests/gco-project-roadmap.test.cjs tests/gco-connection-hub.test.cjs tests/gco-documentation-toolkit.test.cjs
+      - name: Validate attribution, raw-download gates and export formats
+        run: |
+          python tests/test_gco_attribution.py
+          node tests/test_gco_attribution.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -107,6 +111,18 @@ jobs:
             await go('chapter-17.html');if(await p.locator('a[href="chapter-17-decisions.csv"]').count())throw Error('Broken download remains linked');
             await go('data-centre.html');if(await p.locator('a[href="chapter-17-decisions.csv"]').count())throw Error('Broken download remains in catalogue');
             console.log('Legacy regression: income simulators retired, physical calculators retained, charts and missing-download notices verified');
+            await go('learn.html?lang=gu');await has('#lessonTitle','જલવાયુ');if(await p.locator('#steps button').count()!==12)throw Error('Academy lesson count');
+            await p.locator('[data-answer="0"]').click();await has('#progressText','1 જ્ઞાન તપાસ');await p.click('#lang');await has('#lessonTitle','Climate');await has('#progressText','1 of 12');await p.click('#next');await has('#lessonTitle','What is one');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Academy mobile overflow');
+            await p.locator('#sourceDetails summary').click();if(await p.locator('#sourceList a').count()<2)throw Error('Academic sources missing');
+            await p.emulateMedia({media:'print'});if(!(await p.locator('#printStudy').isVisible())||await p.locator('#printStudy article').count()!==12||!(await p.locator('.gco-print-mark').isVisible())||await p.locator('.gco-print-mark span').count()!==3)throw Error('Branded print guide missing');await p.pdf({path:'/tmp/gco-study-guide.pdf',preferCSSPageSize:true});await p.emulateMedia({media:'screen'});
+            const cp=require('node:child_process');if(cp.spawnSync('which',['pdftotext']).status===0){const txt=cp.execFileSync('pdftotext',['/tmp/gco-study-guide.pdf','-'],{encoding:'utf8'});if(!/GCO/.test(txt)||!txt.includes('Gujarat Carbon Observatory'))throw Error('PDF citation missing');console.log('PDF text attribution verified');}
+            await go('data-centre.html');if(await p.locator('.gco-held-link').count()<50)throw Error('Data centre holds missing');await p.locator('.gco-held-link').first().click();await has('#asset','annual-credits.json');if(!(await p.locator('#hold').isVisible()))throw Error('Raw file gate failed');
+            await go('policy.html');const [policyDownload]=await Promise.all([p.waitForEvent('download'),p.click('#export')]);const policyCSV=require('node:fs').readFileSync(await policyDownload.path(),'utf8');if(!policyCSV.includes('GCO publisher')||!policyCSV.includes('Recommended citation')||!policyCSV.includes('Source rights'))throw Error('Unattributed CSV');
+            await go('documentation-toolkit.html');const [branded]=await Promise.all([p.waitForEvent('download'),p.click('#download')]);const body=require('node:fs').readFileSync(await branded.path(),'utf8');if(!body.includes('Recommended citation')||!body.includes('Prepared with GCO')||!body.includes('Source rights')||body.includes('?lang='))throw Error('Unattributed worksheet');
+            await go('decision-support.html');if(await p.locator('#price,#sale,#issue,#revenue').count())throw Error('Legacy DSS income tool remains');
+            await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#academyHome')?.href.includes('lang=gu'));await has('#gco-preferred-citation','Gujarat Carbon Observatory');
+            console.log('Carbon Academy, bilingual checks, internal learning links, attribution, branded exports and raw-file holds passed');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
