@@ -19,6 +19,7 @@ jobs:
           python tests/test_gco_bilingual_register.py
           node tests/test_gco_research_guide.cjs
           python tests/test_gco_clearance_preview.py
+          python tests/test_gco_official_intake.py
           python scripts/gco_build_clearance_preview.py --output build/gco-rights-preview
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
@@ -142,6 +143,13 @@ jobs:
             await p.selectOption('#filter','exclude-empty');await has('#count','21માંથી 1');await has('#groups','પાંચ ફાઇલ');await p.click('#lang');await has('#count','1 of 21');await has('#groups','zero bytes');
             await p.selectOption('#filter','');await p.fill('#search','Census India');await p.waitForFunction(()=>document.querySelector('details[data-family="census"]'));await p.locator('details[data-family="census"] summary').click();await has('#groups','permission');
             if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Source clearance mobile overflow');
+            await go('official-data-intake.html?lang=gu');await has('#count','26માંથી 26');await has('#hold','પ્રકાશન સ્થગિત');
+            if(await p.locator('#lgd article').count()!==7||await p.locator('#districts article').count()!==26)throw Error('Official source catalogue count mismatch');
+            await p.fill('#search','સાબરકાંઠા');await has('#count','26માંથી 1');await p.click('#lang');await has('#count','1 of 26');await has('#districts','Sabar Kantha');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Official intake mobile overflow');
+            await p.fill('#search','');await has('#count','26 of 26');
+            await go('data-centre.html');if(await p.locator('a[href="official-data-intake.html"]').count()!==1)throw Error('Official intake navigation missing');
+            console.log('Official source catalogue: 7 LGD, 26 historical Census sources, bilingual search and release hold verified');
             await p.goto('http://localhost:8000/build/gco-rights-preview/index.html?lang=gu');await has('#count','21માંથી 21');await has('#recon','ઉત્તરાખંડ');if(await p.locator('script[src],link[rel="stylesheet"]').count())throw Error('Legacy dependency in isolated preview');
             console.log('Source clearance actions, registry ID reconciliation and isolated two-file candidate verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');

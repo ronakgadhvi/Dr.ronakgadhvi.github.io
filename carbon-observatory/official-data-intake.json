@@ -1,0 +1,333 @@
+{
+  "checked": "2026-12-29",
+  "releaseReady": false,
+  "downloadedFiles": 0,
+  "verifiedFiles": 0,
+  "publishedRows": 0,
+  "lgd": {
+    "provider": "Ministry of Panchayati Raj / Open Government Data Platform India",
+    "catalog": "https://www.data.gov.in/catalog/local-government-directory-lgd",
+    "license": "https://www.data.gov.in/government-open-data-license-india",
+    "resources": [
+      {
+        "id": "states",
+        "name": [
+          "States",
+          "રાજ્યો"
+        ],
+        "portalUpdated": "2026-12-29",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-states",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "districts",
+        "name": [
+          "Districts",
+          "જિલ્લાઓ"
+        ],
+        "portalUpdated": "2026-12-29",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-districts",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "sub-districts",
+        "name": [
+          "Sub-districts (talukas)",
+          "ઉપજિલ્લા (તાલુકા)"
+        ],
+        "portalUpdated": "2026-12-29",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-sub-districts",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "villages",
+        "name": [
+          "Villages",
+          "ગામો"
+        ],
+        "portalUpdated": "2026-12-29",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-villages",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "local-bodies",
+        "name": [
+          "Local bodies",
+          "સ્થાનિક સ્વરાજ્ય સંસ્થાઓ"
+        ],
+        "portalUpdated": "2026-12-29",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "local-bodies-pin-codes",
+        "name": [
+          "Local body PIN codes",
+          "સ્થાનિક સંસ્થાઓના પિન કોડ"
+        ],
+        "portalUpdated": "2026-12-11",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-local-bodies-pin-codes",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "villages-pin-codes",
+        "name": [
+          "Village PIN codes",
+          "ગામોના પિન કોડ"
+        ],
+        "portalUpdated": "2026-12-01",
+        "url": "https://www.data.gov.in/resource/local-government-directory-lgd-villages-pin-codes",
+        "stage": "catalogue-only"
+      }
+    ]
+  },
+  "census": {
+    "provider": "Office of the Registrar General & Census Commissioner, India (ORGI)",
+    "catalog": "https://www.data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-gujarat",
+    "referenceYear": 2011,
+    "example": "https://censusindia.gov.in/nada/index.php/catalog/6665/study-description",
+    "exampleId": "PC11_PCA-TV-2407",
+    "resources": [
+      {
+        "id": "mahesana",
+        "name": [
+          "Mahesana",
+          "મહેસાણા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-mahesana-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "gandhinagar",
+        "name": [
+          "Gandhinagar",
+          "ગાંધીનગર"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-gandhinagar-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "ahmadabad",
+        "name": [
+          "Ahmadabad",
+          "અમદાવાદ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-ahmadabad-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "surendranagar",
+        "name": [
+          "Surendranagar",
+          "સુરેન્દ્રનગર"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-surendranagar-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "rajkot",
+        "name": [
+          "Rajkot",
+          "રાજકોટ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-rajkot-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "junagadh",
+        "name": [
+          "Junagadh",
+          "જૂનાગઢ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-junagadh-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "amreli",
+        "name": [
+          "Amreli",
+          "અમરેલી"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-amreli-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "bhavnagar",
+        "name": [
+          "Bhavnagar",
+          "ભાવનગર"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-bhavnagar-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "jamnagar",
+        "name": [
+          "Jamnagar",
+          "જામનગર"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-jamnagar-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "banas-kantha",
+        "name": [
+          "Banas Kantha",
+          "બનાસકાંઠા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-banas-kantha-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "kheda",
+        "name": [
+          "Kheda",
+          "ખેડા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-kheda-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "anand",
+        "name": [
+          "Anand",
+          "આણંદ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-anand-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "surat",
+        "name": [
+          "Surat",
+          "સુરત"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-surat-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "kachchh",
+        "name": [
+          "Kachchh",
+          "કચ્છ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-kachchh-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "sabar-kantha",
+        "name": [
+          "Sabar Kantha",
+          "સાબરકાંઠા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-sabar-kantha-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "patan",
+        "name": [
+          "Patan",
+          "પાટણ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-patan-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "valsad",
+        "name": [
+          "Valsad",
+          "વલસાડ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-valsad-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "dohad",
+        "name": [
+          "Dohad",
+          "દાહોદ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-dohad-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "bharuch",
+        "name": [
+          "Bharuch",
+          "ભરૂચ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-bharuch-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "dangs",
+        "name": [
+          "The Dangs",
+          "ડાંગ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-dangs-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "navsari",
+        "name": [
+          "Navsari",
+          "નવસારી"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-navsari-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "tapi",
+        "name": [
+          "Tapi",
+          "તાપી"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-tapi-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "narmada",
+        "name": [
+          "Narmada",
+          "નર્મદા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-narmada-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "panch-mahals",
+        "name": [
+          "Panch Mahals",
+          "પંચમહાલ"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-panch-mahals-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "porbandar",
+        "name": [
+          "Porbandar",
+          "પોરબંદર"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-porbandar-district-gujarat",
+        "stage": "catalogue-only"
+      },
+      {
+        "id": "vadodara",
+        "name": [
+          "Vadodara",
+          "વડોદરા"
+        ],
+        "url": "https://www.data.gov.in/resource/villagetown-wise-primary-census-abstract-2011-vadodara-district-gujarat",
+        "stage": "catalogue-only"
+      }
+    ]
+  },
+  "geometry": {
+    "provider": "Survey of India",
+    "products": "https://onlinemaps.surveyofindia.gov.in/Digital_Products.aspx",
+    "faq": "https://onlinemaps.surveyofindia.gov.in/FAQs.aspx",
+    "stage": "product-only"
+  }
+}
