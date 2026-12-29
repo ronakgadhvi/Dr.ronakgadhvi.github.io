@@ -20,6 +20,7 @@ jobs:
           node tests/test_gco_research_guide.cjs
           python tests/test_gco_clearance_preview.py
           python tests/test_gco_official_intake.py
+          python tests/test_gco_current_district_evidence.py
           python scripts/gco_build_clearance_preview.py --output build/gco-rights-preview
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
@@ -150,6 +151,14 @@ jobs:
             await p.fill('#search','');await has('#count','26 of 26');
             await go('data-centre.html');if(await p.locator('a[href="official-data-intake.html"]').count()!==1)throw Error('Official intake navigation missing');
             console.log('Official source catalogue: 7 LGD, 26 historical Census sources, bilingual search and release hold verified');
+            await go('current-district-evidence.html?lang=gu');await has('#count','34માંથી 34');await has('#metrics','309');
+            if(await p.locator('#results details').count()!==34)throw Error('Current district directory count mismatch');
+            await p.selectOption('#filter','new');await has('#count','34માંથી 8');await p.selectOption('#filter','');
+            await p.fill('#search','વાવ-થરાદ');await has('#count','34માંથી 1');await p.locator('#results details summary').click();await has('#results','360');await has('#results','2011');
+            await p.click('#lang');await has('#count','1 of 34');await has('#results','Vav-Tharad');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Current district mobile overflow');
+            await p.fill('#search','');await has('#count','34 of 34');
+            console.log('Current government directory: 34 districts, 309 listed units, split-district evidence and bilingual search verified');
             await p.goto('http://localhost:8000/build/gco-rights-preview/index.html?lang=gu');await has('#count','21માંથી 21');await has('#recon','ઉત્તરાખંડ');if(await p.locator('script[src],link[rel="stylesheet"]').count())throw Error('Legacy dependency in isolated preview');
             console.log('Source clearance actions, registry ID reconciliation and isolated two-file candidate verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');

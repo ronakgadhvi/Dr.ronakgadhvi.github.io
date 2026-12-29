@@ -1,0 +1,1165 @@
+{
+  "checked": "2026-12-29",
+  "releaseReady": false,
+  "directory": "https://igod.gov.in/sg/GJ/E042/organizations",
+  "directoryPolicy": "https://igod.gov.in/website_policies",
+  "stateConfirmation": "https://gsawb.gujarat.gov.in/activity.htm",
+  "collectorDirectory": "https://revenuedepartment.gujarat.gov.in/collectorate",
+  "districts": [
+    {
+      "id": "ahmedabad",
+      "name": [
+        "Ahmedabad",
+        "અમદાવાદ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/11573/sub_districts",
+        "sourceName": "Ahmedabad",
+        "reportedCount": 15,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://ahmedabad.nic.in/demography/",
+        "additional": [
+          "https://ahmedabad.nic.in/",
+          "https://ahmedabad.nic.in/village-panchayats/"
+        ],
+        "areaKm2": 8087,
+        "villages": 556,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 15,
+        "note": [
+          "Population differs across the district homepage, demography and village pages; withhold a district total.",
+          "મુખ્ય પૃષ્ઠ, વસ્તીવિષયક પૃષ્ઠ અને ગામના પૃષ્ઠે વસ્તીના જુદા આંકડા છે; જિલ્લાની કુલ વસ્તી સ્થગિત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "amreli",
+      "name": [
+        "Amreli",
+        "અમરેલી"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8297/sub_districts",
+        "sourceName": "Amreli",
+        "reportedCount": 12,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://amreli.nic.in/demography/",
+        "additional": [],
+        "areaKm2": 6760,
+        "villages": 619,
+        "population": 1514190,
+        "populationYear": null,
+        "reportedTalukas": 11,
+        "note": [
+          "Profile reports 11 talukas; IGOD lists 12 sub-district entries. Reference date unspecified.",
+          "પ્રોફાઇલમાં 11 તાલુકા છે; IGODમાં 12 ઉપજિલ્લા નોંધો છે. આંકડાનો સંદર્ભ સમય દર્શાવેલો નથી."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "anand",
+      "name": [
+        "Anand",
+        "આણંદ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8306/sub_districts",
+        "sourceName": "Anand",
+        "reportedCount": 9,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://anand.nic.in/demography/",
+        "additional": [
+          "https://anand.nic.in/village-panchayats/"
+        ],
+        "areaKm2": 2941,
+        "villages": 365,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 8,
+        "note": [
+          "Two different 2011 totals appear on the same page (2,092,745 and 2,090,276); population withheld.",
+          "એક જ પૃષ્ઠ પર 2011ની બે અલગ કુલ વસ્તી (20,92,745 અને 20,90,276) છે; વસ્તી સ્થગિત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "arvalli",
+      "name": [
+        "Arvalli",
+        "અરવલ્લી"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/8311/sub_districts",
+        "sourceName": "Arvalli",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://arvalli.nic.in/demography/",
+        "additional": [
+          "https://arvalli.nic.in/"
+        ],
+        "areaKm2": 3308,
+        "villages": 676,
+        "population": 1023724,
+        "populationYear": 2011,
+        "reportedTalukas": 6,
+        "note": [
+          "2011-based district profile for a later district; homepage says eight talukas, demography says six.",
+          "પછી રચાયેલા જિલ્લા માટે 2011 આધારિત પ્રોફાઇલ; મુખ્ય પૃષ્ઠે આઠ અને વસ્તીવિષયક પૃષ્ઠે છ તાલુકા."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "banaskantha",
+      "name": [
+        "Banaskantha",
+        "બનાસકાંઠા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8323/sub_districts",
+        "sourceName": "Banas Kantha",
+        "reportedCount": 12,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://banaskantha.nic.in/about-district/demography/",
+        "additional": [
+          "https://banaskantha.nic.in/village-panchayats/",
+          "https://banaskantha.gujarat.gov.in/about-banaskantha"
+        ],
+        "areaKm2": 4486,
+        "villages": 868,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 12,
+        "note": [
+          "Post-split village list reports 868; older collector site gives 1,250 and 10,751 km². The 2011 population 3,116,045 is pre-split and cannot be reused for the present district.",
+          "વિભાજન પછીની ગામ યાદીમાં 868 ગામ; જૂના કલેક્ટર પૃષ્ઠે 1,250 અને 10,751 કિમી². 2011ની 31,16,045 વસ્તી વિભાજન પહેલાંની છે."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "bharuch",
+      "name": [
+        "Bharuch",
+        "ભરૂચ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8357/sub_districts",
+        "sourceName": "Bharuch",
+        "reportedCount": 10,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://bharuch.nic.in/demography/",
+        "additional": [
+          "https://bharuch.nic.in/district-profile/"
+        ],
+        "areaKm2": 5246,
+        "villages": 647,
+        "population": 1550822,
+        "populationYear": 2011,
+        "reportedTalukas": 10,
+        "note": [
+          "District profile independently labels this population as Census 2011; other values have no explicit reference date.",
+          "જિલ્લા પ્રોફાઇલ આ વસ્તીને 2011ની ગણતરી કહે છે; અન્ય આંકડાની ચોક્કસ સંદર્ભ તારીખ નથી."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "bhavnagar",
+      "name": [
+        "Bhavnagar",
+        "ભાવનગર"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8352/sub_districts",
+        "sourceName": "Bhavnagar",
+        "reportedCount": 13,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://bhavnagar.nic.in/dist-at-a-glance/",
+        "additional": [
+          "https://bhavnagar.nic.in/village-panchayats/"
+        ],
+        "areaKm2": null,
+        "villages": 699,
+        "population": 2410211,
+        "populationYear": null,
+        "reportedTalukas": 11,
+        "note": [
+          "Area typography is ambiguous (7.034); revenue village count is from the profile, not a verified current LGD export.",
+          "વિસ્તારનું લખાણ અસ્પષ્ટ (7.034); 699 મહેસૂલી ગામ પ્રોફાઇલમાં દર્શાવેલ છે, ચકાસેલ હાલની LGD ફાઇલ નથી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "botad",
+      "name": [
+        "Botad",
+        "બોટાદ"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/8377/sub_districts",
+        "sourceName": "Botad",
+        "reportedCount": 5,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://botad.nic.in/demography/",
+        "additional": [],
+        "areaKm2": 2564,
+        "villages": 190,
+        "population": 652000,
+        "populationYear": null,
+        "reportedTalukas": 4,
+        "note": [
+          "Population is approximate (6.52 lakh); district page does not specify its reference year.",
+          "વસ્તી આશરે 6.52 લાખ; જિલ્લા પૃષ્ઠે સંદર્ભ વર્ષ આપેલું નથી."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "chhotaudepur",
+      "name": [
+        "Chhota Udepur",
+        "છોટાઉદેપુર"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/8398/sub_districts",
+        "sourceName": "Chhotaudepur",
+        "reportedCount": 7,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://chhotaudepur.nic.in/demography/",
+        "additional": [],
+        "areaKm2": 3436,
+        "villages": 894,
+        "population": 1070000,
+        "populationYear": null,
+        "reportedTalukas": 7,
+        "note": [
+          "Page updated 5 Jan 2026; population is rounded (10.7 lakh), with no reference year. Village count is revenue villages.",
+          "પૃષ્ઠ 5 જાન્યુઆરી 2026એ સુધારાયું; વસ્તી આશરે 10.7 લાખ છે, સંદર્ભ વર્ષ નથી. ગામની ગણતરી મહેસૂલી ગામની છે."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "dahod",
+      "name": [
+        "Dahod",
+        "દાહોદ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/11582/sub_districts",
+        "sourceName": "Dahod",
+        "reportedCount": 11,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://dahod.nic.in/about-district/demography/",
+        "additional": [
+          "https://dahod.nic.in/"
+        ],
+        "areaKm2": 3642,
+        "villages": 696,
+        "population": 2120000,
+        "populationYear": null,
+        "reportedTalukas": 9,
+        "note": [
+          "Demography page cites provisional 2011 figures and nine talukas; homepage reports 11 blocks and rounded population. Dates cannot be assumed equivalent.",
+          "વસ્તી પૃષ્ઠમાં 2011ના પ્રાથમિક આંકડા અને નવ તાલુકા; મુખ્ય પૃષ્ઠમાં 11 બ્લોક અને ગોળ કરેલી વસ્તી. સમાન સમય માનવો નહીં."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "dangs",
+      "name": [
+        "Dang (The Dangs)",
+        "ડાંગ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/11583/sub_districts",
+        "sourceName": "Dangs",
+        "reportedCount": 3,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://dangs.nic.in/demography/",
+        "additional": [
+          "https://dangs.nic.in/about-district/",
+          "https://dangs.nic.in/village-panchayats/"
+        ],
+        "areaKm2": null,
+        "villages": null,
+        "population": 228291,
+        "populationYear": null,
+        "reportedTalukas": 3,
+        "note": [
+          "Area differs (1,766 and 1,723.51 km²); village page states 311 but its taluka rows sum to 310. Both fields withheld.",
+          "વિસ્તાર 1,766 અને 1,723.51 કિમી² જુદો છે; ગામ પૃષ્ઠે 311 પરંતુ તાલુકાવાર સરવાળો 310. બંને આંકડા સ્થગિત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "devbhumidwarka",
+      "name": [
+        "Devbhumi Dwarka",
+        "દેવભૂમિ દ્વારકા"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/8423/sub_districts",
+        "sourceName": "Devbhumi Dwarka",
+        "reportedCount": 4,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://devbhumidwarka.nic.in/demography/",
+        "additional": [
+          "https://devbhumidwarka.nic.in/about-district/"
+        ],
+        "areaKm2": 4051,
+        "villages": 249,
+        "population": 752484,
+        "populationYear": 2011,
+        "reportedTalukas": 4,
+        "note": [
+          "2011-based population of district formed in 2013; source reports four talukas, consistent with IGOD.",
+          "2013માં રચાયેલા જિલ્લા માટે 2011 આધારિત વસ્તી; ચાર તાલુકા IGOD સાથે સુસંગત."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "gandhinagar",
+      "name": [
+        "Gandhinagar",
+        "ગાંધીનગર"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8470/sub_districts",
+        "sourceName": "Gandhinagar",
+        "reportedCount": 5,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://gandhinagar.nic.in/demography/",
+        "additional": [
+          "https://gandhinagar.nic.in/"
+        ],
+        "areaKm2": 2140,
+        "villages": 293,
+        "population": 1391753,
+        "populationYear": 2011,
+        "reportedTalukas": 4,
+        "note": [
+          "Population and area are from the 2011-labelled table; homepage reports 293 revenue villages and four talukas.",
+          "વસ્તી અને વિસ્તાર 2011 દર્શાવેલ કોષ્ટકમાંથી; મુખ્ય પૃષ્ઠે 293 મહેસૂલી ગામ અને ચાર તાલુકા."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "girsomnath",
+      "name": [
+        "Gir Somnath",
+        "ગીર સોમનાથ"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/8484/sub_districts",
+        "sourceName": "Gir Somnath",
+        "reportedCount": 7,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://girsomnath.nic.in/about-district/demography/",
+        "additional": [
+          "https://girsomnath.nic.in/"
+        ],
+        "areaKm2": 3775,
+        "villages": 345,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 6,
+        "note": [
+          "Homepage gives 946,970, demography 946,790 (both labelled 2011). Population withheld.",
+          "મુખ્ય પૃષ્ઠે 9,46,970 અને વસ્તી પૃષ્ઠે 9,46,790 (બંને 2011). વસ્તી સ્થગિત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "jamnagar",
+      "name": [
+        "Jamnagar",
+        "જામનગર"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8532/sub_districts",
+        "sourceName": "Jamnagar",
+        "reportedCount": 7,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://jamnagar.nic.in/district-at-a-glance/",
+        "additional": [
+          "https://jamnagar.nic.in/about-district/"
+        ],
+        "areaKm2": 5846,
+        "villages": 421,
+        "population": 1389283,
+        "populationYear": 2011,
+        "reportedTalukas": 7,
+        "note": [
+          "Profile reports post-Dwarka district Census 2011 population; lists city and rural units separately.",
+          "દ્વારકા વિભાજન પછીના જિલ્લા માટે 2011 આધારિત વસ્તી; શહેર અને ગ્રામ્ય એકમો અલગ."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "junagadh",
+      "name": [
+        "Junagadh",
+        "જૂનાગઢ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8548/sub_districts",
+        "sourceName": "Junagadh",
+        "reportedCount": 10,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://junagadh.nic.in/",
+        "additional": [
+          "https://junagadh.nic.in/village-panchayats/",
+          "https://junagadh.nic.in/demography/"
+        ],
+        "areaKm2": 5093,
+        "villages": null,
+        "population": 1527329,
+        "populationYear": null,
+        "reportedTalukas": 10,
+        "note": [
+          "Homepage lists 521 villages, village page 547; demography page has unrelated-looking mandal data. Do not use those tables.",
+          "મુખ્ય પૃષ્ઠે 521, ગામ પૃષ્ઠે 547; વસ્તી પૃષ્ઠે અસંગત મંડળ માહિતી. તે કોષ્ટકો વાપરવા નહીં."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "kutch",
+      "name": [
+        "Kachchh (Kutch)",
+        "કચ્છ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8550/sub_districts",
+        "sourceName": "Kachchh",
+        "reportedCount": 11,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://kachchh.nic.in/district-at-a-glance/",
+        "additional": [],
+        "areaKm2": 45674,
+        "villages": 924,
+        "population": 2092371,
+        "populationYear": 2011,
+        "reportedTalukas": 10,
+        "note": [
+          "District profile last updated in 2018; population explicitly Census 2011. Not proof of a 2026 village count.",
+          "જિલ્લા પ્રોફાઇલ 2018માં સુધારાઈ; વસ્તી 2011ની. 2026ની ગામ ગણતરીનો પુરાવો નથી."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "kheda",
+      "name": [
+        "Kheda",
+        "ખેડા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/8591/sub_districts",
+        "sourceName": "Kheda",
+        "reportedCount": 12,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://kheda.nic.in/about-district/",
+        "additional": [],
+        "areaKm2": null,
+        "villages": 531,
+        "population": 2299885,
+        "populationYear": null,
+        "reportedTalukas": 12,
+        "note": [
+          "Same page provides two areas (3,958.84 and approximately 3,953 km²); 531 refers to inhabited villages only.",
+          "એક જ પૃષ્ઠે બે વિસ્તાર 3,958.84 અને આશરે 3,953 કિમી²; 531 માત્ર વસવાટવાળા ગામ."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "mehsana",
+      "name": [
+        "Mahesana (Mehsana)",
+        "મહેસાણા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10586/sub_districts",
+        "sourceName": "Mahesana",
+        "reportedCount": 10,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://mahesana.nic.in/demography/",
+        "additional": [
+          "https://mahesana.nic.in/"
+        ],
+        "areaKm2": null,
+        "villages": 614,
+        "population": 2000000,
+        "populationYear": null,
+        "reportedTalukas": 10,
+        "note": [
+          "Area differs within the demography page (4,393 and 4,484.10 km²); homepage population is rounded to 20 lakh.",
+          "વસ્તી પૃષ્ઠમાં વિસ્તાર 4,393 અને 4,484.10 કિમી²; મુખ્ય પૃષ્ઠે આશરે 20 લાખ વસ્તી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "mahisagar",
+      "name": [
+        "Mahisagar",
+        "મહીસાગર"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/10585/sub_districts",
+        "sourceName": "Mahisagar",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://mahisagar.nic.in/",
+        "additional": [
+          "https://mahisagar.nic.in/demography/",
+          "https://mahisagar.nic.in/home6/"
+        ],
+        "areaKm2": 2261,
+        "villages": 717,
+        "population": 994624,
+        "populationYear": 2011,
+        "reportedTalukas": 8,
+        "note": [
+          "Homepage labels a 2011 estimate for the later district; separate demography table contains unrelated mandal counts and is excluded.",
+          "મુખ્ય પૃષ્ઠે પછી રચાયેલા જિલ્લા માટે 2011નો અંદાજ; અલગ વસ્તી કોષ્ટકમાં અસંગત મંડળ ગણતરી હોવાથી બાકાત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "morbi",
+      "name": [
+        "Morbi",
+        "મોરબી"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/10614/sub_districts",
+        "sourceName": "Morbi",
+        "reportedCount": 6,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://morbi.nic.in/demography/",
+        "additional": [
+          "https://morbi.nic.in/"
+        ],
+        "areaKm2": 4872,
+        "villages": 349,
+        "population": 960329,
+        "populationYear": 2011,
+        "reportedTalukas": 5,
+        "note": [
+          "2011-based profile for a later district; rural and urban subtotals differ by three from the stated total. Reconcile before reuse.",
+          "પછી રચાયેલા જિલ્લા માટે 2011 આધારિત માહિતી; ગ્રામ્ય અને શહેરી સરવાળો દર્શાવેલી કુલથી ત્રણ ઓછો. ફરી તપાસ જરૂરી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "narmada",
+      "name": [
+        "Narmada",
+        "નર્મદા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10635/sub_districts",
+        "sourceName": "Narmada",
+        "reportedCount": 6,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://narmada.nic.in/demography/",
+        "additional": [],
+        "areaKm2": 2755,
+        "villages": 614,
+        "population": 590000,
+        "populationYear": null,
+        "reportedTalukas": 6,
+        "note": [
+          "Population is rounded (5.9 lakh), and reference year is not given.",
+          "વસ્તી આશરે 5.9 લાખ છે અને સંદર્ભ વર્ષ આપેલું નથી."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "navsari",
+      "name": [
+        "Navsari",
+        "નવસારી"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10640/sub_districts",
+        "sourceName": "Navsari",
+        "reportedCount": 7,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://navsari.nic.in/district-at-a-glance/",
+        "additional": [
+          "https://navsari.nic.in/"
+        ],
+        "areaKm2": 2196,
+        "villages": 368,
+        "population": 1330711,
+        "populationYear": null,
+        "reportedTalukas": 7,
+        "note": [
+          "Homepage uses 368 for villages, at-a-glance page for Gram Panchayats; definitions need reconciliation.",
+          "મુખ્ય પૃષ્ઠે 368 ગામ, એક નજરે પૃષ્ઠે 368 ગ્રામ પંચાયત; વ્યાખ્યાની તપાસ જરૂરી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "panchmahal",
+      "name": [
+        "Panchmahal",
+        "પંચમહાલ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10660/sub_districts",
+        "sourceName": "Panch Mahals",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://panchmahals.nic.in/",
+        "additional": [
+          "https://panchmahals.nic.in/village-panchayats/",
+          "https://panchmahals.nic.in/demography/"
+        ],
+        "areaKm2": null,
+        "villages": null,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 7,
+        "note": [
+          "Homepage reports 641 villages, village page 595, demography 1,681 and unrelated mandal fields. Population and area also withheld pending boundary reconciliation.",
+          "મુખ્ય પૃષ્ઠે 641, ગામ પૃષ્ઠે 595, વસ્તી પૃષ્ઠે 1,681 અને અસંગત મંડળ માહિતી. વસ્તી અને વિસ્તાર પણ સ્થગિત."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "patan",
+      "name": [
+        "Patan",
+        "પાટણ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10676/sub_districts",
+        "sourceName": "Patan",
+        "reportedCount": 10,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://patan.nic.in/district-at-a-glance/",
+        "additional": [
+          "https://patan.nic.in/",
+          "https://patan.nic.in/about-district/"
+        ],
+        "areaKm2": null,
+        "villages": 524,
+        "population": 1343734,
+        "populationYear": null,
+        "reportedTalukas": 10,
+        "note": [
+          "Homepage and about section show different areas, 5,740 and 5,600 km². Population comes from homepage and lacks reference year.",
+          "મુખ્ય અને વિશેના વિભાગે 5,740 અને 5,600 કિમી² જુદો વિસ્તાર. મુખ્ય પૃષ્ઠની વસ્તીનું વર્ષ નથી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "porbandar",
+      "name": [
+        "Porbandar",
+        "પોરબંદર"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10686/sub_districts",
+        "sourceName": "Porbandar",
+        "reportedCount": 4,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://porbandar.nic.in/demography/",
+        "additional": [
+          "https://porbandar.nic.in/"
+        ],
+        "areaKm2": 2316,
+        "villages": null,
+        "population": 585449,
+        "populationYear": 2011,
+        "reportedTalukas": 3,
+        "note": [
+          "2011 provisional page reports 155 villages, homepage 149; do not select a current village count.",
+          "2011ના પ્રાથમિક પૃષ્ઠે 155 ગામ, મુખ્ય પૃષ્ઠે 149; હાલનો ગામ આંક પસંદ કરવો નહીં."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "rajkot",
+      "name": [
+        "Rajkot",
+        "રાજકોટ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10714/sub_districts",
+        "sourceName": "Rajkot",
+        "reportedCount": 16,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://rajkot.nic.in/economy/",
+        "additional": [
+          "https://rajkot.nic.in/demography/"
+        ],
+        "areaKm2": null,
+        "villages": null,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 14,
+        "note": [
+          "Profile and demography give 598 and 616 villages. Population/area vintage or post-Morbi boundary compatibility unresolved.",
+          "પ્રોફાઇલ અને વસ્તી પૃષ્ઠે 598 અને 616 ગામ. વસ્તી/વિસ્તારનો સમય કે મોરબી બાદની સીમા સુસંગતતા અસ્પષ્ટ."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "sabarkantha",
+      "name": [
+        "Sabarkantha",
+        "સાબરકાંઠા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/10723/sub_districts",
+        "sourceName": "Sabar Kantha",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://exporthubs.gov.in/resources/docs/DEPC-454ebb2b-3cde-4427-adc0-b16f379ee6ac-sabarkantha-converted-1.pdf#page=2",
+        "additional": [
+          "https://sabarkantha.dcourts.gov.in/about-department/history/",
+          "https://sabarkantha.gujarat.gov.in"
+        ],
+        "areaKm2": 5390,
+        "villages": null,
+        "population": 1473673,
+        "populationYear": 2011,
+        "reportedTalukas": 8,
+        "note": [
+          "Official district export plan gives post-Arvalli district population and area; district court corroborates population and eight talukas. Current village count remains unverified.",
+          "સત્તાવાર જિલ્લા નિકાસ યોજનામાં અરવલ્લી બાદની વસ્તી અને વિસ્તાર; જિલ્લા અદાલત વસ્તી અને આઠ તાલુકાની પુષ્ટિ કરે છે. હાલના ગામની ગણતરી ચકાસવાની બાકી."
+        ],
+        "status": "gap",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "surat",
+      "name": [
+        "Surat",
+        "સુરત"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/6282/sub_districts",
+        "sourceName": "Surat",
+        "reportedCount": 17,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://surat.nic.in/",
+        "additional": [],
+        "areaKm2": 7657,
+        "villages": 802,
+        "population": 6081322,
+        "populationYear": 2011,
+        "reportedTalukas": 17,
+        "note": [
+          "Homepage identifies 2011 population and 802 revenue villages; latest population and village crosswalk still pending.",
+          "મુખ્ય પૃષ્ઠે 2011ની વસ્તી અને 802 મહેસૂલી ગામ; નવી વસ્તી અને ગામ કોડ જોડણી બાકી."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "surendranagar",
+      "name": [
+        "Surendranagar",
+        "સુરેન્દ્રનગર"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/6284/sub_districts",
+        "sourceName": "Surendranagar",
+        "reportedCount": 11,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://surendranagar.nic.in/demography/",
+        "additional": [
+          "https://surendranagar.nic.in/village-panchayats/"
+        ],
+        "areaKm2": 10489,
+        "villages": 574,
+        "population": 1756268,
+        "populationYear": null,
+        "reportedTalukas": 10,
+        "note": [
+          "Village page matches 574; IGOD adds Surendranagar City to ten older taluka entries. Population reference year not given.",
+          "ગામ પૃષ્ઠે પણ 574; IGOD જૂના દસ તાલુકા ઉપરાંત સુરેન્દ્રનગર શહેર દર્શાવે છે. વસ્તીનું વર્ષ નથી."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "tapi",
+      "name": [
+        "Tapi",
+        "તાપી"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/6291/sub_districts",
+        "sourceName": "Tapi",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://tapi.nic.in/demography/",
+        "additional": [
+          "https://tapi.nic.in/about-district/",
+          "https://revenuedepartment.gujarat.gov.in/downloads/Noti_207_24092025_L1.pdf"
+        ],
+        "areaKm2": 3139,
+        "villages": 523,
+        "population": 807022,
+        "populationYear": 2011,
+        "reportedTalukas": 7,
+        "note": [
+          "About page confirms Ukai created in 2025 and now eight talukas; older demographic table reports seven.",
+          "વિશેના પૃષ્ઠે 2025માં ઉકાઈ રચાઈ અને આઠ તાલુકા; જૂના વસ્તી કોષ્ટકે સાત."
+        ],
+        "status": "scope",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "vadodara",
+      "name": [
+        "Vadodara",
+        "વડોદરા"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/6331/sub_districts",
+        "sourceName": "Vadodara",
+        "reportedCount": 12,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://vadodara.nic.in/demography/",
+        "additional": [
+          "https://vadodara.nic.in/",
+          "https://vadodara.nic.in/subdivision-blocks/"
+        ],
+        "areaKm2": null,
+        "villages": 694,
+        "population": null,
+        "populationYear": null,
+        "reportedTalukas": 12,
+        "note": [
+          "Homepage and demography show different population figures (2,009,434 and 41.7 lakh); area needs post-Chhota Udepur crosswalk.",
+          "મુખ્ય અને વસ્તી પૃષ્ઠે 20,09,434 અને 41.7 લાખ જુદી વસ્તી; છોટાઉદેપુર બાદ વિસ્તારની કોડ જોડણી જરૂરી."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "valsad",
+      "name": [
+        "Valsad",
+        "વલસાડ"
+      ],
+      "formedAfter2011": false,
+      "directory": {
+        "url": "https://igod.gov.in/district/6332/sub_districts",
+        "sourceName": "Valsad",
+        "reportedCount": 9,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://valsad.nic.in/demography/",
+        "additional": [
+          "https://valsad.nic.in/village-panchayats/"
+        ],
+        "areaKm2": 2947,
+        "villages": null,
+        "population": 1705678,
+        "populationYear": 2011,
+        "reportedTalukas": 9,
+        "note": [
+          "Village count 458 on demography vs 470 on village page; current count withheld. IGOD lists nine sub-districts.",
+          "વસ્તી પૃષ્ઠે 458 અને ગામ પૃષ્ઠે 470; હાલની ગણતરી સ્થગિત. IGODમાં નવ ઉપજિલ્લા."
+        ],
+        "status": "conflict",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    },
+    {
+      "id": "vav-tharad",
+      "name": [
+        "Vav-Tharad",
+        "વાવ-થરાદ"
+      ],
+      "formedAfter2011": true,
+      "directory": {
+        "url": "https://igod.gov.in/district/11610/sub_districts",
+        "sourceName": "Vav-Tharad",
+        "reportedCount": 8,
+        "checked": "2026-12-29"
+      },
+      "profile": {
+        "url": "https://vavtharad.nic.in/",
+        "additional": [
+          "https://vavtharad.nic.in/about-district/demography/",
+          "https://vavtharad.nic.in/village-panchayats/",
+          "https://vavtharad.nic.in/about-district/",
+          "https://vavtharad.nic.in/website-policies/"
+        ],
+        "areaKm2": 6257,
+        "villages": 360,
+        "population": 1380870,
+        "populationYear": 2011,
+        "reportedTalukas": 8,
+        "note": [
+          "District formed 2 Oct 2025 from Banaskantha. 360 is GCO's sum of eight taluka village counts (page updated 28 Sep 2026), not a full village-code export. Population is 2011-based, not 2026.",
+          "2 ઑક્ટોબર 2025એ બનાસકાંઠામાંથી રચાયો. 360 એ આઠ તાલુકાના ગામનો GCO સરવાળો (પૃષ્ઠ 28 સપ્ટેમ્બર 2026એ સુધારાયું), સંપૂર્ણ ગામ કોડ નિકાસ નથી. વસ્તી 2011 આધારિત છે."
+        ],
+        "status": "review",
+        "reviewOnly": true,
+        "referenceDate": "not-established"
+      },
+      "atlasEligible": false,
+      "rightsStatus": "pending"
+    }
+  ]
+}
