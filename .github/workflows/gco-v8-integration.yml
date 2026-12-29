@@ -92,6 +92,21 @@ jobs:
             await go('connection-hub.html?role=farmer&path=soil&district=458');await p.waitForFunction(()=>document.querySelector('#toolkitLink')?.href.includes('template=farmer')&&document.querySelector('#toolkitLink')?.href.includes('district=458'));await p.click('#developer');await p.waitForFunction(()=>document.querySelector('#toolkitLink')?.href.includes('template=concept'));
             await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#toolkitHome')?.href.includes('lang=gu'));
             console.log('Documentation toolkit: 8 worksheets, 51 prompts, 13 pathways, bilingual text downloads, print pack, mobile and context handoffs verified');
+            await go('finance.html');await p.waitForFunction(()=>document.querySelectorAll('#funds article').length===8);if(await p.locator('#model').count())throw Error('Legacy finance calculator still active');
+            await go('carbon-opportunity.html');await p.waitForFunction(()=>document.querySelector('a[href="project-readiness.html"]'));if(await p.locator('input').count())throw Error('Legacy carbon opportunity projection still active');
+            await go('calculators.html');if(await p.locator('#tools .tool').count()!==7||await p.getByText('Annual carbon revenue',{exact:true}).count())throw Error('Scientific calculator set mismatch');
+            await go('chapter-12.html');if(await p.locator('#f2,#f3').count())throw Error('Legacy forestry income form still active');await p.locator('#f0 button[type="submit"]').click();await has('#o0','tCO₂');
+            await go('chapter-13.html');if(await p.locator('form[data-tool="3"]').count())throw Error('Legacy blue carbon NPV form still active');await p.waitForFunction(()=>document.querySelector('form[data-tool="0"] output')?.textContent.length>0);
+            await go('chapter-05.html');if(await p.locator('#finance input').count())throw Error('Legacy nature carbon income tool active');
+            await go('chapter-08.html');if(await p.locator('[data-tool]').count())throw Error('Legacy finance laboratory active');
+            await go('chapter-14.html');if(await p.locator('[data-i="5"]').count())throw Error('Legacy restoration finance active');
+            await go('chapter-15.html');if(await p.locator('#o6,#o7').count())throw Error('Legacy biochar/farmer income active');
+            await go('chapter-18.html');if(await p.locator('#lab,#results').count())throw Error('Legacy financial lab active');
+            await go('chapter-19.html');if(await p.locator('#price,#cost,#sale').count())throw Error('Legacy stress-test income inputs active');
+            await go('visual-intelligence.html');await p.waitForFunction(()=>document.querySelector('#trends article svg'));
+            await go('chapter-17.html');if(await p.locator('a[href="chapter-17-decisions.csv"]').count())throw Error('Broken download remains linked');
+            await go('data-centre.html');if(await p.locator('a[href="chapter-17-decisions.csv"]').count())throw Error('Broken download remains in catalogue');
+            console.log('Legacy regression: income simulators retired, physical calculators retained, charts and missing-download notices verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS

@@ -10,6 +10,7 @@ a=importlib.util.module_from_spec(spec);spec.loader.exec_module(a)
 class AuditTests(unittest.TestCase):
     def test_internal_resolution(self):
         self.assertEqual(a.local_target("carbon-observatory/x.html","../index.html?area=private"),("local","index.html"))
+        self.assertEqual(a.local_target("carbon-observatory/x.html","../"),("local","."))
         self.assertEqual(a.local_target("carbon-observatory/x.html","https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/y.html"),("local","carbon-observatory/y.html"))
         self.assertEqual(a.local_target("carbon-observatory/x.html","https://verra.org/secret?token=secret"),("external",None))
         self.assertEqual(a.local_target("carbon-observatory/x.html","mailto:person@example.org"),("mailto",None))

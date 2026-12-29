@@ -106,7 +106,7 @@ def scan(root,tracked,history):
         for raw,kind in parser.refs:
             status,target=local_target(path,raw)
             if status=="local":
-                if target not in tracked and posixpath.join(target,"index.html") not in tracked:missing.add((path,kind,target))
+                if target not in tracked and posixpath.normpath(posixpath.join(target,"index.html")) not in tracked:missing.add((path,kind,target))
             elif status=="external":
                 host=external_host(raw)
                 if host:
