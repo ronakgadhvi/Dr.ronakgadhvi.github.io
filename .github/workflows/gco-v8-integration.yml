@@ -18,6 +18,8 @@ jobs:
           node tests/test_gco_attribution.cjs
           python tests/test_gco_bilingual_register.py
           node tests/test_gco_research_guide.cjs
+          python tests/test_gco_clearance_preview.py
+          python scripts/gco_build_clearance_preview.py --output build/gco-rights-preview
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -136,6 +138,12 @@ jobs:
             await go('download-rights.html?asset=worldcover-map%2Fmanifest.json');await p.click('#assetReview');await has('#count','1 of 330');
             await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#researchGuideHome')?.href.includes('lang=gu')&&document.querySelector('#rightsHome')?.href.includes('lang=gu'));
             console.log('Bilingual research guide and baseline rights register verified');
+            await go('source-clearance.html?lang=gu');await has('#count','21માંથી 21');await has('#recon','VCS733');await has('#gujMetrics','101');await has('#regMetrics','12,015');
+            await p.selectOption('#filter','exclude-empty');await has('#count','21માંથી 1');await has('#groups','પાંચ ફાઇલ');await p.click('#lang');await has('#count','1 of 21');await has('#groups','zero bytes');
+            await p.selectOption('#filter','');await p.fill('#search','Census India');await p.waitForFunction(()=>document.querySelector('details[data-family="census"]'));await p.locator('details[data-family="census"] summary').click();await has('#groups','permission');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Source clearance mobile overflow');
+            await p.goto('http://localhost:8000/build/gco-rights-preview/index.html?lang=gu');await has('#count','21માંથી 21');await has('#recon','ઉત્તરાખંડ');if(await p.locator('script[src],link[rel="stylesheet"]').count())throw Error('Legacy dependency in isolated preview');
+            console.log('Source clearance actions, registry ID reconciliation and isolated two-file candidate verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS

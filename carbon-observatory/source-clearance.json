@@ -1,0 +1,826 @@
+{
+  "reviewed": "2026-12-29",
+  "baselineCommit": "80b18913da1e901901a947d04ca7723e8d5182a8",
+  "reviewStartCommit": "8837bef46213230c82c455e8f07b6e7a9c3bb739",
+  "baselineAssets": 330,
+  "finalClearance": 0,
+  "previewPolicy": "No baseline raw files copied; only new review page, group-level source metadata and explicitly selected registry aggregate values. Owner/legal review remains required.",
+  "groups": {
+    "registry": {
+      "title": [
+        "Berkeley registry database and legacy extracts",
+        "બર્કલી રજિસ્ટ્રી ડેટાબેઝ અને જૂના ઉતારા"
+      ],
+      "count": 12,
+      "originalSource": [
+        "Berkeley Carbon Trading Project VROD v2026-10; legacy extracts report Berkeley provenance but exact versions and record-level transformations need reconciliation.",
+        "બર્કલી કાર્બન ટ્રેડિંગ પ્રોજેક્ટ VROD v2026-10; જૂના ઉતારામાં બર્કલી સ્ત્રોત દર્શાવાયો છે, પણ ચોક્કસ આવૃત્તિ અને રેકોર્ડ સ્તરના ફેરફાર સરખાવવાના બાકી છે."
+      ],
+      "originalLicence": [
+        "CC BY 4.0 verified for the named Berkeley edition; not a blanket licence for raw provider material.",
+        "નામની બર્કલી આવૃત્તિ માટે CC BY 4.0 ચકાસેલું; મૂળ કાર્યક્રમની સામગ્રી માટે સર્વગ્રાહી લાઇસન્સ નહીં."
+      ],
+      "disposition": "aggregate-only",
+      "finding": [
+        "Berkeley v2026-10 explicitly uses CC BY 4.0. The existing VROD summary and Gujarat screen record the same workbook URL and SHA-256. This review did not independently re-download and hash the workbook. Legacy extracts and provider documents are not covered automatically.",
+        "Berkeley v2026-10 સ્પષ્ટ CC BY 4.0 હેઠળ છે. વર્તમાન સારાંશ અને ગુજરાત તપાસમાં એક જ વર્કબુક URL અને SHA-256 છે. આ તપાસમાં ફરી મૂળ વર્કબુક ડાઉનલોડ કરીને હેશ ચકાસ્યો નથી. જૂના ઉતારા અને રજિસ્ટ્રી દસ્તાવેજો આપમેળે આવરી લેવાતા નથી."
+      ],
+      "replacement": [
+        "Use only the six-registry aggregated counts and screened Gujarat tallies in the isolated review preview, with full citation and limits. Rebuild raw tables from the licensed edition and independently compare workbook hash before release.",
+        "અલગ સમીક્ષા પ્રિવ્યૂમાં સંપૂર્ણ સંદર્ભ અને મર્યાદા સાથે છ રજિસ્ટ્રીના સરવાળા અને ગુજરાત તપાસની સંખ્યા જ વાપરો. પ્રકાશન પહેલાં લાઇસન્સવાળી આવૃત્તિમાંથી કોષ્ટક ફરી બનાવી મૂળ વર્કબુકનો હેશ તપાસો."
+      ],
+      "evidence": [
+        {
+          "title": "Berkeley VROD and licence",
+          "url": "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database"
+        },
+        {
+          "title": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "title": "CC BY 4.0 terms",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        },
+        {
+          "title": "VCS733 monitoring report, 5 Oct 2022, section 1.1, p.4 (document host)",
+          "url": "https://climatetrade.s3.amazonaws.com/media/projects/documentation/monitoring/d89186cc-385a-4418-bacc-6758ab49e420.pdf#page=4"
+        }
+      ]
+    },
+    "roster": {
+      "title": [
+        "LGD roster and local administrative codes",
+        "LGD યાદી અને સ્થાનિક વહીવટી કોડ"
+      ],
+      "count": 1,
+      "originalSource": [
+        "Official LGD download directory via vanga mirror; snapshot 25 May 2026, not a current official boundary.",
+        "vanga મિરર મારફતે અધિકૃત LGD ડાઉનલોડ યાદી; 25 મે 2026નો સ્નેપશોટ, હાલની અધિકૃત સીમા નહીં."
+      ],
+      "originalLicence": [
+        "Specific roster redistribution licence not established. The mirror identifies itself as a scraper/export project, not an authority to grant government data rights.",
+        "ચોક્કસ યાદીના પુનર્વિતરણનું લાઇસન્સ સ્થાપિત નથી. મિરર પોતાને સ્ક્રેપર/નિકાસ પ્રોજેક્ટ કહે છે, સરકારી હકો આપવાની સત્તા નહીં."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "LGD source is an exported mirror snapshot, not a versioned official licence grant. Codes and names are not a certified present-day hierarchy.",
+        "LGD સ્ત્રોત મિરરનો ઉતારો છે; નિશ્ચિત આવૃત્તિનું અધિકૃત લાઇસન્સ નથી. કોડ અને નામ આજની અધિકૃત વહીવટી રચનાનું પ્રમાણપત્ર નથી."
+      ],
+      "replacement": [
+        "Use the official LGD directory as a reference only. Obtain the exact export terms and version or use a specifically licensed OGD resource.",
+        "માત્ર અધિકૃત LGD ડિરેક્ટરીનો સંદર્ભ આપો. ચોક્કસ ઉતારાની શરતો અને આવૃત્તિ મેળવો અથવા સ્પષ્ટ લાઇસન્સવાળો OGD સ્ત્રોત વાપરો."
+      ],
+      "evidence": [
+        {
+          "title": "LGD directory",
+          "url": "https://lgdirectory.gov.in/"
+        },
+        {
+          "title": "Mirror metadata and README",
+          "url": "https://github.com/vanga/india-local-government-directory"
+        },
+        {
+          "title": "Government Open Data Licence (scope conditions)",
+          "url": "https://data.gov.in/Godl"
+        },
+        {
+          "title": "Government Open Data Licence – India",
+          "url": "https://data.gov.in/Godl"
+        }
+      ]
+    },
+    "taluka": {
+      "title": [
+        "Taluka vector boundaries",
+        "તાલુકાની વેક્ટર સીમાઓ"
+      ],
+      "count": 33,
+      "originalSource": [
+        "LGD/BharatMaps via ramSeraph Indian administrative boundary subdistricts release; Parquet retrieved 10 December 2026; manifest identifies original hash.",
+        "LGD/BharatMaps મારફતે ramSeraph તાલુકા સીમા આવૃત્તિ; Parquet 10 ડિસેમ્બર 2026એ મેળવ્યું; મેનિફેસ્ટ મૂળ હૅશ દર્શાવે છે."
+      ],
+      "originalLicence": [
+        "Upstream release describes CC0 for the corresponding LGD subdistrict boundary data; exact Parquet version and original government rights not independently established.",
+        "મૂળ રિલીઝ સંબંધિત LGD તાલુકા સીમા માટે CC0 દર્શાવે છે; ચોક્કસ Parquet આવૃત્તિ અને મૂળ સરકારી હકો સ્વતંત્ર રીતે સ્થાપિત નથી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Upstream LGD subdistrict GeoJSONL declares CC0; GCO uses a separate Parquet file dated 10 Dec 2026, with recorded input hash. The upstream source's authority and Parquet licence remain unverified. DST guidelines identify SoI boundaries as authoritative for political maps.",
+        "મૂળ LGD ઉપજિલ્લા GeoJSONL CC0 કહે છે; GCO અલગ 10 ડિસેમ્બર 2026નો Parquet અને નોંધાયેલ હેશ વાપરે છે. સ્ત્રોતની અધિકૃતતા અને Parquet લાઇસન્સ અચકાસેલ છે. DST મુજબ રાજકીય નકશા માટે SoI સીમા ધોરણ છે."
+      ],
+      "replacement": [
+        "Link to official SoI boundary products and LGD. Rebuild from documented, legally reusable exact boundary version; validate codes, topology, dates and applicable geospatial rules before distribution.",
+        "અધિકૃત SoI સીમા અને LGDની કડી આપો. દસ્તાવેજિત અને પુનઃઉપયોગ યોગ્ય સીમા પરથી ફરી બનાવો; કોડ, ટોપોલોજી, તારીખ અને લાગુ ભૂસ્થાનિક નિયમ તપાસો."
+      ],
+      "evidence": [
+        {
+          "title": "Upstream subdistrict release",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/subdistricts"
+        },
+        {
+          "title": "Government data licence conditions",
+          "url": "https://data.gov.in/Godl"
+        },
+        {
+          "title": "Survey of India administrative boundary products",
+          "url": "https://onlinemaps.surveyofindia.gov.in/FAQs.aspx"
+        },
+        {
+          "title": "DST geospatial data guidelines, 2021",
+          "url": "https://geospatial.dst.gov.in/Guidelines.aspx"
+        }
+      ]
+    },
+    "village": {
+      "title": [
+        "Village and panchayat vector boundaries",
+        "ગામ અને ગ્રામ પંચાયત વેક્ટર સીમાઓ"
+      ],
+      "count": 66,
+      "originalSource": [
+        "ramSeraph LGD village/panchayat Parquet releases, retrieved 10 December 2026, converted to district GeoJSON; see administrative manifest.",
+        "ramSeraph LGD ગામ/પંચાયત Parquet રિલીઝ 10 ડિસેમ્બર 2026એ મેળવેલી અને જિલ્લા GeoJSONમાં રૂપાંતરિત; વહીવટી મેનિફેસ્ટ જુઓ."
+      ],
+      "originalLicence": [
+        "Exact release-specific licence and source authority not independently confirmed for these Parquet versions.",
+        "આ Parquet આવૃત્તિનું ચોક્કસ રિલીઝ લાઇસન્સ અને મૂળ સત્તા સ્વતંત્ર રીતે ચકાસેલી નથી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Village and panchayat products are separate Parquet snapshots. Their recorded hashes and retrieval dates are not proof of a licence. Historical mirrors and current administrative geography must not be merged without reconciliation.",
+        "ગામ અને પંચાયત અલગ Parquet સ્નેપશોટ છે. હેશ અને મેળવ્યાની તારીખ લાઇસન્સનો પુરાવો નથી. જૂની મિરર સીમાઓ અને આજની ભૂગોળ સમાધાન વિના ન જોડો."
+      ],
+      "replacement": [
+        "Use SoI village products and official LGD hierarchy links; confirm specific reuse terms, district coverage, date and village-to-panchayat correspondence before rebuilding.",
+        "SoI ગામની માહિતી અને અધિકૃત LGD રચનાની કડી આપો; ફરી બનાવતા પહેલાં ચોક્કસ પુનઃઉપયોગ શરતો, કવરેજ, તારીખ અને ગામ–પંચાયત સંબંધ તપાસો."
+      ],
+      "evidence": [
+        {
+          "title": "Upstream releases",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases"
+        },
+        {
+          "title": "LGD",
+          "url": "https://lgdirectory.gov.in/"
+        },
+        {
+          "title": "Government data licence conditions",
+          "url": "https://data.gov.in/Godl"
+        },
+        {
+          "title": "Survey of India administrative boundary products",
+          "url": "https://onlinemaps.surveyofindia.gov.in/FAQs.aspx"
+        },
+        {
+          "title": "DST geospatial data guidelines, 2021",
+          "url": "https://geospatial.dst.gov.in/Guidelines.aspx"
+        }
+      ]
+    },
+    "adminjoin": {
+      "title": [
+        "Administrative and demographic joins",
+        "વહીવટી અને વસ્તી સંયોજન"
+      ],
+      "count": 3,
+      "originalSource": [
+        "Derived joins of LGD snapshot, 2011 Primary Census Abstract and administrative geometry; manifest and reconciliation files document source hashes/date.",
+        "LGD સ્નેપશોટ, 2011 પ્રાથમિક વસ્તી ગણતરી સાર અને વહીવટી ભૂમિતિનું સંયોજન; મેનિફેસ્ટ તથા સમાધાન ફાઇલમાં મૂળ હૅશ/તારીખ છે."
+      ],
+      "originalLicence": [
+        "Mixed upstream rights; no single licence established for the combined dataset.",
+        "મિશ્ર મૂળ હકો; સંયુક્ત ડેટાસેટ માટે એક લાઇસન્સ સ્થાપિત નથી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "A spatial join depends on all contributing sources; an open component does not clear the combined product. Census 2011 and 2026 LGD identities have different time bases.",
+        "સ્થળ આધારિત જોડાણમાં બધા સ્ત્રોતના હકો લાગુ પડે છે; એક ખુલ્લો સ્ત્રોત આખું ઉત્પાદન મંજૂર કરતો નથી. 2011 ગણતરી અને 2026 LGD અલગ સમયના છે."
+      ],
+      "replacement": [
+        "Rebuild from versioned licensed OGD census and approved administrative source, retain unmatched records and document joins; no existing join file in preview.",
+        "લાઇસન્સવાળી OGD ગણતરી અને મંજૂર વહીવટી સ્ત્રોતથી ફરી બનાવો; ન જોડાયેલા રેકોર્ડ સાચવો અને જોડાણ પદ્ધતિ નોંધો; હાલના જોડાણની ફાઇલ પ્રિવ્યૂમાં નહીં."
+      ],
+      "evidence": [
+        {
+          "title": "LGD",
+          "url": "https://lgdirectory.gov.in/"
+        },
+        {
+          "title": "Census data catalog",
+          "url": "https://censusindia.gov.in/nada/"
+        },
+        {
+          "title": "Upstream boundaries",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases"
+        },
+        {
+          "title": "Gujarat village/town Primary Census Abstract, 2011 (OGD)",
+          "url": "https://data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-gujarat"
+        },
+        {
+          "title": "Survey of India administrative boundary products",
+          "url": "https://onlinemaps.surveyofindia.gov.in/FAQs.aspx"
+        },
+        {
+          "title": "Government Open Data Licence – India",
+          "url": "https://data.gov.in/Godl"
+        }
+      ]
+    },
+    "census": {
+      "title": [
+        "Census 2011 Primary Census Abstract",
+        "વસ્તી ગણતરી 2011 પ્રાથમિક સાર"
+      ],
+      "count": 1,
+      "originalSource": [
+        "Registrar General and Census Commissioner India; Gujarat PCA 2011 catalogues 6659–6684 reported in screening metadata.",
+        "રજિસ્ટ્રાર જનરલ અને વસ્તી ગણતરી કમિશનર ભારત; તપાસ મેટાડેટામાં ગુજરાત PCA 2011 કેટલોગ 6659–6684 દર્શાવેલા છે."
+      ],
+      "originalLicence": [
+        "ORGI API terms permit specified research use and prohibit re-identification; this extract used tabular downloads, so verify those catalogue terms separately.",
+        "ORGI APIની શરતો નિર્ધારિત સંશોધન ઉપયોગ મંજૂર કરે છે અને પુનઃઓળખ પ્રતિબંધિત કરે છે; આ ઉતારો કોષ્ટક ડાઉનલોડનો છે, તેથી કેટલોગની શરતો અલગ તપાસો."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Census India website copyright policy calls for permission for reproduction. The Gujarat 2011 PCA catalogue is also listed on OGD; the general GODL is permissive for covered data, but exact resource terms and files were not retrieved in this review.",
+        "Census India વેબસાઇટની કૉપિરાઇટ નીતિ પુનઃપ્રકાશન માટે મંજૂરી માંગે છે. ગુજરાત 2011 PCA OGD પર પણ સૂચિબદ્ધ છે; લાગુ ડેટા માટે GODL છૂટ આપે છે, પરંતુ અહીં ચોક્કસ ફાઇલ અને તેની શરતો મેળવી નથી."
+      ],
+      "replacement": [
+        "Link to the OGD Gujarat PCA catalogue and Gujarat district census catalogue. Obtain resource-level licence evidence and build a new dated extract; never present 2011 counts as current.",
+        "OGD ગુજરાત PCA અને જિલ્લા ગણતરી કૅટલૉગની કડી આપો. દરેક ફાઇલનું લાઇસન્સ પુરાવું મેળવી નવી તારીખવાળી ફાઇલ બનાવો; 2011ની વસ્તીને આજની ગણશો નહીં."
+      ],
+      "evidence": [
+        {
+          "title": "Census PCA catalogue example",
+          "url": "https://censusindia.gov.in/nada/index.php/catalog/6659"
+        },
+        {
+          "title": "ORGI API terms (different access route)",
+          "url": "https://censusindia.gov.in/census.website/en/data/api/terms-of-use"
+        },
+        {
+          "title": "ORGI website copyright policy",
+          "url": "https://censusindia.gov.in/census.website/en/node/286"
+        },
+        {
+          "title": "Gujarat village/town Primary Census Abstract, 2011 (OGD)",
+          "url": "https://data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-gujarat"
+        },
+        {
+          "title": "Gujarat district census figures (OGD)",
+          "url": "https://data.gov.in/catalog/district-wise-figures-glance-census-gujarat"
+        },
+        {
+          "title": "Government Open Data Licence – India",
+          "url": "https://data.gov.in/Godl"
+        }
+      ]
+    },
+    "crz": {
+      "title": [
+        "Coastal regulation GIS and derived screening",
+        "દરિયાકાંઠા નિયમન GIS અને ઉત્પન્ન તપાસ"
+      ],
+      "count": 5,
+      "originalSource": [
+        "Recorded NCSCM/BharatMaps/PARIVESH upstream coastal releases, filtered by source state and simplified; derived screening may combine LGD.",
+        "દર્શાવેલી NCSCM/BharatMaps/PARIVESH દરિયાકાંઠા રિલીઝ, મૂળ રાજ્ય પ્રમાણે ફિલ્ટર અને સરળ કરેલી; ઉત્પન્ન તપાસ LGD સાથે જોડાયેલી હોઈ શકે."
+      ],
+      "originalLicence": [
+        "Exact dataset redistribution/derivative terms and regulator-approved geometry not independently confirmed.",
+        "ચોક્કસ ડેટાસેટ પુનર્વિતરણ/રૂપાંતરની શરતો અને નિયામક મંજૂર ભૂમિતિ સ્વતંત્ર રીતે ચકાસેલી નથી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Existing NCSCM extracts include simplified geometry; exact derivative permission and applicable district approval dates are unresolved. The May 2026 NCZMA minutes distinguish approved and recommended CZMPs; a recommendation is not a final approval.",
+        "હાલના NCSCM ઉતારામાં સરળ કરેલી સીમા છે; પુનર્વિતરણ અને જિલ્લાવાર મંજૂરી તારીખ અસ્પષ્ટ છે. મે 2026 NCZMA નોંધ મંજૂર અને ભલામણ કરેલા CZMP અલગ દર્શાવે છે; ભલામણ અંતિમ મંજૂરી નથી."
+      ],
+      "replacement": [
+        "Replace map download in isolated preview with official CZMP viewer and approval reference. For parcel decisions obtain authoritative signed district map, notification, version and written reuse terms.",
+        "અલગ પ્રિવ્યૂમાં નકશા ડાઉનલોડને બદલે અધિકૃત CZMP દર્શક અને મંજૂરી સંદર્ભ આપો. જમીનના નિર્ણય માટે અધિકૃત સહીવાળો જિલ્લા નકશો, જાહેરનામું, આવૃત્તિ અને લેખિત ઉપયોગ શરતો મેળવો."
+      ],
+      "evidence": [
+        {
+          "title": "Upstream coastal releases",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/coastal"
+        },
+        {
+          "title": "NCSCM",
+          "url": "https://ncscm.res.in/"
+        },
+        {
+          "title": "MoEFCC",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "title": "Official NCSCM CZMP viewer",
+          "url": "https://czmp.ncscm.res.in/"
+        },
+        {
+          "title": "49th NCZMA meeting, May 2026",
+          "url": "https://parivesh.nic.in/publicdocument/UPLOAD_OM_NOTIFICATION/CRZ_DOCS/4015_26052026062145.pdf"
+        },
+        {
+          "title": "NCSCM Gujarat map service (reference only)",
+          "url": "https://gisportal.ncscm.res.in/server/rest/services/CZMP_STATES/CZMP_Gujarat/MapServer"
+        }
+      ]
+    },
+    "crzempty": {
+      "title": [
+        "Empty or unmatched coastal files",
+        "ખાલી અથવા મેળ ન ખાતી દરિયાકાંઠા ફાઇલો"
+      ],
+      "count": 5,
+      "originalSource": [
+        "Repository snapshot shows zero-byte artefacts; four BharatMaps files are reported with zero selected features; Goa hazard-lines file is not in the reviewed manifest.",
+        "રિપોઝિટરી સ્નેપશોટમાં શૂન્ય બાઇટ ફાઇલો; ચાર BharatMaps ફાઇલમાં પસંદ કરેલા શૂન્ય ભૂલેખ દર્શાવેલા છે અને Goa hazard-lines ફાઇલ તપાસેલા મેનિફેસ્ટમાં નથી."
+      ],
+      "originalLicence": [
+        "No usable geometry or validated licence carried by these files.",
+        "આ ફાઇલમાં ઉપયોગી ભૂમિતિ કે ચકાસેલું લાઇસન્સ નથી."
+      ],
+      "disposition": "exclude-empty",
+      "finding": [
+        "Five files have zero bytes. Four are zero-feature extractions and one is not documented in the manifest. They demonstrate missing usable data, not absence of CRZ.",
+        "પાંચ ફાઇલ શૂન્ય બાઇટની છે. ચારમાં એકપણ ફીચર નથી અને એક મેનિફેસ્ટમાં નોંધાયેલી નથી. આ ઉપયોગી ડેટા ન હોવાનો સંકેત છે, CRZ ન હોવાનો નહીં."
+      ],
+      "replacement": [
+        "Do not copy these paths into a release package. Retain the issue in the audit; rebuild only from a validated authorised source.",
+        "પ્રકાશન પેકેજમાં આ ફાઇલ ન નકલ કરો. તપાસમાં ખામી નોંધો; ચકાસેલા અધિકૃત સ્ત્રોતથી જ ફરી બનાવો."
+      ],
+      "evidence": [
+        {
+          "title": "Upstream coastal releases",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases/tag/coastal"
+        },
+        {
+          "title": "Official NCSCM CZMP viewer",
+          "url": "https://czmp.ncscm.res.in/"
+        },
+        {
+          "title": "49th NCZMA meeting, May 2026",
+          "url": "https://parivesh.nic.in/publicdocument/UPLOAD_OM_NOTIFICATION/CRZ_DOCS/4015_26052026062145.pdf"
+        }
+      ]
+    },
+    "worldmap": {
+      "title": [
+        "WorldCover map and historical DataMeet mask",
+        "WorldCover નકશો અને જૂનું DataMeet આવરણ"
+      ],
+      "count": 8,
+      "originalSource": [
+        "ESA WorldCover 2021 v200, resampled to approximately 3 arcseconds; map manifest reports historical DataMeet village mask (ODbL).",
+        "ESA WorldCover 2021 v200, આશરે 3 આર્કસેકન્ડમાં પુનઃનમૂનાકરણ; નકશા મેનિફેસ્ટ જૂનું DataMeet ગામ આવરણ (ODbL) દર્શાવે છે."
+      ],
+      "originalLicence": [
+        "ESA CC BY 4.0 and DataMeet ODbL 1.0 verified at source level; exact derived work/database obligations still need review.",
+        "ESA CC BY 4.0 અને DataMeet ODbL 1.0 સ્ત્રોત સ્તરે ચકાસેલા; ચોક્કસ ઉત્પન્ન કાર્ય/ડેટાબેઝની શરતો તપાસવાની બાકી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "ESA WorldCover v200 is CC BY 4.0. The existing PNGs use a DataMeet village mask (ODbL); a Produced Work and Derivative Database have different obligations. No assessment of the exact derivative database completed.",
+        "ESA WorldCover v200 CC BY 4.0 છે. હાલનાં PNG DataMeet ગામ માસ્ક (ODbL) વાપરે છે; Produced Work અને Derivative Databaseની શરતો અલગ છે. ચોક્કસ ઉત્પન્ન ડેટાબેઝની તપાસ પૂર્ણ નથી."
+      ],
+      "replacement": [
+        "Link to ESA data/viewer. Regenerate from the original ESA rasters with no uncertain boundary mask, or document ODbL obligations (including derivative access where applicable) before distributing mixed products.",
+        "ESA ડેટા/દર્શકની કડી આપો. અસ્પષ્ટ સીમા માસ્ક વિના મૂળ ESA રાસ્ટરથી ફરી બનાવો, અથવા મિશ્ર ઉત્પાદન આપતા પહેલાં ODbLની શરતો (લાગુ હોય ત્યારે ઉત્પન્ન ડેટાની ઉપલબ્ધતા) નોંધો."
+      ],
+      "evidence": [
+        {
+          "title": "ESA WorldCover citation and licence",
+          "url": "https://esa-worldcover.org/en/data-access"
+        },
+        {
+          "title": "DataMeet ODbL release",
+          "url": "https://github.com/datameet/indian_village_boundaries"
+        },
+        {
+          "title": "ODbL 1.0",
+          "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "title": "Open Database Licence §§4.3–4.6",
+          "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        },
+        {
+          "title": "ESA WorldCover viewer",
+          "url": "https://viewer.esa-worldcover.org/"
+        }
+      ]
+    },
+    "env": {
+      "title": [
+        "WorldCover village and district environmental screening",
+        "WorldCover ગામ અને જિલ્લા પર્યાવરણ તપાસ"
+      ],
+      "count": 35,
+      "originalSource": [
+        "ESA WorldCover 2021 v200 plus LGD village boundary data; summary records nearest-neighbour approximate sampling and geometry hashes.",
+        "ESA WorldCover 2021 v200 તથા LGD ગામ સીમા; સારાંશ અંદાજિત nearest-neighbour નમૂનાકરણ અને ભૂમિતિ હૅશ દર્શાવે છે."
+      ],
+      "originalLicence": [
+        "ESA source licence CC BY 4.0 verified; exact boundary licence and derived dataset rights unresolved.",
+        "ESA સ્ત્રોત CC BY 4.0 ચકાસેલું; ચોક્કસ સીમા લાઇસન્સ અને ઉત્પન્ન ડેટાના હકો અસ્પષ્ટ."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "ESA raster licence is explicit, but this grid-to-village summary also uses the unresolved 2026 Parquet geometry. Area estimates are approximate and historical.",
+        "ESA રાસ્ટર લાઇસન્સ સ્પષ્ટ છે, પરંતુ ગામવાર સારાંશ અચકાસેલી 2026 Parquet સીમા પણ વાપરે છે. વિસ્તાર અંદાજિત અને ઐતિહાસિક છે."
+      ],
+      "replacement": [
+        "Link to standalone ESA view. Recompute summaries only after boundary reuse evidence and method checks; label land cover year and resolution, not carbon stock.",
+        "મૂળ ESA દર્શકની કડી આપો. સીમા પુનઃઉપયોગના પુરાવા અને પદ્ધતિ તપાસ પછી જ સરવાળા ફરી બનાવો; જમીન આવરણનું વર્ષ અને રિઝોલ્યુશન લખો, કાર્બન સ્ટોક નહીં."
+      ],
+      "evidence": [
+        {
+          "title": "ESA WorldCover",
+          "url": "https://esa-worldcover.org/en/data-access"
+        },
+        {
+          "title": "Upstream administrative releases",
+          "url": "https://github.com/ramSeraph/indian_admin_boundaries/releases"
+        },
+        {
+          "title": "ESA WorldCover viewer",
+          "url": "https://viewer.esa-worldcover.org/"
+        },
+        {
+          "title": "Survey of India administrative boundary products",
+          "url": "https://onlinemaps.surveyofindia.gov.in/FAQs.aspx"
+        }
+      ]
+    },
+    "worldhist": {
+      "title": [
+        "Historical WorldCover screening",
+        "ઐતિહાસિક WorldCover તપાસ"
+      ],
+      "count": 1,
+      "originalSource": [
+        "WorldCover 2021 v200 and historical DataMeet village geometry; approximate 3 arcsecond sample; historical Census codes.",
+        "WorldCover 2021 v200 અને જૂની DataMeet ગામ ભૂમિતિ; આશરે 3 આર્કસેકન્ડ નમૂનો; જૂના વસ્તી ગણતરી કોડ."
+      ],
+      "originalLicence": [
+        "CC BY 4.0 and ODbL 1.0 documented at source level; derivative database terms still need review.",
+        "CC BY 4.0 અને ODbL 1.0 સ્ત્રોત સ્તરે દસ્તાવેજિત; ઉત્પન્ન ડેટાબેઝ શરતો તપાસવી બાકી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Historical WorldCover/Census-code crosswalk uses ODbL DataMeet boundaries with ESA raster. Code age and share-alike/access treatment require review.",
+        "જૂના WorldCover/Census કોડ જોડાણમાં ODbL DataMeet સીમા અને ESA રાસ્ટર છે. કોડની તારીખ અને સમાન લાઇસન્સ/ઉપલબ્ધતા શરતો તપાસવાની છે."
+      ],
+      "replacement": [
+        "Retain source links and remove the mixed crosswalk from the isolated preview. Rebuild with proper historical alignment and licence attribution.",
+        "મૂળ કડીઓ રાખો અને મિશ્ર જોડાણ પ્રિવ્યૂમાં ન આપો. યોગ્ય ઐતિહાસિક જોડાણ અને લાઇસન્સ સંદર્ભ સાથે ફરી બનાવો."
+      ],
+      "evidence": [
+        {
+          "title": "ESA WorldCover",
+          "url": "https://esa-worldcover.org/en/data-access"
+        },
+        {
+          "title": "DataMeet",
+          "url": "https://github.com/datameet/indian_village_boundaries"
+        },
+        {
+          "title": "ODbL",
+          "url": "https://opendatacommons.org/licenses/odbl/1-0/"
+        }
+      ]
+    },
+    "csr": {
+      "title": [
+        "CSR expenditure transcription",
+        "CSR ખર્ચના આંકડાની નકલ"
+      ],
+      "count": 1,
+      "originalSource": [
+        "Published Parliament question/answer and associated CSR historical series; exact source URLs belong to the CSR data metadata. Values are transcribed, not an official GCO dataset.",
+        "સંસદના પ્રકાશિત પ્રશ્ન/જવાબ અને સંબંધિત જૂની CSR શ્રેણી; ચોક્કસ સ્ત્રોત સરનામું CSR મેટાડેટામાં છે. આંકડા નકલ કરેલા છે, GCOનો અધિકૃત ડેટાસેટ નહીં."
+      ],
+      "originalLicence": [
+        "No exact Parliamentary report redistribution licence established. MCA website terms separately restrict reproduction of its own material; do not conflate the two sources.",
+        "ચોક્કસ સંસદીય અહેવાલનું પુનર્વિતરણ લાઇસન્સ સ્થાપિત નથી. MCAની પોતાની વેબસાઇટની સામગ્રી પર અલગ પુનરુત્પાદન શરતો છે; બંને સ્ત્રોતને એક ન ગણો."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Parliament portal policy requires permission to reproduce portal contents. Existing data mix question-answer series and other sources; no blanket licence. OGD has CSR data but exact district/year equivalent not confirmed.",
+        "સંસદ પોર્ટલ સામગ્રી પુનઃપ્રકાશન માટે મંજૂરી કહે છે. હાલની માહિતી પ્રશ્નોત્તર અને અન્ય સ્ત્રોતનું મિશ્રણ છે; સર્વસામાન્ય લાઇસન્સ નથી. OGDમાં CSR છે પરંતુ ચોક્કસ સમાન જિલ્લાવાર વર્ષવાર ડેટા ચકાસ્યો નથી."
+      ],
+      "replacement": [
+        "Link to Parliament reference and OGD CSR source discovery. Obtain matching district, fiscal year and sector resource licences or written permission; do not substitute company-level records as district totals.",
+        "સંસદના સંદર્ભ અને OGD CSR સ્ત્રોત શોધની કડી આપો. સમાન જિલ્લા, નાણાકીય વર્ષ અને ક્ષેત્રની ફાઇલનું લાઇસન્સ અથવા લેખિત મંજૂરી મેળવો; કંપનીવાર સંખ્યાને જિલ્લાનો સરવાળો ન ગણો."
+      ],
+      "evidence": [
+        {
+          "title": "Parliament source cited in CSR metadata",
+          "url": "https://sansad.in/getFile/lsapps/loksabhaquestions/annex/187/AU3758_KfcB7n.pdf?source=lsapps"
+        },
+        {
+          "title": "MCA website policies",
+          "url": "https://www.mca.gov.in/content/dam/mca/documents/Website_Policies.pdf"
+        },
+        {
+          "title": "Digital Sansad copyright policy",
+          "url": "https://sansad.in/ls/hi/privacyPolicy"
+        },
+        {
+          "title": "OGD CSR company expenditure example (not a district substitute)",
+          "url": "https://data.gov.in/resource/company-wise-details-corporate-social-responsibility-csr-expenditure-booked-during-2025-26"
+        },
+        {
+          "title": "Government Open Data Licence – India",
+          "url": "https://data.gov.in/Godl"
+        }
+      ]
+    },
+    "energy": {
+      "title": [
+        "Renewable energy statistics",
+        "નવીનીકરણીય ઊર્જા આંકડા"
+      ],
+      "count": 1,
+      "originalSource": [
+        "Transcription from the cited MNRE annual reports; technology and financial years listed in energy-trends.json.",
+        "ઉલ્લેખિત MNRE વાર્ષિક અહેવાલોની નકલ; ટેકનોલોજી અને નાણાકીય વર્ષ energy-trends.jsonમાં છે."
+      ],
+      "originalLicence": [
+        "MNRE copyright policy excludes third-party works; exact report/data reuse conditions still need confirmation.",
+        "MNRE કૉપિરાઇટ નીતિ તૃતીય પક્ષની સામગ્રીને બાકાત રાખે છે; ચોક્કસ અહેવાલ/ડેટા પુનઃઉપયોગ શરતો ચકાસવાની બાકી."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "Exact annual-report PDF source URLs are recorded. MNRE portal policy excludes third-party material. OGD renewable-capacity data exist but flow (additions) and stock (installed capacity) must not be conflated.",
+        "વાર્ષિક અહેવાલના ચોક્કસ PDF સરનામાં નોંધાયેલા છે. MNRE નીતિ તૃતીય પક્ષને બાકાત રાખે છે. OGD ક્ષમતા માહિતી છે પણ વાર્ષિક ઉમેરો અને કુલ સ્થાપિત ક્ષમતા ભેળવવી નહીં."
+      ],
+      "replacement": [
+        "Use the OGD state installed-capacity and additions links as separate reference options; retrieve exact versions and licences before building a comparable time series.",
+        "OGD રાજ્યની સ્થાપિત ક્ષમતા અને વાર્ષિક ઉમેરાની કડીઓ અલગ રાખો; સરખાવી શકાય તેવી વર્ષવાર શ્રેણી બનાવતાં પહેલાં ચોક્કસ આવૃત્તિ અને લાઇસન્સ મેળવો."
+      ],
+      "evidence": [
+        {
+          "title": "MNRE copyright policy",
+          "url": "https://mnre.gov.in/policies/copyright-policy"
+        },
+        {
+          "title": "MNRE",
+          "url": "https://mnre.gov.in/"
+        },
+        {
+          "title": "OGD: renewable capacity additions 2021–22 to 2024–25",
+          "url": "https://data.gov.in/resource/stateut-wise-details-total-renewable-energy-capacity-added-2021-22-2024-25"
+        },
+        {
+          "title": "OGD installed capacity catalogue",
+          "url": "https://data.gov.in/catalog/state-wise-installed-capacity-grid-interactive-renewable-power"
+        },
+        {
+          "title": "Government Open Data Licence – India",
+          "url": "https://data.gov.in/Godl"
+        }
+      ]
+    },
+    "legacySource": {
+      "title": [
+        "Legacy mixed research compilation",
+        "જૂનું મિશ્ર સંશોધન સંકલન"
+      ],
+      "count": 20,
+      "originalSource": [
+        "Chapter-specific source-linked table, methodology, project, institution or technology compilation; prior register provided a preliminary classification but source-by-source lineage is incomplete.",
+        "પ્રકરણ વિશિષ્ટ સ્ત્રોત જોડાયેલા કોષ્ટક, પદ્ધતિ, પ્રોજેક્ટ, સંસ્થા કે ટેકનોલોજી સંકલન; જૂની નોંધણીએ પ્રારંભિક વર્ગ આપ્યો છે પણ સ્ત્રોતવાર મૂળ અધૂરું છે."
+      ],
+      "originalLicence": [
+        "Mixed or unknown; no blanket permission. Where provider or government terms restrict reuse, apply the exact licence/conditions.",
+        "મિશ્ર અથવા અજ્ઞાત; સર્વગ્રાહી મંજૂરી નહીં. કાર્યક્રમ કે સરકારી શરતો પુનઃઉપયોગ મર્યાદિત કરતી હોય ત્યાં ચોક્કસ લાઇસન્સ/શરતો લાગુ કરો."
+      ],
+      "disposition": "link-only",
+      "finding": [
+        "20 legacy table/compilation files have mixed source and rights uncertainty; no registry or government blanket permission. Methodology titles and IDs can be cited without copying provider text.",
+        "20 જૂના કોષ્ટક/સંકલન ફાઇલોના સ્ત્રોત અને હકો મિશ્ર કે અસ્પષ્ટ છે; સર્વસામાન્ય મંજૂરી નથી. પદ્ધતિનાં નામ અને ID સ્ત્રોતના લખાણની નકલ વિના સંદર્ભિત કરી શકાય."
+      ],
+      "replacement": [
+        "Replace copied tables with original explanations and links to exact official methodology versions. Document each source and terms prior to restoring numbers.",
+        "નકલ કરેલા કોષ્ટક બદલે મૂળ સમજ અને ચોક્કસ અધિકૃત પદ્ધતિ આવૃત્તિની કડી આપો. આંકડા ફરી ઉમેરતા પહેલાં દરેક સ્ત્રોત અને શરતો નોંધો."
+      ],
+      "evidence": []
+    },
+    "withheld": {
+      "title": [
+        "Legacy numerical extract under hold",
+        "સ્થગિત જૂનો આંકડાકીય ઉતારો"
+      ],
+      "count": 15,
+      "originalSource": [
+        "Prior GCO rights register reports numerical fields withheld or header-only replacements. Actual snapshot file metadata is inventoried; original source tables not re-fetched.",
+        "જૂની GCO હક નોંધણી આંકડાકીય ક્ષેત્ર સ્થગિત અથવા માત્ર હેડર હોવાનું જણાવે છે. સ્નેપશોટનું મેટાડેટા નોંધેલું છે; મૂળ સ્ત્રોત કોષ્ટક ફરી મેળવ્યા નથી."
+      ],
+      "originalLicence": [
+        "No source-specific clearance established.",
+        "સ્ત્રોત વિશિષ્ટ મંજૂરી સ્થાપિત નથી."
+      ],
+      "disposition": "exclude-held",
+      "finding": [
+        "Earlier index records withheld values/headers. Unverified blanks cannot become data or zero.",
+        "જૂની યાદીમાં સ્થગિત મૂલ્ય/મથાળા છે. અચકાસેલા ખાલી કોષને ડેટા કે શૂન્ય ન ગણો."
+      ],
+      "replacement": [
+        "Exclude existing files from preview; retain explicit unavailable status and source links after verification.",
+        "હાલની ફાઇલ પ્રિવ્યૂમાંથી દૂર રાખો; તપાસ પછી સ્પષ્ટ અનુપલબ્ધ સ્થિતિ અને સ્ત્રોત કડી રાખો."
+      ],
+      "evidence": []
+    },
+    "original": {
+      "title": [
+        "Original illustrative GCO research outputs",
+        "GCOના મૂળ ઉદાહરણાત્મક સંશોધન પરિણામ"
+      ],
+      "count": 7,
+      "originalSource": [
+        "Reported GCO analytical scenarios, monitoring/risk/roadmap prompts or worksheets; historical assumptions are not verified outcomes.",
+        "દર્શાવેલા GCO વિશ્લેષણાત્મક દૃશ્યો, દેખરેખ/જોખમ/માર્ગનકશો સૂચનો અથવા કાર્યપત્રકો; જૂની ધારણા ચકાસેલા પરિણામ નથી."
+      ],
+      "originalLicence": [
+        "GCO authorship reported; verify inputs/third-party references and scientific validity. No blanket release clearance.",
+        "GCOની રચના હોવાનું દર્શાવેલું; ઇનપુટ/તૃતીય પક્ષના સંદર્ભ અને વૈજ્ઞાનિક માન્યતા તપાસો. સર્વગ્રાહી પ્રકાશન મંજૂરી નથી."
+      ],
+      "disposition": "original-review",
+      "finding": [
+        "Original GCO scenarios and blank worksheets are reported, not independent measured outcomes. Authorship and input references still need owner sign-off.",
+        "મૂળ GCO ઉદાહરણ અને ખાલી કાર્યપત્રક તરીકે નોંધાયેલ છે, સ્વતંત્ર માપેલા પરિણામ નહીં. લેખકત્વ અને ઇનપુટ સંદર્ભ માટે માલિકની મંજૂરી બાકી."
+      ],
+      "replacement": [
+        "Re-author examples from generic assumptions with no monetary promise; confirm ownership before release. Preview omits existing files.",
+        "સામાન્ય ધારણાથી ઉદાહરણ ફરી લખો, નાણાકીય વચન નહીં; પ્રકાશન પહેલાં માલિકી તપાસો. પ્રિવ્યૂમાં હાલની ફાઇલ નહીં."
+      ],
+      "evidence": []
+    },
+    "bibliography": {
+      "title": [
+        "Bibliography and legal/source index",
+        "ગ્રંથસૂચિ અને કાનૂની/સ્ત્રોત યાદી"
+      ],
+      "count": 9,
+      "originalSource": [
+        "Chapter reference/source titles and links; index is not a copy of the linked publications.",
+        "પ્રકરણના સંદર્ભ/સ્ત્રોત નામ અને લિંક; યાદી જોડાયેલા પ્રકાશનની નકલ નથી."
+      ],
+      "originalLicence": [
+        "Index does not establish a licence to copy, translate or redistribute source works.",
+        "યાદીથી મૂળ કાર્ય નકલ, અનુવાદ કે પુનર્વિતરણનું લાઇસન્સ સ્થાપિત થતું નથી."
+      ],
+      "disposition": "original-review",
+      "finding": [
+        "Bibliographic metadata is distinct from source document text. Index entries must point to exact sources and avoid republishing full documents.",
+        "ગ્રંથસૂચિ માહિતી મૂળ દસ્તાવેજના લખાણથી અલગ છે. નોંધ ચોક્કસ સ્ત્રોત તરફ દોરી જાય અને સંપૂર્ણ દસ્તાવેજ ફરી પ્રકાશિત ન કરે."
+      ],
+      "replacement": [
+        "Retain source links in newly written review summaries; confirm bibliographic accuracy before restoring legacy indexes.",
+        "નવી મૂળ સમીક્ષા નોંધમાં સ્ત્રોત કડી રાખો; જૂની ગ્રંથસૂચિ પુનઃસ્થાપતાં પહેલાં ચોકસાઈ તપાસો."
+      ],
+      "evidence": []
+    },
+    "doc": {
+      "title": [
+        "Legacy chapter Word report",
+        "જૂનો પ્રકરણ Word અહેવાલ"
+      ],
+      "count": 1,
+      "originalSource": [
+        "GCO Chapter 01 legacy document; original authorship and embedded tables/images not independently cleared.",
+        "GCO પ્રકરણ 01નો જૂનો દસ્તાવેજ; મૂળ રચના, સમાયેલ કોષ્ટક અને ચિત્ર સ્વતંત્ર રીતે મંજૂર નથી."
+      ],
+      "originalLicence": [
+        "Mixed potential rights; no document-level clearance.",
+        "મિશ્ર સંભવિત હકો; દસ્તાવેજ સ્તરની મંજૂરી નથી."
+      ],
+      "disposition": "exclude-held",
+      "finding": [
+        "Legacy Chapter 01 DOCX may contain third-party text, tables or images; no file-level author and content clearance.",
+        "જૂના Chapter 01 DOCXમાં તૃતીય પક્ષનું લખાણ, કોષ્ટક કે ચિત્ર હોઈ શકે; ફાઇલના લેખક અને સામગ્રીની મંજૂરી નથી."
+      ],
+      "replacement": [
+        "Keep out of candidate downloads; use newly authored original English/Gujarati explanation after owner review.",
+        "ઉમેદવાર ડાઉનલોડમાંથી બાકાત રાખો; માલિક તપાસ પછી નવી મૂળ અંગ્રેજી/ગુજરાતી સમજ વાપરો."
+      ],
+      "evidence": []
+    },
+    "page": {
+      "title": [
+        "Website page / mixed presentation",
+        "વેબસાઇટ પાનું / મિશ્ર રજૂઆત"
+      ],
+      "count": 66,
+      "originalSource": [
+        "GCO website content may contain embedded research records, charts, graphics, links or dependency resources.",
+        "GCO વેબસાઇટ પાનામાં સંશોધન રેકોર્ડ, ચાર્ટ, ચિત્ર, લિંક કે નિર્ભર સંસાધન હોઈ શકે."
+      ],
+      "originalLicence": [
+        "Original interface does not grant rights to embedded data, source text or third-party resources.",
+        "મૂળ ઇન્ટરફેસથી સમાયેલ ડેટા, સ્ત્રોત લખાણ કે તૃતીય પક્ષના સંસાધનના હકો મળતા નથી."
+      ],
+      "disposition": "original-review",
+      "finding": [
+        "The existing 66 pages may embed charts, records, visuals or external dependencies. Original UI does not clear embedded data.",
+        "હાલના 66 પાનાંમાં ચાર્ટ, રેકોર્ડ, ચિત્ર કે બાહ્ય આધાર હોઈ શકે. મૂળ UI સમાયેલ ડેટાના હકો મંજૂર કરતું નથી."
+      ],
+      "replacement": [
+        "Do not copy legacy pages into the isolated preview. Review each source use and dependency; restore pages only after sign-off.",
+        "અલગ પ્રિવ્યૂમાં જૂનાં પાનાં ન નકલ કરો. દરેક સ્ત્રોત ઉપયોગ અને આધાર તપાસો; મંજૂરી પછી જ પાનું ફરી ઉમેરો."
+      ],
+      "evidence": []
+    },
+    "code": {
+      "title": [
+        "Site code, style or presentation logic",
+        "સાઇટ કોડ, શૈલી કે રજૂઆત લોજિક"
+      ],
+      "count": 38,
+      "originalSource": [
+        "Repository scripts and styles; may include embedded constants, data and third-party dependency references.",
+        "રિપોઝિટરી સ્ક્રિપ્ટ અને શૈલી; સમાયેલ સ્થિર મૂલ્ય, ડેટા અને તૃતીય પક્ષ નિર્ભરતા હોઈ શકે."
+      ],
+      "originalLicence": [
+        "Code origin and each third-party dependency licence require review; inclusion on GitHub is not blanket reuse permission.",
+        "કોડનું મૂળ અને દરેક તૃતીય પક્ષ નિર્ભરતાનું લાઇસન્સ તપાસવું જરૂરી; GitHub પર હોવું સર્વગ્રાહી પુનઃઉપયોગ મંજૂરી નથી."
+      ],
+      "disposition": "original-review",
+      "finding": [
+        "38 scripts/styles may contain embedded numbers, third-party code and dependency references. No blanket licence conclusion.",
+        "38 સ્ક્રિપ્ટ/સ્ટાઇલમાં સમાયેલ આંકડા, તૃતીય પક્ષ કોડ અને આધાર સંદર્ભ હોઈ શકે. સર્વસામાન્ય લાઇસન્સ નિષ્કર્ષ નથી."
+      ],
+      "replacement": [
+        "Preview uses new self-contained code only; review legacy dependency licences and embedded data before restoring.",
+        "પ્રિવ્યૂ નવી સ્વતંત્ર કોડ જ વાપરે છે; જૂના આધાર લાઇસન્સ અને સમાયેલ ડેટા તપાસ્યા પછી જ પુનઃસ્થાપિત કરો."
+      ],
+      "evidence": []
+    },
+    "metadata": {
+      "title": [
+        "GCO documentation or audit metadata",
+        "GCO દસ્તાવેજ કે ઓડિટ મેટાડેટા"
+      ],
+      "count": 2,
+      "originalSource": [
+        "Repository documentation / preliminary rights metadata; not independent verification or raw data licence.",
+        "રિપોઝિટરી દસ્તાવેજ / પ્રારંભિક હક મેટાડેટા; સ્વતંત્ર ચકાસણી કે મૂળ ડેટા લાઇસન્સ નહીં."
+      ],
+      "originalLicence": [
+        "Original descriptions may be retained; third-party source terms remain separate.",
+        "મૂળ સમજૂતી જાળવી શકાય; તૃતીય પક્ષ સ્ત્રોતની શરતો જુદી છે."
+      ],
+      "disposition": "original-review",
+      "finding": [
+        "An inventory or README documents provenance, not a redistribution grant. Paths and hashes are not licences.",
+        "યાદી કે README ઉત્પત્તિ નોંધે છે, પુનર્વિતરણ મંજૂરી નહીં. પાથ અને હેશ લાઇસન્સ નથી."
+      ],
+      "replacement": [
+        "Use the new group-level review metadata, preserve detailed baseline register internally and obtain owner approval.",
+        "નવી જૂથવાર સમીક્ષા માહિતી વાપરો; વિગતવાર જૂની નોંધ આંતરિક રાખો અને માલિકની મંજૂરી મેળવો."
+      ],
+      "evidence": []
+    }
+  },
+  "registry": {
+    "edition": "2026-10",
+    "cutoff": "2026-10-31",
+    "reportedInputSHA256": "abf766875418ac9d855a225771fca1901d86a4181094d2593d5c00d1d66bb8cf",
+    "source": "https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx",
+    "licence": "https://creativecommons.org/licenses/by/4.0/",
+    "citation": "Pamela Quartson, Barbara K Haya, Tyler Bernard, Aline Abayo, Xinyun Rong, Ivy S So, Micah Elias (2026). Voluntary Registry Offsets Database v2026-10, Berkeley Carbon Trading Project, University of California, Berkeley. https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database. CC BY 4.0.",
+    "modifications": "GCO selected registry totals from its existing derived summary and title-screened Gujarat counts; no raw provider records included.",
+    "recordCount": 12015,
+    "registries": {
+      "ACR": 1012,
+      "ART": 30,
+      "CAR": 1299,
+      "GOLD": 4241,
+      "ISO": 81,
+      "VCS": 5352
+    },
+    "candidate": 105,
+    "screened": 101,
+    "registeredCertified": 55,
+    "issuing": 65,
+    "issued": 25189318,
+    "retired": 15257922,
+    "remaining": 9931396,
+    "legacy": 102,
+    "matched": 101,
+    "onlyHistorical": "VCS733",
+    "excludedByTitle": 3,
+    "excludedOutsideGujarat": 1,
+    "locationEvidence": {
+      "title": "VCS733 monitoring report, 5 Oct 2022, section 1.1, p.4 (document host)",
+      "url": "https://climatetrade.s3.amazonaws.com/media/projects/documentation/monitoring/d89186cc-385a-4418-bacc-6758ab49e420.pdf#page=4"
+    },
+    "location": [
+      "Sitarganj, Udham Singh Nagar district, Uttarakhand — monitoring report §1.1.",
+      "સિતારગંજ, ઉધમ સિંહ નગર જિલ્લો, ઉત્તરાખંડ — મોનિટરિંગ અહેવાલ વિભાગ 1.1."
+    ]
+  }
+}

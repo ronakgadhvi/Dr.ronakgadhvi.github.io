@@ -60,7 +60,7 @@
       const gu=el('a','ગુજરાતી સમજૂતી વાંચો');gu.href='research-guide.html?chapter='+chapter[1]+'&lang=gu';
       nav.append(el('strong','Research chapter companion / સંશોધન પ્રકરણની સમજૂતી'),en,gu);
       if(['07','08','11','14'].includes(chapter[1])){
-        const warning=el('p','Historical chapter count: 102 and the later title-screened set of 101 use different filters; record-level reconciliation is pending. Neither is an official Gujarat total. / જૂની 102 અને પછીની શીર્ષક આધારિત 101 સંખ્યા અલગ ફિલ્ટરની છે; રેકોર્ડ સ્તરે સમાધાન બાકી છે. એકપણ ગુજરાતનો અધિકૃત કુલ આંકડો નથી.');
+        const warning=el('p','Historical chapter count: 102 versus 101 later screened records; all 101 IDs match, and the only older extra record VCS733 is located in Uttarakhand according to its monitoring report. Neither count is an official Gujarat total. / જૂની 102 અને પછીની 101 સંખ્યામાં 101 ID સમાન છે; જૂનો વધારાનો VCS733 અહેવાલ મુજબ ઉત્તરાખંડમાં છે. એકપણ ગુજરાતનો અધિકૃત કુલ આંકડો નથી.');
         warning.append(' ');const a=el('a','Later Gujarat evidence / પછીના ગુજરાત પુરાવા');a.href='gujarat-projects.html';warning.append(a);nav.append(warning);
       }
       const main=document.querySelector('main');if(main)main.prepend(nav);else {const header=document.querySelector('header');if(header)header.after(nav);else document.body.prepend(nav);}
