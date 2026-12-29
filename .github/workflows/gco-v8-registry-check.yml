@@ -2,18 +2,81 @@ name: GCO V8 registry browser checks
 on:
   push:
     branches: [gco-v8-home]
-    paths: ['carbon-observatory/global-projects.html', '.github/workflows/gco-v8-registry-check.yml']
+    paths:
+      - 'carbon-observatory/global-projects.html'
+      - 'carbon-observatory/gujarat-projects.html'
+      - 'carbon-observatory/registry-data/**'
+      - 'tests/gco-gujarat-evidence.test.cjs'
+      - '.github/workflows/gco-v8-registry-check.yml'
   workflow_dispatch:
+permissions:
+  contents: read
 jobs:
   browser:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Run reproducible evidence assertions
+        run: node --test tests/gco-gujarat-evidence.test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
-      - run: |
-          python -m http.server 8000 > /tmp/gco-server.log 2>&1 &
+      - name: Verify global registry and dedicated Gujarat navigation
+        run: |
+          python -m http.server 8000 --bind 127.0.0.1 > /tmp/gco-server.log 2>&1 &
+          trap 'kill "$!" 2>/dev/null || true' EXIT
+          for i in {1..30}; do
+            if curl --silent --fail http://127.0.0.1:8000/carbon-observatory/global-projects.html > /dev/null; then break; fi
+            sleep 1
+          done
+          curl --silent --fail http://127.0.0.1:8000/carbon-observatory/global-projects.html > /dev/null
           node <<'JS'
           const {chromium}=require('playwright');
-          (async()=>{const b=await chromium.launch({headless:true});try{const p=await b.newPage();const errors=[];p.on('pageerror',e=>errors.push(e.message));await p.goto('http://localhost:8000/carbon-observatory/global-projects.html');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('12,015 matching'));await p.click('#india');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('2,019 matching'));await p.click('#gujarat');console.log('Gujarat:',await p.locator('#status').innerText());await p.click('#reset');await p.check('#registered');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('4,613 matching'));await p.click('#reset');if(await p.locator('#methods button').count()===0)throw Error('No methodology controls');await p.locator('#methods button').first().click();console.log('Methodology filter:',await p.locator('#status').innerText());await p.goto('http://localhost:8000/carbon-observatory/global-projects.html?registry=VCS');await p.waitForFunction(()=>document.querySelector('#status').textContent.includes('5,352 matching'));if(errors.length)throw Error(errors.join(';'));}finally{await b.close()}})().catch(e=>{console.error(e);process.exit(1)})
+          const assert=require('node:assert/strict');
+          const base='http://127.0.0.1:8000/carbon-observatory/';
+          (async()=>{
+            const b=await chromium.launch({headless:true});
+            try{
+              const p=await b.newPage({viewport:{width:1440,height:900}});
+              const errors=[];
+              p.on('pageerror',e=>errors.push(e.message));
+              async function go(path){const r=await p.goto(base+path);assert.ok(r&&r.ok(),path+' HTTP failure');}
+              async function has(sel,text){await p.waitForFunction(([sel,text])=>document.querySelector(sel)?.textContent.includes(text),[sel,text]);}
+              async function count(n){await p.waitForFunction(n=>document.querySelector('#result')?.textContent.startsWith(n+' '),String(n));}
+              await go('global-projects.html');
+              await has('#status','12,015 matching');
+              await p.click('#india');
+              await has('#status','2,019 matching');
+              await Promise.all([p.waitForURL('**/gujarat-projects.html'),p.click('#gujarat')]);
+              await count(101);
+              console.log('Gujarat navigation and 101 screened records verified');
+              assert.equal(await p.locator('#records details').count(),25);
+              await p.click('#natureBtn');await count(10);
+              await p.click('#reviewBtn');await count(25);
+              await p.click('#reset');await p.selectOption('#stage','registered');await count(55);
+              await p.click('#reset');await p.selectOption('#stage','pipeline');await count(13);
+              await p.click('#reset');await p.selectOption('#issued','positive');await count(65);
+              await p.click('#reset');await p.selectOption('#district','Jamnagar');await count(6);
+              await p.click('#lang');await count(6);await has('#result','મેળ');
+              assert.equal(await p.locator('html').getAttribute('lang'),'gu');
+              await p.click('#reset');await p.fill('#q','VCS2756');await count(1);
+              await p.locator('#records summary').click();
+              assert.equal(await p.locator('#records details[open]').count(),1);
+              await p.click('#reset');await count(101);await p.click('#more');
+              assert.equal(await p.locator('#records details').count(),50);
+              await p.setViewportSize({width:390,height:844});
+              await p.click('#reset');await count(101);
+              assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'Gujarat page horizontal overflow on mobile');
+              console.log('Gujarat filters, Gujarati toggle, record details, pagination and mobile width verified');
+              await go('global-projects.html');await has('#status','12,015 matching');
+              await p.check('#registered');await has('#status','4,613 matching');
+              await p.click('#reset');await has('#status','12,015 matching');
+              assert.ok(await p.locator('#methods button').count()>0,'No methodology controls');
+              await p.locator('#methods button').first().click();
+              console.log('Methodology filter:',await p.locator('#status').innerText());
+              await go('global-projects.html?registry=VCS');await has('#status','5,352 matching');
+              assert.deepEqual(errors,[]);
+              console.log('Registry browser checks passed');
+            }finally{await b.close()}
+          })().catch(e=>{console.error(e);process.exit(1)});
           JS
