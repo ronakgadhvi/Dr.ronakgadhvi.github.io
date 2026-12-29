@@ -16,6 +16,8 @@ jobs:
         run: |
           python tests/test_gco_attribution.py
           node tests/test_gco_attribution.cjs
+          python tests/test_gco_bilingual_register.py
+          node tests/test_gco_research_guide.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -123,6 +125,17 @@ jobs:
             await go('decision-support.html');if(await p.locator('#price,#sale,#issue,#revenue').count())throw Error('Legacy DSS income tool remains');
             await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#academyHome')?.href.includes('lang=gu'));await has('#gco-preferred-citation','Gujarat Carbon Observatory');
             console.log('Carbon Academy, bilingual checks, internal learning links, attribution, branded exports and raw-file holds passed');
+            await go('chapter-07.html');await p.waitForFunction(()=>document.querySelector('.gco-research-nav a[href*="chapter=07&lang=gu"]'));await has('.gco-research-nav','Historical chapter count');
+            await p.locator('.gco-research-nav a[href*="lang=gu"]').click();await has('#chapterTitle','ગુજરાત કાર્બન પ્રોજેક્ટ');await has('#count','20માંથી 20');
+            await p.click('#lang');await has('#chapterTitle','Gujarat carbon project census');await p.fill('#search','Mangroves');await p.locator('#chapters button[data-chapter="13"]').click();await has('#chapterTitle','Mangroves and blue carbon');await p.click('#lang');await has('#chapterTitle','મેન્ગ્રોવ');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Research guide mobile overflow');
+            await p.emulateMedia({media:'print'});if(!(await p.locator('#printGuide').isVisible())||!(await p.locator('.gco-print-mark').isVisible())||await p.locator('#printGuide article').count()!==4)throw Error('Bilingual branded print companion missing');await p.emulateMedia({media:'screen'});
+            await go('dataset-rights-register.html?lang=gu&asset=worldcover-map%2Fmanifest.json');await has('#count','330માંથી 1');await p.waitForFunction(()=>document.querySelector('details[data-asset="worldcover-map/manifest.json"]')?.open);await has('#results','ODbL');await p.click('#lang');await has('#count','1 of 330');
+            await p.fill('#search','');await has('#count','330 of 330');await p.selectOption('#status','held');await has('#count','21 of 330');await p.selectOption('#status','');await p.selectOption('#family','taluka');await has('#count','33 of 330');await p.click('#next');await has('#page','Page 2');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Rights register mobile overflow');
+            await go('download-rights.html?asset=worldcover-map%2Fmanifest.json');await p.click('#assetReview');await has('#count','1 of 330');
+            await go('index.html');await p.click('#lang');await p.waitForFunction(()=>document.querySelector('#researchGuideHome')?.href.includes('lang=gu')&&document.querySelector('#rightsHome')?.href.includes('lang=gu'));
+            console.log('Bilingual research guide and baseline rights register verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS

@@ -53,6 +53,18 @@
     const link=el('a','Download and source rights / ડાઉનલોડ અને સ્ત્રોત હકો');link.href='download-rights.html';
     as.append(heading,cite,note,link);
     document.body.append(as);
+    const chapter=location.pathname.split('/').pop().match(/^chapter-(\d{2})\.html$/);
+    if(chapter && Number(chapter[1])>=1 && Number(chapter[1])<=20){
+      const nav=el('div',null,'gco-research-nav');nav.setAttribute('aria-label','Bilingual reading guide / દ્વિભાષી વાંચન માર્ગદર્શિકા');
+      const en=el('a','Chapter guide in English');en.href='research-guide.html?chapter='+chapter[1]+'&lang=en';
+      const gu=el('a','ગુજરાતી સમજૂતી વાંચો');gu.href='research-guide.html?chapter='+chapter[1]+'&lang=gu';
+      nav.append(el('strong','Research chapter companion / સંશોધન પ્રકરણની સમજૂતી'),en,gu);
+      if(['07','08','11','14'].includes(chapter[1])){
+        const warning=el('p','Historical chapter count: 102 and the later title-screened set of 101 use different filters; record-level reconciliation is pending. Neither is an official Gujarat total. / જૂની 102 અને પછીની શીર્ષક આધારિત 101 સંખ્યા અલગ ફિલ્ટરની છે; રેકોર્ડ સ્તરે સમાધાન બાકી છે. એકપણ ગુજરાતનો અધિકૃત કુલ આંકડો નથી.');
+        warning.append(' ');const a=el('a','Later Gujarat evidence / પછીના ગુજરાત પુરાવા');a.href='gujarat-projects.html';warning.append(a);nav.append(warning);
+      }
+      const main=document.querySelector('main');if(main)main.prepend(nav);else {const header=document.querySelector('header');if(header)header.after(nav);else document.body.prepend(nav);}
+    }
     const mark=el('div',null,'gco-print-mark');mark.setAttribute('aria-hidden','true');
     for(let i=0;i<3;i++)mark.append(el('span','GCO · GUJARAT CARBON OBSERVATORY'));
     const header=el('div',BRAND,'gco-print-top');

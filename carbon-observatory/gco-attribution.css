@@ -11,3 +11,6 @@ a.gco-held-link{color:#78552b;text-decoration:underline dotted}a.gco-held-link::
  .gco-cite-panel{margin:8mm 0 0;width:100%;background:white;border:1px solid #9bac9f;font-size:9pt;break-inside:avoid}
  #report-watermark,#report-footer{display:none!important}
 }
+
+.gco-research-nav{box-sizing:border-box;max-width:100%;background:#edf5e9;border:1px solid #baccb2;border-radius:9px;padding:12px 16px;margin:12px 0 18px;color:#234b35;font:15px/1.6 system-ui,sans-serif;overflow-wrap:anywhere;display:flex;align-items:center;gap:9px 15px;flex-wrap:wrap}.gco-research-nav strong{font-weight:700}.gco-research-nav a{color:#126047;text-decoration:underline}.gco-research-nav p{flex-basis:100%;margin:4px 0 0;background:#fff8e7;border-radius:6px;padding:8px 10px}
+@media print{.gco-research-nav{display:none!important}}
