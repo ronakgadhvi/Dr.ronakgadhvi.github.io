@@ -1,0 +1,194 @@
+{
+  "stage": "V8.4.3",
+  "scope": "Initial original content dependency review",
+  "status": "partial",
+  "notes": [
+    "Carbon Academy entry is learn.html",
+    "Do not treat source links as permission to reproduce external material",
+    "Review all remaining original-content candidates before closing stage",
+    "Resolve withheld module links and dynamic dependencies in isolated build",
+    "No production authorization inferred"
+  ],
+  "entries": [
+    {
+      "path": "carbon-observatory/learn.html",
+      "blob": "7285a57e67b6152bf6f20e8e67ff8e41ad08b4ea",
+      "review": "candidate_only",
+      "localDependencies": [
+        "gco-attribution.css",
+        "gco-attribution.js",
+        "carbon-academy-data.js",
+        "index.html",
+        "explore.html"
+      ],
+      "externalReferences": [
+        "https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/learn.html"
+      ],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/calculators.html",
+      "blob": "fe365d43f81fc6924b8b7b6d081382c1d44b6006",
+      "review": "candidate_only",
+      "localDependencies": [
+        "gco-attribution.css",
+        "gco-attribution.js",
+        "gco.css",
+        "../",
+        "index.html",
+        "dashboard.html",
+        "research.html",
+        "project-readiness.html",
+        "documentation-toolkit.html?template=benefits",
+        "about.html"
+      ],
+      "externalReferences": [
+        "https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol4.html",
+        "https://beeindia.gov.in/"
+      ],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/project-roadmap.html",
+      "blob": "65ab422913973f293949f6eace54b63a9f2a858c",
+      "review": "candidate_only",
+      "localDependencies": [
+        "gco-attribution.css",
+        "gco-attribution.js",
+        "index.html",
+        "documentation-toolkit.html",
+        "connection-hub.html",
+        "location-intelligence.html",
+        "district-opportunities.html",
+        "project-readiness.html",
+        "standards-explorer.html",
+        "methodology-evidence.html",
+        "gujarat-projects.html",
+        "data-rights.html",
+        "project-roadmap-data.js",
+        "documentation-toolkit.html?",
+        "connection-hub.html?"
+      ],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/documentation-toolkit.html",
+      "blob": "dc283453b154a8b1819ae7e368197fe5aba5aa3d",
+      "review": "candidate_only",
+      "localDependencies": [
+        "gco-attribution.css",
+        "gco-attribution.js",
+        "index.html",
+        "district-opportunities.html",
+        "project-roadmap.html",
+        "connection-hub.html",
+        "project-readiness.html",
+        "standards-explorer.html",
+        "methodology-evidence.html",
+        "data-rights.html",
+        "project-roadmap-data.js",
+        "district-opportunity-core.js",
+        "documentation-toolkit-data.js"
+      ],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/about.html",
+      "blob": "fc87502925aea1715dfaa711eecd7d6f481525fe",
+      "review": "candidate_only",
+      "localDependencies": [
+        "gco.css",
+        "gco-attribution.css",
+        "gco-attribution.js",
+        "dashboard.html",
+        "about.html",
+        "research-integrity.html",
+        "data-rights.html",
+        "download-rights.html?asset=dataset-rights.csv"
+      ],
+      "externalReferences": [
+        "https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/about.html",
+        "https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/",
+        "https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/",
+        "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database",
+        "https://github.com/ronakgadhvi/Dr.ronakgadhvi.github.io/issues/new?title=GCO%20data%20correction"
+      ],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/carbon-academy-data.js",
+      "blob": "970aa8f1ddde0cd5e3574dcf716b14c5a95a0348",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/project-roadmap-data.js",
+      "blob": "3bf1fb6d55f33f4e3a85e304aa607012d96dd51f",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/documentation-toolkit-data.js",
+      "blob": "58b2abf8ee48a046fb6f4b4b72eb869fedbdb29d",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/gco-attribution.js",
+      "blob": "e08138673cc4f7a32fe71fca0462e0ad2147c9ba",
+      "review": "candidate_only",
+      "localDependencies": [
+        "download-rights.html?asset=",
+        "download-rights.html",
+        "research-guide.html?chapter=",
+        "gujarat-projects.html"
+      ],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/gco.css",
+      "blob": "93fef27678c43d77ff30d05328072d5e19bc889b",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/gco-attribution.css",
+      "blob": "33a95f9d408765f5d607107aa62cd479e64b1d5b",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    },
+    {
+      "path": "carbon-observatory/district-opportunity-core.js",
+      "blob": "d51fe59c817562ee76f9b23404fe821fe77a822b",
+      "review": "candidate_only",
+      "localDependencies": [],
+      "externalReferences": [],
+      "requiresFurtherReview": true,
+      "publicCopy": false
+    }
+  ]
+}
