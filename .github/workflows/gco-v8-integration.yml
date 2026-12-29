@@ -10,6 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validate district and registry evidence models
+        run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -26,10 +28,20 @@ jobs:
             await go('global-projects.html');await has('#status','12,015 matching');
             await go('methodology-evidence.html');await has('#status','476 source labels');
             await go('gujarat-projects.html');await p.waitForFunction(()=>document.body.innerText.includes('101'));
+            await go('district-opportunities.html?district=458');await has('#district-title','Sabar Kantha');await has('#districtTiles','706');await has('#registry','Unknown');await has('#compareCount','34 district records');
+            if(await p.locator('#districtRows tr').count()!==34)throw Error('District comparison count mismatch');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('District page horizontal overflow');
+            await p.selectOption('#classSelect','9');await p.waitForFunction(()=>document.querySelector('#districtRows tr')?.textContent.includes('Devbhumi Dwarka'));
+            await p.click('#lang');await has('#district-title','સાબરકાંઠા');await p.fill('#search','સાબરકાંઠા');await has('#compareCount','1 જિલ્લા રેકોર્ડ');
+            await p.selectOption('#district','447');await has('#district-title','જામનગર');await has('#registry','6');await p.waitForFunction(()=>document.querySelector('#projectLink')?.href.includes('districtSignal=Jamnagar'));
+            await Promise.all([p.waitForURL('**/gujarat-projects.html?districtSignal=Jamnagar'),p.click('#projectLink')]);await has('#result','6 matching source records');
+            await go('district-opportunities.html?district=999999');await has('#selectionNote','Unknown district code ignored');
+            console.log('District opportunities: code join, comparison, Gujarati search, registry handoff and mobile width verified');
             await go('farmer-opportunity.html?district=458&taluka=3722');await p.click('#run');await has('#result','Agroforestry');await p.click('#lang');await has('#result','કૃષિ');await p.click('#econ');await has('#count','0/6');await p.check('#c0');await has('#count','1/6');await p.click('#lang');await has('#count','તૈયારી');
             await go('project-economics.html');await p.waitForURL('**/project-readiness.html');
             await go('funding-proximity.html?district=458');await has('#count','23 candidate');await has('#locContext','458');
             await go('location-intelligence.html?district=458');await p.waitForFunction(()=>document.querySelector('#district')?.value==='458');await p.waitForFunction(()=>document.querySelector('#developer-pathway a[data-path]')?.href.includes('district=458'));
+            await p.waitForFunction(()=>document.querySelector('#developer-pathway a[data-path="district-opportunities.html"]')?.href.includes('district=458'));
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
