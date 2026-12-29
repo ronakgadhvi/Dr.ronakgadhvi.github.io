@@ -11,7 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate district and registry evidence models
-        run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs
+        run: node --test tests/gco-district-opportunity.test.cjs tests/gco-gujarat-evidence.test.cjs tests/gco-project-roadmap.test.cjs
       - run: npm install --no-save playwright
       - run: npx playwright install --with-deps chromium
       - run: python -m http.server 8000 > /tmp/gco-http.log 2>&1 &
@@ -42,6 +42,17 @@ jobs:
             await go('funding-proximity.html?district=458');await has('#count','23 candidate');await has('#locContext','458');
             await go('location-intelligence.html?district=458');await p.waitForFunction(()=>document.querySelector('#district')?.value==='458');await p.waitForFunction(()=>document.querySelector('#developer-pathway a[data-path]')?.href.includes('district=458'));
             await p.waitForFunction(()=>document.querySelector('#developer-pathway a[data-path="district-opportunities.html"]')?.href.includes('district=458'));
+            await go('project-roadmap.html?path=erw&district=458&lang=gu');await has('#stageTitle','પ્રોજેક્ટ નક્કી કરો');await has('#context','458');await has('#progressText','0/22');
+            if(await p.locator('#path option').count()!==13 || await p.locator('#steps button').count()!==9)throw Error('Roadmap structure mismatch');
+            await p.check('#check-0');await has('#progressText','1/22');await p.click('#next');await has('#stageTitle','કાર્બનના હકો');await p.click('#lang');await has('#stageTitle','Land, activity and carbon rights');await p.click('#prev');
+            if(!(await p.locator('#check-0').isChecked()))throw Error('Roadmap did not preserve checklist between stages and languages');
+            await p.selectOption('#path','biochar');await has('#progressText','0/22');await has('#checks','biomass supply');await p.click('#steps button:nth-child(9)');await has('#stageTitle','Benefit sharing');await has('#printReport','Biochar carbon removal');
+            if(!(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)))throw Error('Roadmap horizontal overflow');
+            await go('project-roadmap.html?path=not-valid');await has('#pathNote','Unknown activity ignored');
+            await go('methodologies.html');await p.waitForFunction(()=>document.querySelector('#grid a')?.href.includes('project-roadmap.html?path=agroforestry'));
+            await go('farmer-opportunity.html?district=458&taluka=3722');await p.click('#run');await p.waitForFunction(()=>document.querySelector('#result a')?.href.includes('path=agroforestry')&&document.querySelector('#result a')?.href.includes('taluka=3722'));
+            await go('district-opportunities.html?district=458');await p.waitForFunction(()=>document.querySelector('#pathways a')?.href.includes('path=agroforestry')&&document.querySelector('#pathways a')?.href.includes('district=458'));
+            console.log('Roadmap: 13 pathways, nine stages, 22 prompts, bilingual state, mobile, print and internal handoffs verified');
             if(errors.length)throw Error(errors.join('\n'));await b.close();console.log('V8 integration checks passed');
           })().catch(e=>{console.error(e);process.exit(1)});
           JS
