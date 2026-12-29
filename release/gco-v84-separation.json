@@ -1,0 +1,2654 @@
+{
+  "version": "V8.4",
+  "baseline": "80b18913da1e901901a947d04ca7723e8d5182a8",
+  "policy": "Fail closed: no asset is automatically cleared for public or professional distribution. New or changed assets require review. Link-only means reference subject to source linking terms, not copy. Private retention subject to lawful access and retention terms.",
+  "counts": {
+    "original-review": 122,
+    "link-only": 175,
+    "aggregate-only": 12,
+    "exclude-held": 16,
+    "exclude-empty": 5
+  },
+  "assets": [
+    {
+      "path": "about.html",
+      "blob": "fc87502925aea1715dfaa711eecd7d6f481525fe",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-boundaries.html",
+      "blob": "4fdff62847f28a8fe2a0a394f82f37a4b606d390",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/location-evidence.json",
+      "blob": "bdac4945263486e640ad137017332189e5b3eca9",
+      "family": "adminjoin",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/manifest.json",
+      "blob": "b2643b2f34d5eadf97c45d32cc716dfdf07deb98",
+      "family": "adminjoin",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-438.geojson",
+      "blob": "8ba1b32ee6a8d53d8eaa46e383ca55e646bb26f3",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-439.geojson",
+      "blob": "f77d93d1052aea92dae90e44ddce72d2a605f49b",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-440.geojson",
+      "blob": "699948a329b1a10c5f37d74748492f0f49853d03",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-441.geojson",
+      "blob": "a23cd3fdfd80446558bf6b51c385bbb69dd75de0",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-442.geojson",
+      "blob": "345bed8b241d67ebc39732fd164009f78e99887b",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-443.geojson",
+      "blob": "dcecab130e620eae1ac65e37596d5cc314f9890e",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-444.geojson",
+      "blob": "6b6263fd32b7a1f15cd6f3b653d57dda35699a4f",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-445.geojson",
+      "blob": "109b5c31ba7b504d96199270eb606e3387ed2e90",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-446.geojson",
+      "blob": "5c116e38bd53ad4e0d3ee8609579a1de5969e7d9",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-447.geojson",
+      "blob": "5832f04555f78cf3155fdc78e82c000034d159e3",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-448.geojson",
+      "blob": "712a13caf0007fa50f15c9809cbf6eac22ea3afd",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-449.geojson",
+      "blob": "736f42c0bf5199b73725cb7db646049b43f2dee5",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-450.geojson",
+      "blob": "8449c6bb6921b8127219684393d13b5c168e5fab",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-451.geojson",
+      "blob": "28326e1d6990a9d48f13e3f142f82a0e5b5df8dd",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-452.geojson",
+      "blob": "823ece9c2e71c776e30751859a5390c419acc543",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-453.geojson",
+      "blob": "39e2a5f70febb7ac12e8bd0244b3b6a8be372ce2",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-454.geojson",
+      "blob": "14a5527fdd40186a764c24c7696285e8ac0bae72",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-455.geojson",
+      "blob": "2090d1311ff51083bfafad12f62aa0c29cd3c4a3",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-456.geojson",
+      "blob": "1779394110933eceb29e0d4ae173a3162b26b65d",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-457.geojson",
+      "blob": "6189ca78c39484c5fef43adb21f3f6ca87e41bab",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-458.geojson",
+      "blob": "59008ea0b1c4b0b9856d2eadb35fc8da5339a551",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-459.geojson",
+      "blob": "443cdc8f4af125e74bc5b351d2dd00a23f87a3c1",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-460.geojson",
+      "blob": "6bc865227890312c9cfe07432cde4e04ec7cb7d6",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-461.geojson",
+      "blob": "4b403fb02532b161e2660f9f31a14bd4e8b6b421",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-462.geojson",
+      "blob": "b9ee1ec27ff055f5d7d8e839ee5f409b8fab9a0f",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-641.geojson",
+      "blob": "ece380c74811737c171b36da614af1e34c54a781",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-668.geojson",
+      "blob": "571dda59d4655e844f4820eaedefc7d30f9273a7",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-669.geojson",
+      "blob": "26d0782738534f79bbd462069f4fdc33e44825fc",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-672.geojson",
+      "blob": "06b9e66f2f526b150e05c06d6f6992b4012e32e8",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-673.geojson",
+      "blob": "140a4547ff73ae69ac0cc0585b2eb1157de11ac9",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-674.geojson",
+      "blob": "851fd580b0f30d2e086796fc06b5dc975b5ab117",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-675.geojson",
+      "blob": "45d724f2e192661c440a2ff64d78b0742fd8c779",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/panchayat-676.geojson",
+      "blob": "9068c9fa9532e6bc9c0478e96ac0832ac2370c9e",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/reconciliation.json",
+      "blob": "c5ff70aaf401f30e67bb4b7411b6e7efb6b54cd5",
+      "family": "adminjoin",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-438.geojson",
+      "blob": "c03983ab2eefb306c2050b196a0deb1bb79f6da2",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-439.geojson",
+      "blob": "69ecf38784eea5d26e1a41624e9dafe3913893bd",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-440.geojson",
+      "blob": "60443f576689962bb16ec870ff4b03e0e6bdae9a",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-441.geojson",
+      "blob": "9889e2f2d1728a845b0114403f37b5f9a9ec75cd",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-442.geojson",
+      "blob": "a423cc5348e3dd8cd9e5c714bb6f63b888db28a7",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-443.geojson",
+      "blob": "a28dfc6da3afbd4d08b591691e3927c056d6c0b4",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-444.geojson",
+      "blob": "0755a95742ae159cdb11661e4ebcf8e7cd6516fc",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-445.geojson",
+      "blob": "81964edb8ee6f96ea3b97ae3717e97c5e2c8ba29",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-446.geojson",
+      "blob": "5e19ba89cc33ad9a168c9252814302cb7a6f8789",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-447.geojson",
+      "blob": "50b4c8d4054d9ec11222b79e5ca64f75001c27d6",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-448.geojson",
+      "blob": "d581190e068e7c50c96fa1c7aca7d988dcd4363e",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-449.geojson",
+      "blob": "7d8416cba6540fee439bac562be4b91aeca3a22f",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-450.geojson",
+      "blob": "14797f54d661346f7109586634f6173a1bdfc323",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-451.geojson",
+      "blob": "a524932cb66a584baba3e8055a4652a66c1aeb15",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-452.geojson",
+      "blob": "67d4f52e4206cb2960ec0fe035ec27c3980abf61",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-453.geojson",
+      "blob": "75f2b58a6b1c6ab55875fe3b5f1be50891927fed",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-454.geojson",
+      "blob": "f6808ee4e871b1dc960c6cb0d7c1358bf03cd51e",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-455.geojson",
+      "blob": "a8cab67205ee0258771ca91a3dbbcd2a53d23ec4",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-456.geojson",
+      "blob": "ed4b13272f2baa2fbbc7cbfc14599bec38bdcda2",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-457.geojson",
+      "blob": "73bb7a2d606a6e171da5745c5bdc8e34f03b0e08",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-458.geojson",
+      "blob": "2e97400def261da7dcdf0421a2cdc78cad7c6bf4",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-459.geojson",
+      "blob": "b8519a5c2437188437a8eee8f5f3038d61a63ea3",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-460.geojson",
+      "blob": "ca1c304a7307053637abac34fda2dfd0279a3578",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-461.geojson",
+      "blob": "37716ef46b554686b66fb37004a87f3d87fd83d7",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-462.geojson",
+      "blob": "9974364ff38fd1f936b06f663f66c4c12c960c1e",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-641.geojson",
+      "blob": "54c45fd935f21f9c21c8314a70b409282d42c059",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-668.geojson",
+      "blob": "137e9c797ff77672a30b03bfbbfd57aca3488536",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-669.geojson",
+      "blob": "153975cf6ba250d8b3dcf62a777ccdd182e81633",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-672.geojson",
+      "blob": "65469591648facedc87b2ecb939c25d98e9caa7b",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-673.geojson",
+      "blob": "6fc7be971912e0ccbea641b53d52128f17ccea4f",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-674.geojson",
+      "blob": "416c770aaa74d7a4ee03b5f33ca328bdfc8db18f",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-675.geojson",
+      "blob": "7c13d1d4cd9be6a87f8b6b28ff3d931ea9625f3f",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/taluka-676.geojson",
+      "blob": "0649f5c6347ab9b3afae2a72c5b4bb737f57ed40",
+      "family": "taluka",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-438.geojson",
+      "blob": "f3d272c37d3de508576815b2cb8a07e03e1e475c",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-439.geojson",
+      "blob": "e8e307d2318e30395eee0e9bd5a66cd4bef5d676",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-440.geojson",
+      "blob": "74afd5d7b2787eaef1b2c06f7f7cbd23b681748a",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-441.geojson",
+      "blob": "799e22a87738099efe127eae5ded809230974ca1",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-442.geojson",
+      "blob": "747d2fd358ef332f317622624727258c48fb8220",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-443.geojson",
+      "blob": "1bbb61341835e46efea1ef809f231c5c8f610b27",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-444.geojson",
+      "blob": "2461e6e95c8c720c4a182edf554a683a940fe389",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-445.geojson",
+      "blob": "5deae4e23a4d36066ea7d32a82b35f61e619fc24",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-446.geojson",
+      "blob": "97be8cd4f7e57cab772a92d8aadb689e385c8b30",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-447.geojson",
+      "blob": "53a1c0f12385fab4d6b586b2534d5deb40690a41",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-448.geojson",
+      "blob": "74f7cdb6ac54f33e16e593a7f8e84846be700e85",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-449.geojson",
+      "blob": "212cec7beff362caa9f689f2eed4e43b17b934f6",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-450.geojson",
+      "blob": "184fadbe45413dcab79f49198c18634309c7f92d",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-451.geojson",
+      "blob": "edc1a6577f80c775de7bd6093dcfec9f68ca7f23",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-452.geojson",
+      "blob": "8740071968f3651d495397a35b1e58c25addce77",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-453.geojson",
+      "blob": "87a4ab1c2f6bbc026697dd251e4d98d2d965862d",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-454.geojson",
+      "blob": "5b5d3d68c02ff524d3c299ca36548486b7925d25",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-455.geojson",
+      "blob": "dbb12c54b86e79d333c84a1c83303b76b20e7aec",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-456.geojson",
+      "blob": "62e839d22896f2be05a795eb030a080a7a3d571b",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-457.geojson",
+      "blob": "730df8844281c9439e1678e31fdd19d437feffee",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-458.geojson",
+      "blob": "7ba7ffd2f6bef81ae02cfaf086cf9ab332a1a5c8",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-459.geojson",
+      "blob": "5589c03c17273c9449a642c95b87686f71688a2a",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-460.geojson",
+      "blob": "e43078d037bd845bd8dc20df124e207cee73a66a",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-461.geojson",
+      "blob": "f12fa0201270aa3eca85d176cd48e6098b2d8e66",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-462.geojson",
+      "blob": "3a66c5424653db5641b505c6786c58a5f71bbb80",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-641.geojson",
+      "blob": "b63a9b36f9a12365e19af4535ddcbc4b81b36b73",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-668.geojson",
+      "blob": "8d19d172f3c9bd69948ee9278a0be40e69066c09",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-669.geojson",
+      "blob": "764704d1221ee5ddbf90c237a7457cb342f65714",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-672.geojson",
+      "blob": "880a9fe2b9cba85f592d05b910959a08046c1446",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-673.geojson",
+      "blob": "50360e2eadb3b7377827b9d4e86d8ed1200a0278",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-674.geojson",
+      "blob": "c8474b1eae25ef91ac83ae848426a9e8ef7ea764",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-675.geojson",
+      "blob": "7aa6f0ec3f55759dfe3e684984aa66150c803a26",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-data/village-676.geojson",
+      "blob": "29840a19789bdb2b86dd3875cca1e714cd5a68cf",
+      "family": "village",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-reconciliation-core.js",
+      "blob": "c85cef7371ab6bbd53bc12f0773595cb58238ee5",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "admin-reconciliation.js",
+      "blob": "ee109c03da8d525ff7b50491f0aa5ca8d80a8dd9",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "annual-credits.json",
+      "blob": "3a718b9a6150c84775f92a3f6b52aa98aee68aad",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "blue-carbon-screening.html",
+      "blob": "c2e033e0b10832e6e5172faf0baabd81477888ec",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "blue-context.js",
+      "blob": "6fe446220d76d3977105b5dec2352244315201ea",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "calculators.html",
+      "blob": "fe365d43f81fc6924b8b7b6d081382c1d44b6006",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "carbon-academy-data.js",
+      "blob": "970aa8f1ddde0cd5e3574dcf716b14c5a95a0348",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "carbon-opportunity.html",
+      "blob": "60306071af4be2a21bd891b203084b401705bc43",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "carbon-projects.json",
+      "blob": "d25595d3a597e9d305be10efd517bd2b9a75da24",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "census-crosswalk.js",
+      "blob": "da8005591dd69c321e6ca79eeec521aeef87696a",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "census-screening.json",
+      "blob": "25afd597d6c1966c07fffc98ebba76a7efda255f",
+      "family": "census",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-01.html",
+      "blob": "70cd7bc61570551bfee6c8de424ac2f98415302c",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-02.html",
+      "blob": "f404760482fece9f84c4ee31b456812c5c0c2f9e",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-03.html",
+      "blob": "6a6248579e0046250372bc47e9162460c35cad13",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-04-projects.csv",
+      "blob": "c4db52e252fc7e0d00098e89762b28d3caf4ce9c",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-04.html",
+      "blob": "d839c6a4e8f77f57dadfa92464c0663fcbc5a398",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-05-data.csv",
+      "blob": "5abbb8f9effdf2fcacc9171e9d9abbe54d3cd8d0",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-05.html",
+      "blob": "d9eaeee95eed021ec23699d66e282fafdb10d82e",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-06-facilities.csv",
+      "blob": "af075e462ee2f33ac590cd6a577ce9e561d5bc36",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-06-methodologies.csv",
+      "blob": "4318216c3a81824326c1bda3cf4d912742751123",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-06.html",
+      "blob": "75efe162482e92961eb95bb6cfb0e1dcc74bb0b5",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-07-annual.csv",
+      "blob": "c72e1b6103a5884b70d51b06db6fdc3a609ee159",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-07-exclusions.csv",
+      "blob": "c4aa475ee936328632def750611773f43d6195da",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-07-projects.csv",
+      "blob": "b06c16bdfa6371c13c11b7bc2e00e65c169abb00",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-07-projects.json",
+      "blob": "eb66e6df1b7a0b2c56e9a7fcda545dca0093d1e3",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-07.html",
+      "blob": "2d51114542e98186a760ae470c187ca9662485ee",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-08-scenarios.csv",
+      "blob": "79ff84a16fab57d98515c2056a93ad8310b0e6f9",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-08.html",
+      "blob": "a38208d8c0b582a7c1f7cac6f254053afb142de7",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-09-legal-register.csv",
+      "blob": "76ea4454085cd7e781ad18a1fdb873835e791b7c",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-09.html",
+      "blob": "1c58afff50210baf20b6b31e3501669fc48b06c8",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-10-institutions.csv",
+      "blob": "5a572e3d3284f906a4428d15e3c8f70f99a5a3dc",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-10-institutions.json",
+      "blob": "4443c6767090905005cc454ba1cb0f60135b27a6",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-10-pathways.json",
+      "blob": "44a97cb8ab52eedea1308db7168490302c61f796",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-10.html",
+      "blob": "a9125079f854eeb6c9ff443bbdde9be22f8dbdc1",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11-data.json",
+      "blob": "670c0bdd10da3408543022c17f6becbb1574bb83",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11-forest.csv",
+      "blob": "2443a2035f37c2de694ff82e64ab5bea5860e846",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11-industries.csv",
+      "blob": "5c17b98c381509f69f23dba85af251ad41dd0298",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11-projects.csv",
+      "blob": "db24a81b2abcb80b4eed1fc032a47b119f46fedb",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11-wetlands.csv",
+      "blob": "c3aedfceb3a0ebcdc30bdb48019c1a130816010e",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11.css",
+      "blob": "0bcfed40f2a3fbf458f713db95b21007fe874971",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-11.html",
+      "blob": "0a5e0cc219b664aab9f45a58de0ed4e2e56ca19f",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-12-methodologies.csv",
+      "blob": "a13552d25050a83d0c0c3effb747e30e9d9e5df1",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-12-projects.csv",
+      "blob": "aa5078bc7fd007990dfc94c3013c2dfe010fd151",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-12-references.csv",
+      "blob": "303df4bebf73125c624a476525edaa5cb5b2d621",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-12-species.csv",
+      "blob": "3322e807b6b69f5194e84979773476798ece6239",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-12.html",
+      "blob": "f976b51d0cd5864a438b07e9c1ac3a3cda72417b",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-history.csv",
+      "blob": "51c0908ccadad6b9980ca13fb1500e1692786820",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-mangroves.csv",
+      "blob": "a2467957f3a66030aea1b5facfbbce722fce0730",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-methodologies.csv",
+      "blob": "884c3f986ecdc347217367dec0c0a6ae90a9b887",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-programmes.csv",
+      "blob": "195aea47331a28300ba707d5624f005a32ecb9da",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-projects.csv",
+      "blob": "952f058bbcd4a26610af91636626b86642ee4fd7",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13-references.csv",
+      "blob": "edde4d2a2e1b7e0becf0be2a387cf31d9879ab91",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-13.html",
+      "blob": "63e81e754cb30bff7c9d9130bce1a408471129b7",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-grasslands.csv",
+      "blob": "5733536e6ceb8ade2459287d07bc70c83075f74b",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-methodologies.csv",
+      "blob": "56ebd5485d0b4deb8f5d44b9281556479cdfc0dc",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-monitoring.csv",
+      "blob": "ebab0b274f8aac1abdae667931bc645b9a10c5d3",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-project-screen.csv",
+      "blob": "f9675806137626fa5593fbc74d2130dd10d58205",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-ramsar.csv",
+      "blob": "29f899e76ce755b41f833dfadd9f346f641f2f00",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-references.csv",
+      "blob": "9e13d4cf363ba9322a476291f77a762871cfc38a",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14-wetlands.csv",
+      "blob": "97d12dd91cad066ff47d552243f76622e9f84e94",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-14.html",
+      "blob": "2d0778e1f6edf9d79cb7cf03ba16c26114d20012",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-districts.csv",
+      "blob": "3ebabe6f4e92aa2724c47b9cd5dcfd56cc74aa90",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-feedstock.csv",
+      "blob": "fd4cd628441e772face8cad1a94b5b8d6b68ec81",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-finance.csv",
+      "blob": "a90a6e316d0354f68c0778a100d47770eef584c8",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-institutions.csv",
+      "blob": "364b294c8e6c05f1b0ed9e05bc99162587c436eb",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-methodologies.csv",
+      "blob": "0c392a207ab8380073151a335395702d3a2ab415",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-projects.csv",
+      "blob": "8eb6806b4cabf1ff454a6f5d1dd7388f426b4576",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15-references.csv",
+      "blob": "0903f369b8b94db06193e5483f38e983386e44e9",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-15.html",
+      "blob": "cbb88fa26aeb32aeb75691e7211d17bea592eb9f",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-cbam.csv",
+      "blob": "68ef08932cc7fa5c610030b3ecce0c11b4973ed1",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-clusters.csv",
+      "blob": "a0de908d1e0c171444428d7d56eeae77e3d45a52",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-districts.csv",
+      "blob": "19fe95449304c7808c36d6a1d0bb92b1cab6f039",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-facilities.csv",
+      "blob": "af075e462ee2f33ac590cd6a577ce9e561d5bc36",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-mac.csv",
+      "blob": "673d89f7c1902748847184ae3a9e91cdb03272af",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-projects.csv",
+      "blob": "be5be603559f47675377bead30a28898924ceaec",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-references.csv",
+      "blob": "2a843d87b392c7fa6f724a5470f2675db473d08c",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16-technologies.csv",
+      "blob": "11881fa06aa1cdb8820b76cbf2345f8c539d6b9f",
+      "family": "legacySource",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-16.html",
+      "blob": "78bd71c4462ad9a1430b8dcff80f56d284210c54",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-17-cdm-records.csv",
+      "blob": "e5ef4c61455b04d301c75c39bb72624a8117d7b1",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-17-india-pipeline.csv",
+      "blob": "eab2b73b21666e3efe0677d5c8a60f98e682dd75",
+      "family": "withheld",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-17.html",
+      "blob": "5c1ca3f58e67c34d4007a50fc997dd0edf18e764",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-18-references.csv",
+      "blob": "8bb600d0265b3840e8b28c97bb2623f536405a96",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-18-scenarios.csv",
+      "blob": "e98ca2a263ef4e2e521ee9a968e3831579a54a90",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-18.html",
+      "blob": "c908470706cff34f22a49ec3781e5937aabb15a7",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-18.js",
+      "blob": "58f573fc84195edda1a35baf6357af2a37523ef8",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-19-references.csv",
+      "blob": "9fd8bcc42828ae6bbb623302e45b6cc83afa2b2f",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-19-risks.csv",
+      "blob": "9019d629b18b5dc95a6566b63801fb28219474c8",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-19.html",
+      "blob": "b39834ae1e63241dd8aee9032c83f5da1cf06b56",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-19.js",
+      "blob": "6ccba4cea4dfd2fb06d66e779ef54d017d7e726c",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-20-references.csv",
+      "blob": "89c98d6fbb3f4b24496a5d984b72fd0666218f31",
+      "family": "bibliography",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-20-roadmap.csv",
+      "blob": "f481d105fb283fe5032d26dc109408375541e0d6",
+      "family": "original",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-20.html",
+      "blob": "48351533917f66a1dd6d55d7b8d1411fa480f420",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "chapter-20.js",
+      "blob": "4fff5c37b882e9b52d8bdf6d5ca02f49de454d4a",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "coastal-geoatlas.html",
+      "blob": "9a4ad6671c62472066546d22a120e89865c11032",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "connection-hub-data.js",
+      "blob": "23870f42ff366b05abdd1f7a10f45f88704b2bdd",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "connection-hub.html",
+      "blob": "ef75c28074a43810696c846dd8823f27f6bc207c",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/Bharatmaps_Parivesh_CRZ_Regulatory_Lines.geojsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "family": "crzempty",
+      "disposition": "exclude-empty",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/Bharatmaps_Parivesh_CRZ_Regulatory_Zones.geojsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "family": "crzempty",
+      "disposition": "exclude-empty",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/Bharatmaps_Parivesh_CRZ2019_Regulatory_Lines.geojsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "family": "crzempty",
+      "disposition": "exclude-empty",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/Bharatmaps_Parivesh_CRZ2019_Regulatory_Zones.geojsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "family": "crzempty",
+      "disposition": "exclude-empty",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/coastal-ndz-audit.json",
+      "blob": "11305c6b6d201572185e22607f4b7ba8d378ddfa",
+      "family": "crz",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/coastal-village-screening.json",
+      "blob": "71fb82247fa198c43d9eae859867331e657c6cc4",
+      "family": "crz",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/CZMP_2019_Goa_Hazard_Lines.geojsonl",
+      "blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "family": "crzempty",
+      "disposition": "exclude-empty",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/manifest.json",
+      "blob": "451cffb6214a17cd94bf752643e2f4f72090d6b4",
+      "family": "crz",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/NCSCM_CRZ_Regulation_Lines.geojsonl",
+      "blob": "73bd20890a08a8f83e3055e3c02451519d256cee",
+      "family": "crz",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "crz-data/NCSCM_CRZ_Regulation_Zones.geojsonl",
+      "blob": "10345a3103a952a28da40a07e0a24ac688413840",
+      "family": "crz",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "csr-data.json",
+      "blob": "8911e280435b6cab68ad58d4592555c969de2802",
+      "family": "csr",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "csr-intelligence.html",
+      "blob": "3ad5c1eb16ad3f828cb53aa647b63379e63a84a9",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "dashboard.html",
+      "blob": "246a24e5a3cf183b6fd60ce273701b689b7ea137",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "data-centre.html",
+      "blob": "73538d24321a12753cdd04fd668fda8cb2113887",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "data-quality.html",
+      "blob": "930c3f85fb7610754995ddf61f7d800c6769dc74",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "data-rights.html",
+      "blob": "91e1002a451f3974058ace8b6491f241b8f755cd",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "dataset-rights.csv",
+      "blob": "a4aca2051578db2fecb53c7a816c10a08f6b05a3",
+      "family": "metadata",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "decision-support.html",
+      "blob": "87726f30a85d8a1f43fa881d525f516d6d21d6d6",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "detail-map.js",
+      "blob": "e9b8df3ca1005546cd9f54a0e14d60b83885ade3",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "discover.html",
+      "blob": "03b43d0a586fa40c68a889294917f727b886691b",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-atlas.html",
+      "blob": "a9b341cfb29eb70c7aa90fa8f87c29840543c64f",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-comparison.html",
+      "blob": "3acbac2c47dea879934841a036bbcc3bd47488b7",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-evidence.js",
+      "blob": "1d7687534ce4b4fb983bd1ea7b4c08218fa03604",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-opportunities.html",
+      "blob": "0b45bec7010d04db3519a0367925a69195b772a3",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-opportunity-core.js",
+      "blob": "d51fe59c817562ee76f9b23404fe821fe77a822b",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-profiles.html",
+      "blob": "3ab72c33b9feeda63dab509ee3153a4663e21539",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "district-visuals.js",
+      "blob": "0521219cb8eb491262fa3347fbfcb7d1b9d1ac34",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "documentation-toolkit-data.js",
+      "blob": "58b2abf8ee48a046fb6f4b4b72eb869fedbdb29d",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "documentation-toolkit.html",
+      "blob": "dc283453b154a8b1819ae7e368197fe5aba5aa3d",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "download-rights.html",
+      "blob": "79ca77cb11fe3e6e694c1d2f73fccecc615ef500",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "energy-trends.js",
+      "blob": "afdc611bd4825567be6e6377811b37fdef59ea81",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "energy-trends.json",
+      "blob": "b215bd0919422e1b23d1d1a026c4fda2a978ffd1",
+      "family": "energy",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-438.json",
+      "blob": "139d8e760157ff63de25074e3c702fb3a0d0fcf8",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-439.json",
+      "blob": "fb6a736f662b20233301173d56036dbb93f1cab4",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-440.json",
+      "blob": "11856c62bac824ce773e71b0d596769b379e9b2e",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-441.json",
+      "blob": "d70e8f1f7201a0530d282d61688eda638be3f3b2",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-442.json",
+      "blob": "28cd29ea792c21eac3b9ea2c0cfbf844090c88b9",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-443.json",
+      "blob": "a5eadaddd2f12f5f7189a3cdaeb826d10e42cf66",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-444.json",
+      "blob": "edc8f2ac184499860a9f91b2e11eae04f20b2c5e",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-445.json",
+      "blob": "42fbce5b43ea7e4ec3819bb36d539b7252315eca",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-446.json",
+      "blob": "8c85c97db5a3ed91638595e36291ad13cb34db58",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-447.json",
+      "blob": "4a7245eb063d304bf94455b6fea6c7a36e9b599c",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-448.json",
+      "blob": "f448b9b4a057e9d40f518c470d6a4edd7734ec2f",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-449.json",
+      "blob": "41eceee7a1c4fbefda675403489267d8809b2e93",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-450.json",
+      "blob": "aca6a84bddd2f17f4eb44fb29a8ae7e1fde3e4c5",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-451.json",
+      "blob": "c46878dca38c779139f86088145f8f99013482f9",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-452.json",
+      "blob": "0d30b2f3d84b55c5dff7d8d5886e6f1ccfe40dcf",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-453.json",
+      "blob": "6ac5139d3a421d01ff975605ed284fb2d59a3b6c",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-454.json",
+      "blob": "62d2f43bf356425528ff1501c0ee72b694469315",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-455.json",
+      "blob": "bbff49323ef631742905cf3dda48bbc3effaa66e",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-456.json",
+      "blob": "cb43d670986140c6f9768849e15e893a8f408c69",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-457.json",
+      "blob": "9021f6d223f46bc8d0799def31b81189e3540f07",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-458.json",
+      "blob": "992de3822117275f0fa74181b6c4d33e9d86c525",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-459.json",
+      "blob": "cd65dbd1beab3ba4a1ff4376d59a2ed68f517611",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-460.json",
+      "blob": "cbc21fa9f0a2f4ce2de34f4cea393a2341b6508e",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-461.json",
+      "blob": "c8525a8dbfd346f8ba3b81cb3c02cc7140aa7b1c",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-462.json",
+      "blob": "89efc038f9ed9f4594c17e6f40df3ab0ccbeca0c",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-641.json",
+      "blob": "ed48eaa511caef2ecd466647677020a63b4e7a3d",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-668.json",
+      "blob": "4a016509352aadc8f4c44a9b00688d415afc56f1",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-669.json",
+      "blob": "05853f69d9ca0c04f23a7ff7e872254c228f72d3",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-672.json",
+      "blob": "4c4900507ca6d2506e93650d3079a1e187787813",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-673.json",
+      "blob": "9c04179380df6401da038beb66f777566b701844",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-674.json",
+      "blob": "1237a9123542fbd0e7de42892defd11030da5ca4",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-675.json",
+      "blob": "a2fb7969c7aaed75bc3986c4d625d705d5abc70f",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-676.json",
+      "blob": "b46c1519b3afa4e38a38095f232291aa1e255968",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/district-789.json",
+      "blob": "67bb23f27c8c9c494ec1d64916a20440170fd9c0",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-data/summary.json",
+      "blob": "00e6b187fa9a3dcda06b39cbd2af764c7cca9a6e",
+      "family": "env",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-profile.css",
+      "blob": "c214eacafaffe7b1cb2bb69c9040e1fdf584cedb",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "environment-profile.js",
+      "blob": "f29eec8a472618e23573e5c1be12c6130267cbe5",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "explore.html",
+      "blob": "9a1cf9626f5b597a41b1f3af44d83af5712e8774",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "farm-baseline.js",
+      "blob": "00ad6b38cf2e0d9cb0a44679436ea1c9d98b7000",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "farmer-opportunity.html",
+      "blob": "46945bf78cf3edc8b4e1b165ff14d252095411fe",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "finance.html",
+      "blob": "2bff5fba10e9822884d46f9b8b624f6d34121ffa",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "forest-baseline.js",
+      "blob": "ad662d5ab888532532a89e4a592daf05207f7d29",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "funding-convergence.js",
+      "blob": "004948cec58f82fb266217d53d0a93a9251e2fe2",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "funding-proximity.html",
+      "blob": "610b11d73b78a4f2680258da2d5644d50285a767",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "GCO_Chapter_01_Origins.docx",
+      "blob": "652663bfbc0aa85cd04b747a1bec272bffde0e98",
+      "family": "doc",
+      "disposition": "exclude-held",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "gco-attribution.css",
+      "blob": "6164cbde7dc6bd9787a764c68991007986ad8998",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "gco-attribution.js",
+      "blob": "1ee817c9741e94bf808de2d67b262dd71f7c8a07",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "gco.css",
+      "blob": "93fef27678c43d77ff30d05328072d5e19bc889b",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "geoatlas-status.html",
+      "blob": "516e50f1c64ac2979547ce528a52c65773ccad75",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "global-projects.html",
+      "blob": "19241abaf33e25766dd4947efd31c30e9555382d",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "gujarat-projects.html",
+      "blob": "11e9ab0d0b42374a9ff56adfc84f459bdfb55ae3",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "index.html",
+      "blob": "65a94836ef8f3d8fcaa1128570a27140f5d645a0",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "intelligence-hub.html",
+      "blob": "91434bde1d1c1b96a2b8d7ff3c9a073a92937ae0",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "learn.html",
+      "blob": "7285a57e67b6152bf6f20e8e67ff8e41ad08b4ea",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "lgd-profile.js",
+      "blob": "d037bf7a9fa7d38a9d75898267f4b4f0acce5215",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "lgd-screening.json",
+      "blob": "f957a3dcb2471e0127551fe258e3c75b26d92687",
+      "family": "roster",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "local-demographics.js",
+      "blob": "f291edd94c92826ed7dd239844d8222a295b419a",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "local-research.js",
+      "blob": "5d2045ae20f379a66681017581228b429e002fd5",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "location-evidence-core.js",
+      "blob": "21bf7f29db9fc85cb98e12e51a5d8de63820b5d0",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "location-evidence.css",
+      "blob": "4fb722843c8cab2618fbb7d18fb72067fab183bd",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "location-evidence.js",
+      "blob": "534de3cfc376f3599d5a9511e51d26e84fa3d640",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "location-intelligence.html",
+      "blob": "3215470842c28eaf214b6e9a74d08b901c0fb425",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "location-selection-core.js",
+      "blob": "c0cc03b0c4300703c5e6cd25028e32168d18b0c3",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "methodologies.html",
+      "blob": "47a1feadabbbe8c545f93ab34e67ce85c60d14fc",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "methodology-evidence.html",
+      "blob": "da6542d68d53d4dade5204b5aa045cb125219a4d",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "open-cover.js",
+      "blob": "664a40ce0d3b75fb676846b72ecf4686aade19c1",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "open-geoatlas.html",
+      "blob": "2c93e8a1c9458762e36ba156f5ed8c69b7ceffe8",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "organisations.html",
+      "blob": "d65a998306b9d8d46b607d2e2a70a64623cf3b3c",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "pdd-readiness.js",
+      "blob": "e084cdf76088bcf83ee831fbca9740f8a0669562",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "policy.html",
+      "blob": "1c5c5e7f22c6654332d67fe179d4280a70a2befe",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "project-economics.html",
+      "blob": "5cf34d8b9d64278177c96876e90eb8628063e5bd",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "project-readiness.html",
+      "blob": "fa9963904dbc45c9aa9b66ef770ba4cce9884f0a",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "project-roadmap-data.js",
+      "blob": "3bf1fb6d55f33f4e3a85e304aa607012d96dd51f",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "project-roadmap.html",
+      "blob": "65ab422913973f293949f6eace54b63a9f2a858c",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "project-screening.js",
+      "blob": "0045c748bd8eb10b5390ace850f7b0d4b2842240",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "README-Step24.txt",
+      "blob": "cc1accd8202c1a36a40599e6bd590a60dde71933",
+      "family": "metadata",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "registry-data/gujarat-census.json",
+      "blob": "026f32f10344567fc394378a9d68d98cbdc62336",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "registry-data/vrod-projects.json",
+      "blob": "06cc719de7160bad0241990ef36894199d1260bd",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "registry-data/vrod-summary.json",
+      "blob": "6b3f2c9f90c6e61fb8852d7d98c590ac88cb800f",
+      "family": "registry",
+      "disposition": "aggregate-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "registry-evidence-audit.html",
+      "blob": "cec5209b60fc0dc12d2402df55624f510b437a3b",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "research-integrity.html",
+      "blob": "c23229706efcd5ededb017b1bf0275142b012ae8",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "research.html",
+      "blob": "59c585da143cce8f26ccb1dc5517a150772fcae4",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "spatial-explorer.html",
+      "blob": "e6d3b6394a1388f264d9a4dbd23e2075d569ed48",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "stakeholder-directory.js",
+      "blob": "ebb9218573a5a127311b5ecaaeb8553dde4b9c4b",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "standard-profile.html",
+      "blob": "77941d3807e915cce27c4a0427925ed9c1cb1647",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "standards-explorer.html",
+      "blob": "55fa0c8d93d42960697788bca0a07f92ce22f6a5",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "v3-home.css",
+      "blob": "4a311c239fe9e0cbfa775e393f66b24be35d63c5",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "visual-intelligence.html",
+      "blob": "e1ed582c8027193ffcd14e692ff9f6a4e5d70ee2",
+      "family": "page",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "visual-intelligence.js",
+      "blob": "384b6978c7598353a33e02233e3b7d288c1675f7",
+      "family": "code",
+      "disposition": "original-review",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/manifest.json",
+      "blob": "f23fc47befba7a858fd12d1ce2b7d18dc27d2ee5",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N18E69.png",
+      "blob": "ee6f93020f2f96a4dd9f53247946c377fd1a7d35",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N18E72.png",
+      "blob": "50d66b8c1b13480cc7d554952acfcfcfdfcc6eca",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N21E66.png",
+      "blob": "923e28e7782f6faa978fd9b9e0b76d2045bbc427",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N21E69.png",
+      "blob": "9fec48fe772b2725f92c506c47d6b123fa1271e1",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N21E72.png",
+      "blob": "b4041585b5b62bb40684247984504dcf733779d2",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N24E69.png",
+      "blob": "ecdab03d2afd393b5c8cd5629b4a2cc50b693b47",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-map/N24E72.png",
+      "blob": "a5855425b007899e6d1c86f7794ff11b0a74b0b1",
+      "family": "worldmap",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    },
+    {
+      "path": "worldcover-screening.json",
+      "blob": "3263da813068d4554c2a0f57a72d879b87680a82",
+      "family": "worldhist",
+      "disposition": "link-only",
+      "publicCopy": false,
+      "professionalCopy": false
+    }
+  ]
+}
