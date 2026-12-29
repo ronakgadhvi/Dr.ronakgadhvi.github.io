@@ -1,0 +1,895 @@
+{
+  "retrieved": "2026-12-29",
+  "releaseReady": false,
+  "rightsCleared": false,
+  "atlasIntegrationAllowed": false,
+  "lgdArchiveSha256": "05311f36b35de03404d21d79a434f05728ff850966f9ee975b407f3984ffad45",
+  "lgd": {
+    "counts": {
+      "districts": 34,
+      "subdistricts": 309,
+      "villages": 19205,
+      "priBodies": 14904,
+      "gramPanchayats": 14607,
+      "urbanLocalBodies": 169,
+      "developmentBlocks": 267,
+      "gpMappingRows": 20027,
+      "gpRelationships": 19018,
+      "gpLinkedVillages": 18196,
+      "noGpLink": 1009,
+      "multiGpVillages": 679,
+      "linkedDistinctGps": 14607,
+      "gpWithoutLinkedVillage": 0,
+      "blankGpMappingRows": 1009,
+      "blockMappingRows": 19059,
+      "blockRelationshipsWithExistingCodes": 19059,
+      "blockMissingCodeOrStateRows": 0,
+      "blockParentDisagreementRows": 18
+    },
+    "errors": {},
+    "priTypes": {
+      "District Panchayat": 34,
+      "Taluka Panchayat": 263,
+      "Gram Panchayat": 14607
+    },
+    "ulbTypes": {
+      "Municipal Corporation": 17,
+      "Municipality": 151,
+      "Notified Area Council": 1
+    },
+    "villageStatus": {
+      "Inhabitant": 18822,
+      "Un-Inhabitant": 87,
+      "Forest": 296
+    },
+    "archiveReports": 8,
+    "archiveGenerated": "2026-12-29"
+  },
+  "soi": {
+    "counts": {
+      "features": 19824,
+      "validGeometry": 19821,
+      "missingStateCode": 360,
+      "missingDistrictCode": 367,
+      "missingSubdistrictCode": 399,
+      "missingVillageCode": 90,
+      "invalidOrEmptyGeometry": 3
+    },
+    "districtCodeValues": 33,
+    "subdistrictCodeValues": 250,
+    "districtCodesAlsoInCurrentLgd": 7,
+    "uniqueVillageCodes": 18015,
+    "duplicatedVillageCodes": 147,
+    "featuresWithDuplicatedVillageCode": 1866,
+    "currentVillageDirectCodeHits": 18004,
+    "currentVillagesAllParentsAgree": 2918,
+    "currentVillagesUniqueValidAllParentsAgree": 2903,
+    "currentVillageNoDirectCodeHit": 1201,
+    "classificationByFeature": {
+      "directCodeParentDisagreesOrMissing": 16016,
+      "uniqueValidDirectAllParentsAgree": 2903,
+      "noDirectCurrentVillageCode": 724,
+      "allParentsAgreeDuplicateOrInvalid": 91,
+      "missingVillageCode": 90
+    },
+    "epsg": "3395",
+    "dbfDate": "2024-12-11",
+    "geometryType": "Polygon",
+    "editionMetadata": "2024-07-19",
+    "archiveBytes": 38537069,
+    "currentVillagesUniqueValidHistoricalDistrictCodeCandidate": 12445,
+    "currentVillagesStrictOrHistoricalCandidate": 15348
+  },
+  "soiArchiveSha256": "69f98d1693dd39393b1b7a5436461b4942f00ce765412ef7daefdef724a02b37",
+  "districts": [
+    {
+      "id": "ahmedabad",
+      "code": "438",
+      "name": [
+        "Ahmedabad",
+        "અમદાવાદ"
+      ],
+      "subdistricts": 15,
+      "villages": 559,
+      "gpLinkedVillages": 473,
+      "noGpLink": 86,
+      "multiGpVillages": 25,
+      "linkedDistinctGps": 473,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 15,
+      "directCodeHits": 474,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 430
+    },
+    {
+      "id": "amreli",
+      "code": "439",
+      "name": [
+        "Amreli",
+        "અમરેલી"
+      ],
+      "subdistricts": 12,
+      "villages": 630,
+      "gpLinkedVillages": 618,
+      "noGpLink": 12,
+      "multiGpVillages": 12,
+      "linkedDistinctGps": 598,
+      "developmentBlocks": 11,
+      "sourceDirectoryCount": 12,
+      "directCodeHits": 621,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 608
+    },
+    {
+      "id": "anand",
+      "code": "440",
+      "name": [
+        "Anand",
+        "આણંદ"
+      ],
+      "subdistricts": 9,
+      "villages": 360,
+      "gpLinkedVillages": 345,
+      "noGpLink": 15,
+      "multiGpVillages": 10,
+      "linkedDistinctGps": 346,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 9,
+      "directCodeHits": 355,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 347
+    },
+    {
+      "id": "arvalli",
+      "code": "672",
+      "name": [
+        "Arvalli",
+        "અરવલ્લી"
+      ],
+      "subdistricts": 8,
+      "villages": 689,
+      "gpLinkedVillages": 678,
+      "noGpLink": 11,
+      "multiGpVillages": 13,
+      "linkedDistinctGps": 345,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 675,
+      "allParentsAgree": 559,
+      "uniqueValidAllParentsAgree": 558,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "banaskantha",
+      "code": "441",
+      "name": [
+        "Banaskantha",
+        "બનાસકાંઠા"
+      ],
+      "subdistricts": 12,
+      "villages": 848,
+      "gpLinkedVillages": 841,
+      "noGpLink": 7,
+      "multiGpVillages": 61,
+      "linkedDistinctGps": 613,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 12,
+      "directCodeHits": 809,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 680
+    },
+    {
+      "id": "bharuch",
+      "code": "442",
+      "name": [
+        "Bharuch",
+        "ભરૂચ"
+      ],
+      "subdistricts": 10,
+      "villages": 680,
+      "gpLinkedVillages": 669,
+      "noGpLink": 11,
+      "multiGpVillages": 3,
+      "linkedDistinctGps": 545,
+      "developmentBlocks": 9,
+      "sourceDirectoryCount": 10,
+      "directCodeHits": 665,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 582
+    },
+    {
+      "id": "bhavnagar",
+      "code": "443",
+      "name": [
+        "Bhavnagar",
+        "ભાવનગર"
+      ],
+      "subdistricts": 13,
+      "villages": 702,
+      "gpLinkedVillages": 685,
+      "noGpLink": 17,
+      "multiGpVillages": 13,
+      "linkedDistinctGps": 664,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 13,
+      "directCodeHits": 675,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 638
+    },
+    {
+      "id": "botad",
+      "code": "676",
+      "name": [
+        "Botad",
+        "બોટાદ"
+      ],
+      "subdistricts": 5,
+      "villages": 190,
+      "gpLinkedVillages": 187,
+      "noGpLink": 3,
+      "multiGpVillages": 5,
+      "linkedDistinctGps": 181,
+      "developmentBlocks": 4,
+      "sourceDirectoryCount": 5,
+      "directCodeHits": 189,
+      "allParentsAgree": 188,
+      "uniqueValidAllParentsAgree": 185,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "chhotaudepur",
+      "code": "668",
+      "name": [
+        "Chhota Udepur",
+        "છોટાઉદેપુર"
+      ],
+      "subdistricts": 7,
+      "villages": 904,
+      "gpLinkedVillages": 892,
+      "noGpLink": 12,
+      "multiGpVillages": 5,
+      "linkedDistinctGps": 355,
+      "developmentBlocks": 7,
+      "sourceDirectoryCount": 7,
+      "directCodeHits": 893,
+      "allParentsAgree": 698,
+      "uniqueValidAllParentsAgree": 697,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "dahod",
+      "code": "445",
+      "name": [
+        "Dahod",
+        "દાહોદ"
+      ],
+      "subdistricts": 11,
+      "villages": 713,
+      "gpLinkedVillages": 706,
+      "noGpLink": 7,
+      "multiGpVillages": 64,
+      "linkedDistinctGps": 633,
+      "developmentBlocks": 11,
+      "sourceDirectoryCount": 11,
+      "directCodeHits": 695,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 465
+    },
+    {
+      "id": "dangs",
+      "code": "444",
+      "name": [
+        "Dang (The Dangs)",
+        "ડાંગ"
+      ],
+      "subdistricts": 3,
+      "villages": 311,
+      "gpLinkedVillages": 310,
+      "noGpLink": 1,
+      "multiGpVillages": 4,
+      "linkedDistinctGps": 100,
+      "developmentBlocks": 3,
+      "sourceDirectoryCount": 3,
+      "directCodeHits": 309,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 123
+    },
+    {
+      "id": "devbhumidwarka",
+      "code": "674",
+      "name": [
+        "Devbhumi Dwarka",
+        "દેવભૂમિ દ્વારકા"
+      ],
+      "subdistricts": 4,
+      "villages": 303,
+      "gpLinkedVillages": 248,
+      "noGpLink": 55,
+      "multiGpVillages": 1,
+      "linkedDistinctGps": 240,
+      "developmentBlocks": 4,
+      "sourceDirectoryCount": 4,
+      "directCodeHits": 245,
+      "allParentsAgree": 245,
+      "uniqueValidAllParentsAgree": 244,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "gandhinagar",
+      "code": "446",
+      "name": [
+        "Gandhinagar",
+        "ગાંધીનગર"
+      ],
+      "subdistricts": 5,
+      "villages": 297,
+      "gpLinkedVillages": 266,
+      "noGpLink": 31,
+      "multiGpVillages": 22,
+      "linkedDistinctGps": 286,
+      "developmentBlocks": 4,
+      "sourceDirectoryCount": 5,
+      "directCodeHits": 267,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 260
+    },
+    {
+      "id": "girsomnath",
+      "code": "675",
+      "name": [
+        "Gir Somnath",
+        "ગીર સોમનાથ"
+      ],
+      "subdistricts": 7,
+      "villages": 485,
+      "gpLinkedVillages": 344,
+      "noGpLink": 141,
+      "multiGpVillages": 1,
+      "linkedDistinctGps": 330,
+      "developmentBlocks": 6,
+      "sourceDirectoryCount": 7,
+      "directCodeHits": 344,
+      "allParentsAgree": 283,
+      "uniqueValidAllParentsAgree": 279,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "jamnagar",
+      "code": "447",
+      "name": [
+        "Jamnagar",
+        "જામનગર"
+      ],
+      "subdistricts": 7,
+      "villages": 436,
+      "gpLinkedVillages": 419,
+      "noGpLink": 17,
+      "multiGpVillages": 11,
+      "linkedDistinctGps": 422,
+      "developmentBlocks": 6,
+      "sourceDirectoryCount": 7,
+      "directCodeHits": 417,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 410
+    },
+    {
+      "id": "junagadh",
+      "code": "448",
+      "name": [
+        "Junagadh",
+        "જૂનાગઢ"
+      ],
+      "subdistricts": 10,
+      "villages": 567,
+      "gpLinkedVillages": 506,
+      "noGpLink": 61,
+      "multiGpVillages": 4,
+      "linkedDistinctGps": 493,
+      "developmentBlocks": 9,
+      "sourceDirectoryCount": 10,
+      "directCodeHits": 512,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 504
+    },
+    {
+      "id": "kutch",
+      "code": "449",
+      "name": [
+        "Kachchh (Kutch)",
+        "કચ્છ"
+      ],
+      "subdistricts": 11,
+      "villages": 1004,
+      "gpLinkedVillages": 966,
+      "noGpLink": 38,
+      "multiGpVillages": 32,
+      "linkedDistinctGps": 626,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 11,
+      "directCodeHits": 862,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 838
+    },
+    {
+      "id": "kheda",
+      "code": "450",
+      "name": [
+        "Kheda",
+        "ખેડા"
+      ],
+      "subdistricts": 12,
+      "villages": 541,
+      "gpLinkedVillages": 514,
+      "noGpLink": 27,
+      "multiGpVillages": 40,
+      "linkedDistinctGps": 513,
+      "developmentBlocks": 11,
+      "sourceDirectoryCount": 12,
+      "directCodeHits": 530,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 453
+    },
+    {
+      "id": "mehsana",
+      "code": "451",
+      "name": [
+        "Mahesana (Mehsana)",
+        "મહેસાણા"
+      ],
+      "subdistricts": 10,
+      "villages": 621,
+      "gpLinkedVillages": 599,
+      "noGpLink": 22,
+      "multiGpVillages": 49,
+      "linkedDistinctGps": 600,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 10,
+      "directCodeHits": 612,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 571
+    },
+    {
+      "id": "mahisagar",
+      "code": "669",
+      "name": [
+        "Mahisagar",
+        "મહીસાગર"
+      ],
+      "subdistricts": 8,
+      "villages": 723,
+      "gpLinkedVillages": 712,
+      "noGpLink": 11,
+      "multiGpVillages": 14,
+      "linkedDistinctGps": 361,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 712,
+      "allParentsAgree": 607,
+      "uniqueValidAllParentsAgree": 605,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "morbi",
+      "code": "673",
+      "name": [
+        "Morbi",
+        "મોરબી"
+      ],
+      "subdistricts": 6,
+      "villages": 353,
+      "gpLinkedVillages": 339,
+      "noGpLink": 14,
+      "multiGpVillages": 27,
+      "linkedDistinctGps": 349,
+      "developmentBlocks": 5,
+      "sourceDirectoryCount": 6,
+      "directCodeHits": 339,
+      "allParentsAgree": 338,
+      "uniqueValidAllParentsAgree": 335,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    },
+    {
+      "id": "narmada",
+      "code": "452",
+      "name": [
+        "Narmada",
+        "નર્મદા"
+      ],
+      "subdistricts": 6,
+      "villages": 615,
+      "gpLinkedVillages": 599,
+      "noGpLink": 16,
+      "multiGpVillages": 1,
+      "linkedDistinctGps": 238,
+      "developmentBlocks": 6,
+      "sourceDirectoryCount": 6,
+      "directCodeHits": 602,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 444
+    },
+    {
+      "id": "navsari",
+      "code": "453",
+      "name": [
+        "Navsari",
+        "નવસારી"
+      ],
+      "subdistricts": 7,
+      "villages": 415,
+      "gpLinkedVillages": 394,
+      "noGpLink": 21,
+      "multiGpVillages": 3,
+      "linkedDistinctGps": 359,
+      "developmentBlocks": 6,
+      "sourceDirectoryCount": 7,
+      "directCodeHits": 377,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 352
+    },
+    {
+      "id": "panchmahal",
+      "code": "454",
+      "name": [
+        "Panchmahal",
+        "પંચમહાલ"
+      ],
+      "subdistricts": 8,
+      "villages": 639,
+      "gpLinkedVillages": 616,
+      "noGpLink": 23,
+      "multiGpVillages": 42,
+      "linkedDistinctGps": 517,
+      "developmentBlocks": 7,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 596,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 586
+    },
+    {
+      "id": "patan",
+      "code": "455",
+      "name": [
+        "Patan",
+        "પાટણ"
+      ],
+      "subdistricts": 10,
+      "villages": 531,
+      "gpLinkedVillages": 519,
+      "noGpLink": 12,
+      "multiGpVillages": 21,
+      "linkedDistinctGps": 487,
+      "developmentBlocks": 9,
+      "sourceDirectoryCount": 10,
+      "directCodeHits": 511,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 401
+    },
+    {
+      "id": "porbandar",
+      "code": "456",
+      "name": [
+        "Porbandar",
+        "પોરબંદર"
+      ],
+      "subdistricts": 4,
+      "villages": 190,
+      "gpLinkedVillages": 148,
+      "noGpLink": 42,
+      "multiGpVillages": 2,
+      "linkedDistinctGps": 144,
+      "developmentBlocks": 3,
+      "sourceDirectoryCount": 4,
+      "directCodeHits": 149,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 146
+    },
+    {
+      "id": "rajkot",
+      "code": "457",
+      "name": [
+        "Rajkot",
+        "રાજકોટ"
+      ],
+      "subdistricts": 16,
+      "villages": 661,
+      "gpLinkedVillages": 593,
+      "noGpLink": 68,
+      "multiGpVillages": 12,
+      "linkedDistinctGps": 595,
+      "developmentBlocks": 11,
+      "sourceDirectoryCount": 16,
+      "directCodeHits": 596,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 543
+    },
+    {
+      "id": "sabarkantha",
+      "code": "458",
+      "name": [
+        "Sabarkantha",
+        "સાબરકાંઠા"
+      ],
+      "subdistricts": 8,
+      "villages": 723,
+      "gpLinkedVillages": 714,
+      "noGpLink": 9,
+      "multiGpVillages": 111,
+      "linkedDistinctGps": 526,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 709,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 643
+    },
+    {
+      "id": "surat",
+      "code": "459",
+      "name": [
+        "Surat",
+        "સુરત"
+      ],
+      "subdistricts": 17,
+      "villages": 824,
+      "gpLinkedVillages": 707,
+      "noGpLink": 117,
+      "multiGpVillages": 18,
+      "linkedDistinctGps": 565,
+      "developmentBlocks": 12,
+      "sourceDirectoryCount": 17,
+      "directCodeHits": 697,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 620
+    },
+    {
+      "id": "surendranagar",
+      "code": "460",
+      "name": [
+        "Surendranagar",
+        "સુરેન્દ્રનગર"
+      ],
+      "subdistricts": 11,
+      "villages": 579,
+      "gpLinkedVillages": 566,
+      "noGpLink": 13,
+      "multiGpVillages": 2,
+      "linkedDistinctGps": 537,
+      "developmentBlocks": 10,
+      "sourceDirectoryCount": 11,
+      "directCodeHits": 570,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 535
+    },
+    {
+      "id": "tapi",
+      "code": "641",
+      "name": [
+        "Tapi",
+        "તાપી"
+      ],
+      "subdistricts": 8,
+      "villages": 514,
+      "gpLinkedVillages": 508,
+      "noGpLink": 6,
+      "multiGpVillages": 15,
+      "linkedDistinctGps": 303,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 475,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 314
+    },
+    {
+      "id": "vadodara",
+      "code": "461",
+      "name": [
+        "Vadodara",
+        "વડોદરા"
+      ],
+      "subdistricts": 12,
+      "villages": 706,
+      "gpLinkedVillages": 651,
+      "noGpLink": 55,
+      "multiGpVillages": 8,
+      "linkedDistinctGps": 530,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 12,
+      "directCodeHits": 654,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 602
+    },
+    {
+      "id": "valsad",
+      "code": "462",
+      "name": [
+        "Valsad",
+        "વલસાડ"
+      ],
+      "subdistricts": 9,
+      "villages": 474,
+      "gpLinkedVillages": 452,
+      "noGpLink": 22,
+      "multiGpVillages": 8,
+      "linkedDistinctGps": 374,
+      "developmentBlocks": 7,
+      "sourceDirectoryCount": 9,
+      "directCodeHits": 462,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 350
+    },
+    {
+      "id": "vav-tharad",
+      "code": "789",
+      "name": [
+        "Vav-Tharad",
+        "વાવ-થરાદ"
+      ],
+      "subdistricts": 8,
+      "villages": 418,
+      "gpLinkedVillages": 412,
+      "noGpLink": 6,
+      "multiGpVillages": 20,
+      "linkedDistinctGps": 359,
+      "developmentBlocks": 8,
+      "sourceDirectoryCount": 8,
+      "directCodeHits": 406,
+      "allParentsAgree": 0,
+      "uniqueValidAllParentsAgree": 0,
+      "rightsStatus": "pending",
+      "atlasEligible": false,
+      "uniqueValidHistoricalDistrictCodeCandidate": 0
+    }
+  ],
+  "sources": {
+    "lgd": "https://lgdirectory.gov.in/downloadDirectory.do",
+    "ogd": "https://data.gov.in/catalog/local-government-directory-lgd",
+    "godl": "https://data.gov.in/Godl",
+    "soi": "https://surveyofindia.gov.in/pages/village-boundary-data-base-of-entire-india",
+    "soiPolicy": "https://surveyofindia.gov.in/pages/copyright-policy",
+    "soiGuidelines": "https://surveyofindia.gov.in/documents/uploads/document-49301-New%20Guidelines%20on%20Geospatial%20Data.pdf",
+    "nic": "https://stategisportal.nic.in/stategisportal/Home/Map/24"
+  },
+  "notes": {
+    "scope": [
+      "LGD directory units and village records are not necessarily revenue talukas or rural inhabited villages.",
+      "LGD ડિરેક્ટરીના એકમો અને ગામની નોંધો જરૂરી નથી કે મહેસૂલી તાલુકા કે વસવાટ ધરાવતા ગ્રામીણ ગામ જ હોય."
+    ],
+    "geometry": [
+      "The 2024 archive precedes Vav-Tharad. A shared numeric identity alone is not a verified join, and the district field uses mismatched code systems. No geometry is published.",
+      "2024નો આર્કાઇવ વાવ-થરાદ પહેલાંનો છે. સમાન સંખ્યાત્મક કોડથી જોડાણ પ્રમાણિત થતું નથી અને જિલ્લા કોડ પદ્ધતિમાં તફાવત છે. કોઈ નવી સરહદ પ્રકાશિત નથી."
+    ]
+  },
+  "gazette": [
+    {
+      "id": 198,
+      "source": "https://revenuedepartment.gujarat.gov.in/downloads/Noti_198_24092025_L1.pdf",
+      "change": [
+        "Vav and Dharanidhar",
+        "વાવ અને ધારણીધર"
+      ]
+    },
+    {
+      "id": 199,
+      "source": "https://revenuedepartment.gujarat.gov.in/downloads/Noti_199_24092025_L1.pdf",
+      "change": [
+        "Kankarej and Ogad",
+        "કાંકરેજ અને ઓગડ"
+      ]
+    },
+    {
+      "id": 200,
+      "source": "https://revenuedepartment.gujarat.gov.in/downloads/Noti_200_24092025_L1.pdf",
+      "change": [
+        "Danta and Hadad",
+        "દાંતા અને હડાદ"
+      ]
+    },
+    {
+      "id": 202,
+      "source": "https://revenuedepartment.gujarat.gov.in/downloads/Noti_202_24092025_L1.pdf",
+      "change": [
+        "Fatepura and Sukhsar",
+        "ફતેપુરા અને સુખસર"
+      ]
+    },
+    {
+      "id": 204,
+      "source": "https://revenuedepartment.gujarat.gov.in/downloads/Noti_204_24092025_L1.pdf",
+      "change": [
+        "Kapadvanj, Kathlal and Fagvel",
+        "કપડવંજ, કઠલાલ અને ફાગવેલ"
+      ]
+    }
+  ]
+}
