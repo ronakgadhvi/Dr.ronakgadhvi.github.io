@@ -1,0 +1,357 @@
+{
+  "stage": "V8.5",
+  "scope": "Public branch-tip metadata inventory; no source assets retrieved or redistributed. Not exhaustive Git history or clearance.",
+  "baselineCommit": "80b18913da1e901901a947d04ca7723e8d5182a8",
+  "branchesScanned": 23,
+  "completeBranchTipTrees": true,
+  "uniqueGCOPaths": 343,
+  "uniquePathBlobPairs": 482,
+  "unverifiedVersionOrNewPairs": 161,
+  "classificationOfUniqueVersionsByBaselinePath": {
+    "exclude-held": 29,
+    "original-review": 242,
+    "aggregate-only": 17,
+    "link-only": 176,
+    "new-or-unclassified": 13,
+    "exclude-empty": 5
+  },
+  "branches": [
+    {
+      "branch": "gco-v3-development",
+      "commit": "774c7ec54d11f2a6ac61096db813311d57d1a5d8",
+      "tree": "874a5ab89d07fe13bf258a358d675bed206eebf0",
+      "files": 103,
+      "baselineExactBlobs": 46,
+      "unverifiedVersionOrNew": 57,
+      "classificationByPath": {
+        "exclude-held": 14,
+        "original-review": 60,
+        "aggregate-only": 9,
+        "link-only": 20
+      }
+    },
+    {
+      "branch": "gco-v4-1-statewide-geoatlas",
+      "commit": "23c85ac8c72a073e147bf8811c47137d1f0403f3",
+      "tree": "a41058fd22b0067a9f62a855f9a065e4a316b1b2",
+      "files": 110,
+      "baselineExactBlobs": 67,
+      "unverifiedVersionOrNew": 43,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 64,
+        "aggregate-only": 9,
+        "link-only": 20,
+        "new-or-unclassified": 1
+      }
+    },
+    {
+      "branch": "gco-v4.2-public-integration",
+      "commit": "0f63c5282d04c9dc695dfcfee4d6e44e76d63bba",
+      "tree": "0fda45b9b85141e434102f34bebb1734be21deb8",
+      "files": 111,
+      "baselineExactBlobs": 67,
+      "unverifiedVersionOrNew": 44,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 66,
+        "aggregate-only": 9,
+        "link-only": 20
+      }
+    },
+    {
+      "branch": "gco-v4.3-carbon-intelligence",
+      "commit": "f53227fe229c9b5501cb4c8aea199ab529559d9f",
+      "tree": "cd7dc3c1a7b5fef704afe48e3b027ce101332548",
+      "files": 112,
+      "baselineExactBlobs": 68,
+      "unverifiedVersionOrNew": 44,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 67,
+        "aggregate-only": 9,
+        "link-only": 20
+      }
+    },
+    {
+      "branch": "gco-v4.4-local-decision-support",
+      "commit": "1a7ae831e758ee6e083831141b3eed80cbc37acd",
+      "tree": "906c317d6b15dbc36bcb6e87717825dfca5d9653",
+      "files": 116,
+      "baselineExactBlobs": 70,
+      "unverifiedVersionOrNew": 46,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 70,
+        "aggregate-only": 9,
+        "link-only": 21
+      }
+    },
+    {
+      "branch": "gco-v5-demographic-integration",
+      "commit": "736a28ecc47e4c10681b037dfd09ee2b74956300",
+      "tree": "8679a599b2c356c9ae1b1135d646ae7b23d4c801",
+      "files": 119,
+      "baselineExactBlobs": 72,
+      "unverifiedVersionOrNew": 47,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 72,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.1-project-development-directory",
+      "commit": "58a1f815812e65dad44cc43f68e664b1b8218fe0",
+      "tree": "ff1d235f7005a7c445fef5f37254ba4c42dc0862",
+      "files": 122,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 49,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 75,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.2-funding-convergence",
+      "commit": "ec73a44ee4f2f6b5799fbd02fb49da25687ee7f4",
+      "tree": "e6306dab703df157e8a6b06f11d720a224804260",
+      "files": 123,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.3-pdd-evidence",
+      "commit": "b811ca0cb0135b000fcd01174d44f687fb321abc",
+      "tree": "fc071e0d681c86f041a1a323d2f2478ec6e9283e",
+      "files": 123,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.4-visual-atlas",
+      "commit": "17076a5e028209ad8f84883b85d6dc0406f74991",
+      "tree": "7f8fc40a7e036713b5808d496a38cdf8524976c8",
+      "files": 123,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.5-integrated-coastal",
+      "commit": "3bbfa6b9ad3d412ac35cedb5af78078392603ba6",
+      "tree": "15e47014270475a7781a59d1574788393eb8d0ec",
+      "files": 123,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.6-spatial-intelligence",
+      "commit": "99e8962795d89d3a6be27a9c8f7e306b4f8ae0e0",
+      "tree": "7194e699435ec8f8d78bfddcb10105c5a2ff0f4d",
+      "files": 123,
+      "baselineExactBlobs": 73,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 22
+      }
+    },
+    {
+      "branch": "gco-v5.7-local-evidence",
+      "commit": "afd93f8e0690eed7a40e335ffd29ff8a77dad450",
+      "tree": "05be7a8c1bb833356b4dfa7cadf22cf57c3e1c10",
+      "files": 131,
+      "baselineExactBlobs": 81,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 30
+      }
+    },
+    {
+      "branch": "gco-v5.8-visual",
+      "commit": "979b645c13ba79697c3a02b058a93bc214ff17d3",
+      "tree": "4b82731ff77615f4b741edbf4b553b54378370b9",
+      "files": 131,
+      "baselineExactBlobs": 81,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 30
+      }
+    },
+    {
+      "branch": "gco-v5.9-evidence",
+      "commit": "47c2feed14ce3fee5545745f607e349543298b5b",
+      "tree": "5b9af622ea235263a4de20af38950a17228e467c",
+      "files": 131,
+      "baselineExactBlobs": 82,
+      "unverifiedVersionOrNew": 49,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 76,
+        "aggregate-only": 9,
+        "link-only": 30
+      }
+    },
+    {
+      "branch": "gco-v6-lgd",
+      "commit": "24bef76d4dbc7835c57433d8e1fe861f47e0ce6e",
+      "tree": "85a00999c021b622687a76c964bff497d272118a",
+      "files": 133,
+      "baselineExactBlobs": 83,
+      "unverifiedVersionOrNew": 50,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 77,
+        "aggregate-only": 9,
+        "link-only": 31
+      }
+    },
+    {
+      "branch": "gco-v7-1-admin-reconciliation",
+      "commit": "3e5c35f13294a297fe093fdd345db981c872dbde",
+      "tree": "09b686ea242692acbe60459ffae7ff2b1a90792c",
+      "files": 256,
+      "baselineExactBlobs": 199,
+      "unverifiedVersionOrNew": 57,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 89,
+        "link-only": 137,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "gco-v7-2-location-intelligence",
+      "commit": "6638ae20f42b77e51cf3211cf201e7496d1d1a9c",
+      "tree": "b4b9dd5c255f090fb5b2e8f14e9583b9cca1cbf6",
+      "files": 260,
+      "baselineExactBlobs": 202,
+      "unverifiedVersionOrNew": 58,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 92,
+        "link-only": 138,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "gco-v7-3-environment-intelligence",
+      "commit": "72bd4067f94a98d53e86feb9cad1bd5ee67bdab1",
+      "tree": "524effe0809bba8227046145c063e46e4b7bae69",
+      "files": 297,
+      "baselineExactBlobs": 241,
+      "unverifiedVersionOrNew": 56,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 94,
+        "link-only": 173,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "gco-v7.4-integration",
+      "commit": "8df2e4b4e664673dc48e3471e9f6a9cdef4942ec",
+      "tree": "5ffccba53ec9082b6899513f45238d1397414a1d",
+      "files": 302,
+      "baselineExactBlobs": 241,
+      "unverifiedVersionOrNew": 61,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 99,
+        "link-only": 173,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "gco-v7.5-location",
+      "commit": "352d3b2543d7da211bf76284484d0528b94ad1fc",
+      "tree": "96106df121dbabb48036cffb8d74b37ec0ac7feb",
+      "files": 306,
+      "baselineExactBlobs": 246,
+      "unverifiedVersionOrNew": 60,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 101,
+        "link-only": 175,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "gco-v8-home",
+      "commit": "ea03dd4e4fcaf0dc727c32ca5f0874c602f2dea9",
+      "tree": "e8aeef1f0c45d09e77085997c44514fb7068cf16",
+      "files": 342,
+      "baselineExactBlobs": 321,
+      "unverifiedVersionOrNew": 21,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 122,
+        "link-only": 175,
+        "new-or-unclassified": 12,
+        "aggregate-only": 12,
+        "exclude-empty": 5
+      }
+    },
+    {
+      "branch": "main",
+      "commit": "00863bf4955734438f7b6ce16458dbbb13179e25",
+      "tree": "96106df121dbabb48036cffb8d74b37ec0ac7feb",
+      "files": 306,
+      "baselineExactBlobs": 246,
+      "unverifiedVersionOrNew": 60,
+      "classificationByPath": {
+        "exclude-held": 16,
+        "original-review": 101,
+        "link-only": 175,
+        "aggregate-only": 9,
+        "exclude-empty": 5
+      }
+    }
+  ],
+  "limitations": [
+    "Path-based classification does not establish rights of historical versions. Every changed or new blob is unverified.",
+    "This does not enumerate every historical commit, tags, forks, caches, clones or Actions artifacts. Tag listing was unavailable through connector.",
+    "Public branch refs and historical objects remain accessible. No deletion, visibility change or production merge is authorized by this report."
+  ],
+  "mainCommit": "00863bf4955734438f7b6ce16458dbbb13179e25"
+}

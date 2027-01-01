@@ -1,0 +1,50 @@
+name: GCO V8.5 bilingual and visual gate
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'scripts/gco_build_v85_candidate.py'
+      - 'scripts/gco_prepare_v85_containment.py'
+      - 'tests/test_gco_v85_*.py'
+      - 'release/gco-v85-fonts/**'
+      - 'release/gco-v85-containment-plan.json'
+      - '.github/workflows/gco-v85-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  v85-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and validate exact isolated asset set
+        run: |
+          python scripts/gco_build_v85_candidate.py --output build/gco-v85-candidate
+          python tests/test_gco_v85_static.py --output build/gco-v85-candidate
+      - name: Browser, language, font and interaction review
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python tests/test_gco_v85_browser.py --output build/gco-v85-candidate --screenshots build/gco-v85-screenshots
+      - name: Upload visual review screenshots (not Pages)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gco-v85-visual-review
+          path: build/gco-v85-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Upload tested isolated candidate (not Pages)
+        uses: actions/upload-artifact@v4
+        with:
+          name: gco-v85-educational-candidate
+          path: build/gco-v85-candidate/
+          if-no-files-found: error
+          retention-days: 7

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "files": 20,
+  "htmlReferences": 87,
+  "javascriptChecks": 9,
+  "fontHashesVerified": 3,
+  "rawDataAssets": 0,
+  "hashes": {
+    "NotoSansGujarati-Bold.ttf": "db2b642c28b021da8cb0f3463bf41376549c850aa718ca863ec3ff5d5df0f2f7",
+    "NotoSansGujarati-Regular.ttf": "4468a3a24516831874fb4a867b760a22257944584e478d32a97e3c4d4bfc6400",
+    "OFL.txt": "0a779413f9d3807a46f67b369b8d0530e3bffeab13c4f11d8cff852253a114a6",
+    "about.html": "9e415f17f156ab31805dce8e52082b2315c216fe4b9bce8e6648524da825b8e0",
+    "availability.html": "218f054cb5dfac10988fc2c077910749905122b451bc8748babb5b04cc470924",
+    "calculators.html": "aba58015c14623010fd5becd1997a000ca3f06f21f3149103bcf4d25f0293175",
+    "candidate.css": "a5bc642e03fe349cbce06e78aea403cd9327c28031e2e842720b380477cac4af",
+    "candidate.js": "45a356ab2140a1f77a897e7acbabf3a26f04f8d9c69d00530e27cea50232ee49",
+    "carbon-academy-data.js": "12df9cbc7baf4ea3aa475e495a0e4ec6530baecfe0ee6d8763e48bfaa8dfa09e",
+    "data-rights.html": "1000596ea18754f0240aa337029377b54b78c64ee286df3a1a6726f756b67dcc",
+    "documentation-toolkit-data.js": "1806ab1bfccc56a782b17dc7ba9b781f1d3b128a1b568610e18c1c7881035a50",
+    "documentation-toolkit.html": "d7e35abfe43a7350d2842a823bcda05be50ed765e330e16d785c8cd7911cea3d",
+    "download-rights.html": "d9ef65862f582f96312adbce0555516244385540dbe0d5c9b789404b546928c2",
+    "gco-attribution.css": "fdf3667169f0cc39479ce31eb16de1d3dff22106392ae0e8d32c83574f251d6c",
+    "gco-attribution.js": "220c3a1627194e8c11085b77e417bf4e369fe805523bc153cac76fffd17196b1",
+    "gco.css": "c140ddd2a2e28701e9eb1c33e87846b548f6340a29386907807a3c3d84a87c0f",
+    "index.html": "12b37a21d4acd7774cd7db7f6938469e5f00bbdc934374ebb8e7f11143dcccce",
+    "learn.html": "4e30f9204adef5a1c0781a400e42d5d945a18ab061bb3a623c6460afa19030a9",
+    "project-roadmap-data.js": "7ed829c10406448d91151c906b1113def2cae4c9ccbe8decad319ab2ba419a73",
+    "project-roadmap.html": "5f77ca25c91c9cf212187112293cee65231116c359d7a344494184a2ded8a2c2"
+  }
+}

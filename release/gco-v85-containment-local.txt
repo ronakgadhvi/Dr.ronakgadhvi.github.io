@@ -1,0 +1,9 @@
+{
+  "status": "PREPARED_NOT_DEPLOYED",
+  "gcoFiles": 67,
+  "workingCandidateFiles": 20,
+  "heldRouteNotices": 47,
+  "gcoSitemapEntriesRemoved": 37,
+  "personalSitemapEntriesPreserved": 1,
+  "legacyWorkflowRemovalsProposed": 12
+}
