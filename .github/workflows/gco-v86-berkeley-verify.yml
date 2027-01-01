@@ -1,0 +1,50 @@
+name: GCO V8.6 Berkeley exact input verification
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - '.github/workflows/gco-v86-berkeley-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify publisher workbook in temporary storage (no raw artifact)
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir="$(mktemp -d)"
+          trap 'rm -rf "$dir"' EXIT
+          mkdir -p build
+          source='https://gspp.berkeley.edu/assets/uploads/page/Voluntary-Registry-Offsets-Database--v2026-10.xlsx'
+          # Publisher explicitly licenses this edition under CC BY 4.0; no registry scraping.
+          # https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database
+          if curl --silent --show-error --fail --location --proto '=https' --proto-redir '=https' --max-time 120 --max-filesize 150000000 "$source" -o "$dir/input.xlsx"; then
+            python - "$dir/input.xlsx" <<'PY'
+          import hashlib,json,sys,zipfile
+          from pathlib import Path
+          p=Path(sys.argv[1]); expected='abf766875418ac9d855a225771fca1901d86a4181094d2593d5c00d1d66bb8cf'
+          got=hashlib.file_digest(p.open('rb'),'sha256').hexdigest()
+          valid=False
+          if zipfile.is_zipfile(p):
+              with zipfile.ZipFile(p) as z:
+                  valid='xl/workbook.xml' in z.namelist() and '[Content_Types].xml' in z.namelist()
+          summary={'publisher':'Berkeley Carbon Trading Project','edition':'v2026-10','license':'CC BY 4.0 as stated by publisher','source':'https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database','expectedSHA256':expected,'observedSHA256':got,'bytes':p.stat().st_size,'workbookContainerValid':valid,'exactMatch':got==expected and valid,'rawCopiedToRepository':False,'rawUploadedAsArtifact':False,'releaseCleared':False,'note':'Byte verification only; data privacy, record-level transformations, third-party rights, project geography and release remain separate gates.'}
+          Path('build/berkeley-byte-verification.json').write_text(json.dumps(summary,indent=2)+'\n')
+          print(json.dumps(summary,indent=2))
+          if not summary['exactMatch']:sys.exit(1)
+          PY
+          else
+            printf '%s\n' '{"status":"download_unavailable","releaseCleared":false,"rawUploadedAsArtifact":false}' > build/berkeley-byte-verification.json
+            exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gco-v86-berkeley-byte-verification
+          path: build/berkeley-byte-verification.json
+          if-no-files-found: error
+          retention-days: 7
