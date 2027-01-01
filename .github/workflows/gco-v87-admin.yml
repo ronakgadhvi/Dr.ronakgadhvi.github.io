@@ -1,0 +1,40 @@
+name: GCO V8.7 administrative crosswalk QA (synthetic only)
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'scripts/gco_v87_*.py'
+      - 'tests/test_gco_v87_*.py'
+      - 'private-atlas/**'
+      - '.github/workflows/gco-v87-admin.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  synthetic-qa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test synthetic SpreadsheetML and GIS crosswalk
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -q python3-gdal
+          /usr/bin/python3 tests/test_gco_v87_admin.py
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test fictional offline atlas UI only
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python tests/test_gco_v87_browser.py --screenshots build/gco-v87-fictional-screenshots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gco-v87-fictional-ui-screenshots
+          path: build/gco-v87-fictional-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
