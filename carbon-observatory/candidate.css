@@ -1,0 +1,54 @@
+.gco-preview-note{margin:0;padding:10px 5%;background:#f5e9cc;color:#493b20;font:600 14px/1.5 system-ui;text-align:center}.gu-heading{display:block;font-size:clamp(20px,3vw,31px);color:#cfe8ca;margin-top:12px}.gco-hero{background:#e3eedc;padding:clamp(18px,4vw,42px);border-radius:18px;margin-bottom:22px;font-size:1.2rem}.module-number{font-size:40px;color:#176b57}.gco-held-link{color:#78552b!important}a[href^='availability.html']{text-decoration:underline dotted}.gco-module h2{margin-top:8px} [hidden]{display:none!important}@media print{.gco-preview-note{display:none!important}}
+/* GCO V8.5: local Gujarati shaping, high contrast, predictable focus and shared navigation. */
+@font-face{font-family:GCOGujarati;src:url("NotoSansGujarati-Regular.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC}
+@font-face{font-family:GCOGujarati;src:url("NotoSansGujarati-Bold.ttf") format("truetype");font-style:normal;font-weight:700;font-display:swap;unicode-range:U+0A80-0AFF,U+200C-200D,U+25CC}
+:root{color-scheme:light;--gco-ink:#183c31;--gco-forest:#123d30;--gco-accent:#17634e;--gco-leaf:#dbead2;--gco-surface:#f4f7f0;--gco-border:#d2ded0}
+body,input,button,select,textarea{font-family:GCOGujarati,system-ui,sans-serif!important}
+body{background:var(--gco-surface)!important}
+a,button,input,select,textarea{touch-action:manipulation}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b68121!important;outline-offset:3px}
+.gco-skip{position:absolute;top:4px;left:4px;z-index:10;background:#fff;color:#143b2f;padding:12px;border-radius:6px;transform:translateY(-150%)}
+.gco-skip:focus{transform:none}
+.gco-preview-note{background:#f5e9cc;color:#493b20;font-size:13px;line-height:1.6;padding:8px 14px;letter-spacing:.01em}
+.gco-site-nav{background:#fff;border-bottom:1px solid #d2ded0;padding:14px max(4%,calc((100% - 1160px)/2));display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.gco-site-brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:#183c31;min-width:0}
+.gco-site-mark{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;background:#164d3d;color:#fff;border-radius:13px;font-weight:800;font-size:12px;letter-spacing:.04em}
+.gco-site-brand strong{display:block;font-size:15px;line-height:1.35}
+.gco-site-brand small{display:block;font-size:12px;color:#54685c;line-height:1.5}
+.gco-site-links{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-left:auto}
+.gco-site-links a{font-size:13px;line-height:1.5;display:block;padding:8px 11px;text-decoration:none;color:#234b3a;border-radius:8px;border:1px solid transparent}
+.gco-site-links a[aria-current="page"]{color:#153b2c;background:#e1eddc;border-color:#cadbc4;font-weight:700}
+.gco-site-links a:hover{background:#edf4eb}
+header a.gco-held-link,header a[href^="availability.html"]{color:#f5d7a6!important;text-decoration:underline dotted!important}
+header nav{gap:8px 16px!important}
+header nav a{font-size:15px}
+.gco-language-choice .gco-language-caption{color:#405947;font-size:12px;line-height:1.5}
+.gco-language-choice{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
+.gco-language-choice button{background:#fff;color:#234b3a;border:1px solid #bacabb;border-radius:7px;padding:6px 10px;font-size:13px;cursor:pointer}
+.gco-language-choice button[aria-pressed="true"]{background:#164d3d;color:white;border-color:#164d3d}
+.gco-home-header{background:linear-gradient(110deg,#123d30,#1b5b43)!important;color:white;padding:clamp(25px,6vw,74px) max(5%,calc((100% - 1150px)/2))!important}
+.gco-home-header h1{font-size:clamp(36px,6vw,68px);line-height:1.12;letter-spacing:-.04em;max-width:850px;margin:18px 0 10px}
+.gco-home-header .gu-heading{font-size:clamp(24px,3.5vw,37px);line-height:1.55;color:#cfe7c8;margin:0 0 16px;letter-spacing:0}
+.gco-home-header p{max-width:740px;font-size:clamp(16px,2vw,19px);line-height:1.7;margin:8px 0;color:#edf4e9}
+.gco-home-header .cta{background:#d5ecb9!important;color:#17392a!important;font-weight:750;display:inline-block;margin:22px 8px 0 0;text-decoration:none}
+.gco-home-header .gco-secondary{display:inline-block;margin-top:14px;color:#fff;text-underline-offset:4px}
+.gco-home-main{max-width:1150px!important;margin:auto!important;padding:30px max(4%,16px)!important}
+.gco-home-main h2{font-size:clamp(21px,3vw,30px);line-height:1.45;color:#1c4433}
+.gco-home-main .gco-modules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.gco-home-main .gco-module{background:#fff;border:1px solid #cfdccd;border-top:4px solid #318264;border-radius:15px;margin:0;padding:25px;min-width:0;display:flex;flex-direction:column}
+.gco-home-main .gco-module:nth-child(2){border-top-color:#197a83}
+.gco-home-main .gco-module:nth-child(3){border-top-color:#aa7629}
+.gco-home-main .gco-module:nth-child(4){border-top-color:#615594}
+.gco-home-main .gco-module h3{font-size:clamp(18px,2.3vw,25px);line-height:1.35;margin:12px 0 0}
+.gco-home-main .gco-module h3 span{display:block;font-size:.76em;color:#376a48;margin-top:5px;line-height:1.55}
+.gco-home-main .gco-module p{margin:8px 0;color:#3e594c}
+.gco-home-main .module-number{font-size:42px;line-height:1;font-weight:800;color:#17634e;letter-spacing:-.05em}
+.gco-home-main .gco-module .gco-module-link{display:inline-block;margin-top:auto;padding-top:15px;color:#17634e;font-weight:750;text-underline-offset:4px}
+.gco-home-main .gco-hold{background:#eef1e7;border:1px solid #c7d4c2;border-left:5px solid #94712b;border-radius:13px;padding:24px;margin-top:27px}
+.gco-home-main .gco-hold h2{margin:0 0 10px}
+.gco-home-main .gco-hold p{margin:8px 0;color:#314a3b}
+.gco-held-link{color:#78552b!important;text-decoration:underline dotted}
+.gco-cite-panel{overflow-wrap:anywhere}
+[lang="gu"]{letter-spacing:0}
+@media(max-width:720px){.gco-site-nav{padding:12px 4%;gap:10px}.gco-site-links{margin-left:0;flex-basis:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gco-site-links a{padding:7px 5px;font-size:12px;line-height:1.35;text-align:center;min-height:44px;overflow-wrap:anywhere}.gco-site-links a span{display:block}.gco-site-links a span[lang="gu"]{font-size:11px}.gco-language-choice{margin-top:0}.gco-preview-note{font-size:12px}.gco-home-main .gco-modules{grid-template-columns:1fr;gap:12px}.gco-home-main .gco-module{padding:19px}.gco-home-header h1{letter-spacing:-.02em}}
+@media print{.gco-site-nav,.gco-preview-note,.gco-skip{display:none!important}}
