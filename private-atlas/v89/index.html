@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; font-src 'self' file:; connect-src 'none'; img-src data:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'">
+<link rel="icon" href="data:,"><title>GCO · Administrative intelligence | Private review</title><link rel="stylesheet" href="atlas.css">
+<script src="gco-private-data.js" defer></script><script src="gco-private-soi.js" defer></script><script src="gco-private-nwdp.js" defer></script><script src="atlas.js" defer></script></head>
+<body><div class="restriction" id="restriction">PRIVATE OFFLINE REVIEW · NOT FOR PUBLICATION / ખાનગી ઑફલાઇન તપાસ · જાહેર પ્રકાશન માટે નહીં</div>
+<header><div class="brand"><span class="mark">GCO</span><div><div class="brandname">Gujarat Carbon Observatory</div><div id="brandGu">ગુજરાત કાર્બન ઓબ્ઝર્વેટરી</div></div></div><nav class="nav"><a href="../index.html" id="home">Home</a><button id="lang" type="button" aria-label="Change language / ભાષા બદલો">ગુજરાતી</button></nav></header>
+<main id="main">
+<section class="hero"><div class="eyebrow" id="eyebrow">ADMINISTRATIVE INTELLIGENCE</div><h1 id="title">Find your village or Gram Panchayat</h1><p id="intro">Complete LGD administrative directory, 29 December 2026. Historical boundary evidence is distinct from today's official boundaries.</p><div id="metrics" class="metrics"></div></section>
+<section class="panel summary"><div class="sectionhead"><div><h2 id="evTitle">Boundary evidence</h2><p id="evIntro" class="subtle">All records are searchable, including records without matching polygons.</p></div><span class="edition" id="edition">LGD · 29 Dec 2026</span></div><div class="statusgrid" id="evCards"></div><p id="evLimit" class="subtle"></p></section>
+<section class="controls panel">
+<div><label for="mode" id="lMode">Explore</label><select id="mode"></select></div>
+<div><label for="district" id="lDistrict">District</label><select id="district"></select></div>
+<div><label for="taluka" id="lTaluka">LGD subdistrict</label><select id="taluka"></select></div>
+<div><label for="filter" id="lFilter">Evidence status</label><select id="filter"></select></div>
+<div><label for="search" id="lSearch">Name or LGD code</label><input id="search" type="search" autocomplete="off" maxlength="100"></div>
+<button type="button" id="reset">Reset</button></section>
+<div class="workspace">
+<section class="panel map-panel"><div class="map-heading"><h2 id="mapTitle">Historical village boundary evidence</h2><span id="view" class="subtle"></span></div>
+<div class="map-tools"><div><label id="lSource" for="mapSource">Boundary source</label><select id="mapSource"></select></div><div class="map-status" id="mapStatus" role="status"></div></div>
+<div id="mapWrap"><canvas id="map" role="img" aria-label="Historical village geometry; use filters and result list for keyboard navigation"></canvas><div id="tip" class="tip" hidden></div></div>
+<div class="legend"><span><i class="swatch strict"></i><span id="keyStrict">Strict historical match</span></span><span><i class="swatch review"></i><span id="keyReview">Exact code, review needed</span></span><span><i class="swatch selected"></i><span id="keySelected">Selected village</span></span></div>
+<p class="subtle" id="mapNote"></p><p class="subtle" id="mapSelection" role="status"></p></section>
+<aside class="panel details"><h2 id="detailTitle">Administrative details</h2><div id="detail" aria-live="polite"></div><div class="resulthead"><h3 id="listTitle">Village records</h3><span id="listCount" class="subtle" aria-live="polite"></span></div><div id="villageList" class="results"></div><div class="paging"><button id="prev" type="button">Previous</button><span id="page"></span><button id="next" type="button">Next</button></div></aside>
+</div>
+<section class="panel coverage"><div class="sectionhead"><div><h2 id="covTitle">District evidence coverage</h2><p id="covNote" class="subtle"></p></div><span class="edition" id="covLegend"></span></div><div id="coverage"></div></section>
+<section class="panel source"><h2 id="sourceTitle">Sources and limitations</h2><p id="sourceCopy"></p><ul>
+<li><a href="https://lgdirectory.gov.in/downloadDirectory.do" target="_blank" rel="noopener noreferrer" id="lgdLink">Local Government Directory · GoI</a></li>
+<li><a href="https://surveyofindia.gov.in/pages/village-boundary-data-base-of-entire-india" target="_blank" rel="noopener noreferrer" id="soiLink">Survey of India · GoI</a></li>
+<li><a href="https://nwdp.nwic.gov.in/" target="_blank" rel="noopener noreferrer" id="nwLink">National Water Data Portal · NWIC</a></li>
+<li><a href="https://gisportal.ncscm.res.in/server/rest/services/CZMP_STATES/CZMP_Gujarat/MapServer/5" target="_blank" rel="noopener noreferrer" id="coastLink">NCSCM · Gujarat CZMP village layer</a></li>
+</ul><p id="missingGu"></p></section>
+</main><footer id="footer">Private review only. No tracking, forms or external map requests.</footer><noscript>Enable JavaScript for the offline atlas. / ઑફલાઇન એટલસ માટે JavaScript સક્રિય કરો.</noscript></body></html>

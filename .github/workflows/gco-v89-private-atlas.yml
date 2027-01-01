@@ -1,0 +1,36 @@
+name: GCO V8.9 private atlas QA (fictional data only)
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'private-atlas/v89/**'
+      - 'scripts/gco_v89_*.py'
+      - 'tests/test_gco_v89_*'
+      - '.github/workflows/gco-v89-private-atlas.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fictional-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Static code check
+        run: |
+          python -m py_compile scripts/gco_v89_build_private.py scripts/gco_v89_assemble_private.py tests/test_gco_v89_browser.py
+          node --check private-atlas/v89/atlas.js
+          test ! -e private-atlas/v89/gco-private-data.js
+          test ! -e private-atlas/v89/gco-private-soi.js
+          test ! -e private-atlas/v89/gco-private-nwdp.js
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Fictional offline directory, language, GP and map-view regression
+        run: python tests/test_gco_v89_browser.py
