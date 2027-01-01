@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    if(nativeSwitch)preferred=document.documentElement.lang==='gu'?'gu':'en';
    for(const a of navigation.querySelectorAll('a[data-file]')){const target=a.dataset.file+(preferred==='gu'?'?lang=gu':'');if(a.getAttribute('href')!==target)a.href=target}
    for(const button of choices.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.lang===preferred));
-   for(const a of document.querySelectorAll('a[href^="availability.html"]'))a.classList.add('gco-held-link');
+   for(const a of document.querySelectorAll('a[href^="availability.html"]'))if(!a.closest('.gco-site-nav')&&!a.hasAttribute('data-access-overview'))a.classList.add('gco-held-link');
    for(const a of document.querySelectorAll('[data-gco-module]')){const target=a.dataset.gcoModule+(preferred==='gu'?'?lang=gu':'');if(a.getAttribute('href')!==target)a.href=target}
  }
  body.prepend(notice,navigation);
