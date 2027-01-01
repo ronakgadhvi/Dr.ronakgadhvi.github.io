@@ -1,0 +1,398 @@
+{
+  "version": "V8.6",
+  "scope": "Original bilingual study briefs, not full restored chapter manuscripts; no legacy datasets, figures or provider documents.",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": [
+        "Origins of Gujarat’s carbon economy",
+        "ગુજરાતના કાર્બન અર્થતંત્રની શરૂઆત"
+      ],
+      "brief": [
+        "Carbon policy developed through international climate negotiations and domestic responses. Build a dated timeline that distinguishes treaty adoption, implementation and project operations.",
+        "કાર્બન નીતિ આંતરરાષ્ટ્રીય જલવાયુ વાટાઘાટો તથા દેશની કાર્યવાહીથી વિકસી. સંધિ સ્વીકાર, અમલીકરણ અને પ્રોજેક્ટ પ્રવૃત્તિ અલગ દર્શાવતી સમયરેખા બનાવો."
+      ],
+      "check": [
+        "Separate Gujarat evidence from national and global milestones.",
+        "ગુજરાતના પુરાવા રાષ્ટ્રીય અને વૈશ્વિક ઘટનાઓથી અલગ રાખો."
+      ],
+      "references": [
+        "kyoto",
+        "paris"
+      ]
+    },
+    {
+      "chapter": 2,
+      "title": [
+        "Clean Development Mechanism era",
+        "સ્વચ્છ વિકાસ વ્યવસ્થાનો સમયગાળો"
+      ],
+      "brief": [
+        "A CDM project is not the same as a credit. Registration, monitoring, verification and credit issuance are separate events; an analysis must align its dates and units.",
+        "CDM પ્રોજેક્ટ અને કાર્બન ક્રેડિટ એક નથી. નોંધણી, દેખરેખ, ચકાસણી અને ક્રેડિટ ઇશ્યુઅન્સ અલગ ઘટનાઓ છે; વિશ્લેષણમાં તારીખો અને એકમો સરખા રાખો."
+      ],
+      "check": [
+        "Check site location and conversion to later mechanisms before counting projects.",
+        "ગણતરી પહેલાં પ્રોજેક્ટનું સ્થળ અને પછીની વ્યવસ્થામાં રૂપાંતર ચકાસો."
+      ],
+      "references": [
+        "cdm",
+        "iges"
+      ]
+    },
+    {
+      "chapter": 3,
+      "title": [
+        "Evolution of climate governance",
+        "જલવાયુ શાસનનો વિકાસ"
+      ],
+      "brief": [
+        "Comparing policy over time requires distinguishing laws, plans, budgets and implementation. A planned activity does not establish that restoration or emission reduction has occurred.",
+        "સમય પ્રમાણે નીતિની સરખામણી માટે કાયદા, યોજના, બજેટ અને અમલીકરણ અલગ રાખવા પડે. આયોજન થયેલી પ્રવૃત્તિથી પુનઃસ્થાપન કે ઉત્સર્જન ઘટાડો સાબિત થતો નથી."
+      ],
+      "check": [
+        "Record the responsible authority, effective date and geographical scope.",
+        "જવાબદાર સત્તા, અમલ તારીખ અને ભૌગોલિક વિસ્તાર નોંધો."
+      ],
+      "references": [
+        "paris",
+        "godl"
+      ]
+    },
+    {
+      "chapter": 4,
+      "title": [
+        "From Kyoto to Paris",
+        "ક્યોટોથી પેરિસ સુધી"
+      ],
+      "brief": [
+        "Treaty accounting, national targets and voluntary project credits answer different questions. Trace units across mechanisms without treating all credit types as interchangeable.",
+        "સંધિ હિસાબ, રાષ્ટ્રીય લક્ષ્યો અને સ્વૈચ્છિક પ્રોજેક્ટ ક્રેડિટ જુદા પ્રશ્નોના જવાબ આપે છે. તમામ ક્રેડિટ સમાન ગણ્યા વિના વ્યવસ્થાઓ વચ્ચે એકમોનું અનુસરણ કરો."
+      ],
+      "check": [
+        "Track cancellations, transfers and conversions to avoid double counting.",
+        "બમણી ગણતરી ટાળવા રદ, હસ્તાંતરણ અને રૂપાંતર નોંધો."
+      ],
+      "references": [
+        "kyoto",
+        "paris",
+        "article6"
+      ]
+    },
+    {
+      "chapter": 5,
+      "title": [
+        "Nature-based carbon credits",
+        "પ્રકૃતિ આધારિત કાર્બન ક્રેડિટ"
+      ],
+      "brief": [
+        "Ecological restoration may increase carbon stocks while supporting biodiversity and livelihoods. A crediting claim needs an eligible activity, baseline, monitoring and treatment of losses.",
+        "પર્યાવરણીય પુનઃસ્થાપન કાર્બન ભંડાર વધારવા સાથે જૈવવિવિધતા અને આજીવિકામાં મદદ કરી શકે. ક્રેડિટના દાવા માટે પાત્ર પ્રવૃત્તિ, આધારરેખા, દેખરેખ અને નુકસાનનું મૂલ્યાંકન જરૂરી છે."
+      ],
+      "check": [
+        "Carbon stock is not the same as additional credited removal.",
+        "કાર્બન ભંડાર વધારાના ક્રેડિટપાત્ર કાર્બન દૂરકરણ જેટલું નથી."
+      ],
+      "references": [
+        "ipcc",
+        "worldcover"
+      ]
+    },
+    {
+      "chapter": 6,
+      "title": [
+        "India’s domestic carbon market",
+        "ભારતનું સ્થાનિક કાર્બન બજાર"
+      ],
+      "brief": [
+        "Compliance and offset pathways should be studied separately. Check the currently applicable rules and eligibility before designing an activity; educational examples do not provide approval.",
+        "અનુપાલન અને ઑફસેટ માર્ગોનો અલગ અભ્યાસ કરો. પ્રવૃત્તિ બનાવતાં પહેલાં લાગુ નિયમો તથા પાત્રતા તપાસો; શૈક્ષણિક ઉદાહરણ મંજૂરી નથી."
+      ],
+      "check": [
+        "No provider methodologies or eligibility tables are reproduced here.",
+        "અહીં પુરવઠાકર્તાની પદ્ધતિઓ કે પાત્રતા કોષ્ટકોની નકલ નથી."
+      ],
+      "references": [
+        "bee",
+        "article6"
+      ]
+    },
+    {
+      "chapter": 7,
+      "title": [
+        "Gujarat carbon project census",
+        "ગુજરાત કાર્બન પ્રોજેક્ટ ગણતરી"
+      ],
+      "brief": [
+        "Count a project only against a defined programme, identifier, observation date and geographic rule. Title keywords identify leads; they do not prove a project boundary or district location.",
+        "પ્રોજેક્ટની ગણતરી નિર્ધારિત કાર્યક્રમ, ઓળખકોડ, અવલોકન તારીખ અને ભૂગોળના નિયમ મુજબ કરો. શીર્ષકના શબ્દો સંભવિત સંકેત છે; સીમા કે જિલ્લા સ્થાનનો પુરાવો નથી."
+      ],
+      "check": [
+        "Keep multi-state projects, duplicates and unknown locations explicit.",
+        "બહુ-રાજ્ય પ્રોજેક્ટ, નકલ અને અજ્ઞાત સ્થળ સ્પષ્ટ રાખો."
+      ],
+      "references": [
+        "berkeley",
+        "iges"
+      ]
+    },
+    {
+      "chapter": 8,
+      "title": [
+        "Economics of carbon credits",
+        "કાર્બન ક્રેડિટનું અર્થશાસ્ત્ર"
+      ],
+      "brief": [
+        "Illustrative revenue depends on saleable quantity and assumed price, while project costs include establishment, monitoring and verification. Cash flow timing matters as much as gross revenue.",
+        "ઉદાહરણરૂપ આવક વેચાણપાત્ર જથ્થા અને ધારેલ ભાવ પર આધારિત છે; ખર્ચમાં સ્થાપના, દેખરેખ અને ચકાસણી આવે છે. કુલ આવક જેટલો જ નાણાપ્રવાહનો સમય મહત્વનો છે."
+      ],
+      "check": [
+        "Use ranges and sensitivity tests, not a guaranteed income forecast.",
+        "ખાતરીવાળી આવકના અંદાજને બદલે શ્રેણી અને સંવેદનશીલતા તપાસ વાપરો."
+      ],
+      "references": [
+        "berkeley",
+        "ipcc"
+      ]
+    },
+    {
+      "chapter": 9,
+      "title": [
+        "Land, carbon ownership and legal rights",
+        "જમીન, કાર્બન માલિકી અને કાનૂની હકો"
+      ],
+      "brief": [
+        "An administrative boundary does not determine land ownership, carbon rights or consent. Identify relevant authorities and tenure evidence through lawful, authorized channels before a project proceeds.",
+        "વહીવટી સીમા જમીન માલિકી, કાર્બન હકો કે સંમતિ નક્કી કરતી નથી. પ્રોજેક્ટ પહેલાં કાયદેસર અધિકૃત માર્ગથી સંબંધિત સત્તા અને કબજાના પુરાવા ઓળખો."
+      ],
+      "check": [
+        "Do not submit or publish private ownership records or individual coordinates.",
+        "ખાનગી માલિકીના દસ્તાવેજો કે વ્યક્તિગત સ્થાન જાહેર કે સબમિટ ન કરો."
+      ],
+      "references": [
+        "lgd",
+        "soi",
+        "dst"
+      ]
+    },
+    {
+      "chapter": 10,
+      "title": [
+        "Institutional architecture",
+        "સંસ્થાકીય માળખું"
+      ],
+      "brief": [
+        "Map the roles of government, communities, developers and independent verifiers across a project lifecycle. A listed organisation or link is not an endorsement or partnership.",
+        "પ્રોજેક્ટના જીવનચક્રમાં સરકાર, સમુદાય, વિકાસકર્તા અને સ્વતંત્ર ચકાસકની ભૂમિકા દર્શાવો. યાદીમાં સંસ્થા કે લિંક હોવી સમર્થન અથવા ભાગીદારી નથી."
+      ],
+      "check": [
+        "Record role, mandate and verification date; avoid unauthorised logos.",
+        "ભૂમિકા, સત્તા અને ચકાસણી તારીખ નોંધો; અનધિકૃત લોગો ટાળો."
+      ],
+      "references": [
+        "bee",
+        "lgd"
+      ]
+    },
+    {
+      "chapter": 11,
+      "title": [
+        "Gujarat district carbon atlas",
+        "ગુજરાત જિલ્લા કાર્બન એટલસ"
+      ],
+      "brief": [
+        "An atlas must distinguish official identifiers, dated boundaries and observations. Revenue villages and Gram Panchayats are different units; a village may have more than one relationship.",
+        "એટલસમાં અધિકૃત કોડ, તારીખવાળી સીમાઓ અને અવલોકનો અલગ હોવા જોઈએ. મહેસૂલી ગામ અને ગ્રામ પંચાયત જુદા એકમ છે; ગામના એકથી વધુ જોડાણ હોઈ શકે."
+      ],
+      "check": [
+        "Keep unmatched records explicit; never infer current geometry from old codes.",
+        "મેળ વગરના રેકોર્ડ સ્પષ્ટ રાખો; જૂના કોડ પરથી હાલની ભૂમિતિ ન માનો."
+      ],
+      "references": [
+        "lgd",
+        "lgd-gp",
+        "soi",
+        "pca"
+      ]
+    },
+    {
+      "chapter": 12,
+      "title": [
+        "Forests and agroforestry",
+        "વન અને કૃષિ વનીકરણ"
+      ],
+      "brief": [
+        "Evaluate species suitability, survival, management, baseline vegetation and carbon pools. Tree cover observed by satellite is not a direct measure of biomass or eligible credits.",
+        "જાતની યોગ્યતા, છોડનું જીવંત પ્રમાણ, વ્યવસ્થાપન, આધારરેખા વનસ્પતિ અને કાર્બન ભંડાર તપાસો. ઉપગ્રહથી દેખાતું વૃક્ષ આવરણ બાયોમાસ કે પાત્ર ક્રેડિટનું સીધું માપ નથી."
+      ],
+      "check": [
+        "Distinguish forest cover from recorded forest area and verify field factors.",
+        "વન આવરણ અને નોંધાયેલ વન વિસ્તાર અલગ રાખો તથા ક્ષેત્રના ગુણાંક ચકાસો."
+      ],
+      "references": [
+        "forest",
+        "worldcover",
+        "ipcc"
+      ]
+    },
+    {
+      "chapter": 13,
+      "title": [
+        "Mangroves and blue carbon",
+        "મેંગ્રોવ અને બ્લૂ કાર્બન"
+      ],
+      "brief": [
+        "Coastal restoration depends on elevation, tides, salinity, hydrology, sediment and local ecology. A visually empty mudflat is not automatically suitable for plantation.",
+        "દરિયાકાંઠાનું પુનઃસ્થાપન ઊંચાઈ, ભરતી-ઓટ, ક્ષારતા, જળપ્રવાહ, કાંપ અને સ્થાનિક પર્યાવરણ પર આધારિત છે. ખાલી દેખાતી કાદવભૂમિ આપમેળે વાવેતર માટે યોગ્ય નથી."
+      ],
+      "check": [
+        "Check approved coastal plans and field conditions; no parcel approval from a screen.",
+        "મંજૂર દરિયાકાંઠા યોજના અને ક્ષેત્ર સ્થિતિ તપાસો; સ્ક્રીન પરથી જમીનની મંજૂરી નહીં."
+      ],
+      "references": [
+        "crz",
+        "worldcover",
+        "ipcc"
+      ]
+    },
+    {
+      "chapter": 14,
+      "title": [
+        "Grasslands and wetlands",
+        "ઘાસમેદાન અને જળપ્લાવિત વિસ્તાર"
+      ],
+      "brief": [
+        "Conservation may protect existing stocks and ecosystem functions. Planting trees in every open habitat is not appropriate; account for methane and other greenhouse gases where relevant.",
+        "સંરક્ષણ હાલના કાર્બન ભંડાર અને પર્યાવરણીય કાર્યોનું રક્ષણ કરી શકે. દરેક ખુલ્લા આવાસમાં વૃક્ષારોપણ યોગ્ય નથી; લાગુ પડે ત્યાં મિથેન અને અન્ય ગ્રીનહાઉસ ગેસનો હિસાબ રાખો."
+      ],
+      "check": [
+        "Assess hydrology, native habitat, grazing and uncertainty before proposing restoration.",
+        "પુનઃસ્થાપન સૂચવતાં પહેલાં જળપ્રવાહ, સ્થાનિક આવાસ, ચરાણ અને અનિશ્ચિતતા તપાસો."
+      ],
+      "references": [
+        "ipcc",
+        "worldcover"
+      ]
+    },
+    {
+      "chapter": 15,
+      "title": [
+        "Agricultural carbon and biochar",
+        "કૃષિ કાર્બન અને બાયોચાર"
+      ],
+      "brief": [
+        "Soil management and biochar require careful baseline design, consistent sampling and consideration of emissions from production and transport. Carbon added to soil is not automatically durable removal.",
+        "જમીન વ્યવસ્થાપન અને બાયોચાર માટે યોગ્ય આધારરેખા, સમાન નમૂનાકરણ તથા ઉત્પાદન અને પરિવહનના ઉત્સર્જન ધ્યાનમાં લેવા જરૂરી છે. જમીનમાં ઉમેરાયેલ કાર્બન આપમેળે લાંબા ગાળાનું દૂરકરણ નથી."
+      ],
+      "check": [
+        "Check feedstock sustainability, soil conditions and monitoring boundaries.",
+        "કાચા માલની ટકાઉતા, જમીન સ્થિતિ અને દેખરેખની સીમા ચકાસો."
+      ],
+      "references": [
+        "ipcc",
+        "pca"
+      ]
+    },
+    {
+      "chapter": 16,
+      "title": [
+        "Industrial decarbonisation",
+        "ઔદ્યોગિક કાર્બન ઘટાડો"
+      ],
+      "brief": [
+        "Compare energy and production data at consistent boundaries. Efficiency improvements, electricity use and absolute emissions must be reported separately to avoid misleading progress claims.",
+        "સમાન સીમા પર ઊર્જા અને ઉત્પાદન ડેટાની સરખામણી કરો. ભ્રામક પ્રગતિ દાવા ટાળવા કાર્યક્ષમતા સુધારો, વીજ વપરાશ અને કુલ ઉત્સર્જન અલગ નોંધો."
+      ],
+      "check": [
+        "A registered vehicle, installed capacity or factory count is not measured emissions.",
+        "નોંધાયેલ વાહન, સ્થાપિત ક્ષમતા કે કારખાનાની ગણતરી માપેલું ઉત્સર્જન નથી."
+      ],
+      "references": [
+        "energy",
+        "vahan",
+        "ipcc",
+        "bee"
+      ]
+    },
+    {
+      "chapter": 17,
+      "title": [
+        "International carbon governance",
+        "આંતરરાષ્ટ્રીય કાર્બન શાસન"
+      ],
+      "brief": [
+        "International cooperation can involve different accounting and authorization arrangements. Determine the mechanism and country's applicable requirements before interpreting a cross-border claim.",
+        "આંતરરાષ્ટ્રીય સહકારમાં જુદી હિસાબ અને અધિકૃતિ વ્યવસ્થા હોઈ શકે. સરહદપાર દાવો સમજતાં પહેલાં વ્યવસ્થા અને દેશના લાગુ નિયમો નક્કી કરો."
+      ],
+      "check": [
+        "Distinguish a voluntary statement from an authorized international transfer.",
+        "સ્વૈચ્છિક નિવેદન અને અધિકૃત આંતરરાષ્ટ્રીય હસ્તાંતરણ અલગ રાખો."
+      ],
+      "references": [
+        "article6",
+        "paris"
+      ]
+    },
+    {
+      "chapter": 18,
+      "title": [
+        "Carbon finance and investment",
+        "કાર્બન નાણાં અને રોકાણ"
+      ],
+      "brief": [
+        "Public schemes, grants, CSR and other financing can support preparation or implementation. Distinguish sanctioned amounts, disbursement and actual expenditure, and avoid counting the same funding twice.",
+        "જાહેર યોજના, અનુદાન, CSR અને અન્ય નાણાં પૂર્વતૈયારી કે અમલીકરણમાં મદદ કરી શકે. મંજૂર રકમ, ચૂકવણી અને વાસ્તવિક ખર્ચ અલગ રાખો તથા એક જ નાણાંની બે ગણતરી ટાળો."
+      ],
+      "check": [
+        "Historical state CSR subsets do not establish present district funding availability.",
+        "ઐતિહાસિક રાજ્ય CSRનો મર્યાદિત સમૂહ હાલની જિલ્લાવાર નાણાં ઉપલબ્ધતા સાબિત કરતો નથી."
+      ],
+      "references": [
+        "csr",
+        "energy",
+        "godl"
+      ]
+    },
+    {
+      "chapter": 19,
+      "title": [
+        "Why projects succeed or fail",
+        "પ્રોજેક્ટ સફળ કે નિષ્ફળ કેમ થાય"
+      ],
+      "brief": [
+        "Project performance depends on ecological suitability, evidence, finance, stakeholder consent and monitoring capacity. A risk register should specify responsibility, uncertainty and mitigation rather than promise success.",
+        "પ્રોજેક્ટની કામગીરી પર્યાવરણીય યોગ્યતા, પુરાવા, નાણાં, હિતધારકોની સંમતિ અને દેખરેખ ક્ષમતા પર આધારિત છે. સફળતાની ખાતરીને બદલે જોખમ નોંધમાં જવાબદારી, અનિશ્ચિતતા અને નિવારણ લખો."
+      ],
+      "check": [
+        "Mark unverified assumptions and define review points before proceeding.",
+        "આગળ વધતાં પહેલાં અચકાસેલી ધારણાઓ અને સમીક્ષા મુદ્દા નોંધો."
+      ],
+      "references": [
+        "ipcc",
+        "lgd",
+        "crz"
+      ]
+    },
+    {
+      "chapter": 20,
+      "title": [
+        "Gujarat carbon economy roadmap 2030–2050",
+        "ગુજરાત કાર્બન અર્થતંત્ર માર્ગનકશો 2030–2050"
+      ],
+      "brief": [
+        "Long-term scenarios should compare measurable outcomes, not present targets as forecasts. Combine a dated baseline with alternative assumptions and periodically update indicators.",
+        "લાંબા ગાળાના દૃશ્યો માપી શકાય તેવા પરિણામોની સરખામણી કરે; લક્ષ્યોને આગાહી તરીકે રજૂ ન કરે. તારીખવાળી આધારરેખા સાથે વૈકલ્પિક ધારણા જોડો અને સૂચકાંક સમયાંતરે સુધારો."
+      ],
+      "check": [
+        "Do not publish an unsupported statewide carbon potential or income total.",
+        "પુરાવા વગર રાજ્યવ્યાપી કાર્બન ક્ષમતા કે આવકનો કુલ આંકડો જાહેર ન કરો."
+      ],
+      "references": [
+        "paris",
+        "worldcover",
+        "lgd",
+        "ipcc"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+name: GCO V8.6 source restoration and privacy gate
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'release/gco-v86-*.json'
+      - 'scripts/gco_build_v86_candidate.py'
+      - 'scripts/gco_privacy_triage.py'
+      - 'tests/test_gco_v86_*.py'
+      - '.github/workflows/gco-v86-review.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and check new allowlisted pages
+        run: |
+          python scripts/gco_build_v86_candidate.py --output build/gco-v86-candidate
+          python tests/test_gco_v86_static.py --output build/gco-v86-candidate
+      - name: All browser regressions and new interactions
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+          python tests/test_gco_v86_browser.py --output build/gco-v86-candidate --screenshots build/gco-v86-screenshots
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gco-v86-screenshots
+          path: build/gco-v86-screenshots/
+          if-no-files-found: warn
+          retention-days: 7
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gco-v86-educational-preview
+          path: build/gco-v86-candidate/
+          if-no-files-found: error
+          retention-days: 7
+  privacy-triage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bounded privacy indicator scan, no matched values
+        run: |
+          python scripts/gco_privacy_triage.py --self-test
+          python scripts/gco_privacy_triage.py --output build/gco-v86-privacy-summary.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: gco-v86-privacy-summary-only
+          path: build/gco-v86-privacy-summary.json
+          if-no-files-found: error
+          retention-days: 7

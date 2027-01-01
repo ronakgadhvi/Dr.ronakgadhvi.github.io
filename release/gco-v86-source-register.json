@@ -1,0 +1,1041 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2027-01-01",
+  "baselineCommit": "80b18913da1e901901a947d04ca7723e8d5182a8",
+  "baselineFiles": 330,
+  "priorRightsRegisterBlob": "3bce2d3c1db582bd0ed6bba47d456ebc517eeb64",
+  "priorClearanceBlob": "bce68b8a6a1138b469b50d31ed8c8a6509e9c250",
+  "groupCount": 21,
+  "groups": [
+    {
+      "id": "registry",
+      "title": [
+        "Berkeley registry database and legacy extracts",
+        "બર્કલી રજિસ્ટ્રી ડેટાબેઝ અને જૂના ઉતારા"
+      ],
+      "count": 12,
+      "priorDisposition": "aggregate-only"
+    },
+    {
+      "id": "roster",
+      "title": [
+        "LGD roster and local administrative codes",
+        "LGD યાદી અને સ્થાનિક વહીવટી કોડ"
+      ],
+      "count": 1,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "taluka",
+      "title": [
+        "Taluka vector boundaries",
+        "તાલુકાની વેક્ટર સીમાઓ"
+      ],
+      "count": 33,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "village",
+      "title": [
+        "Village and panchayat vector boundaries",
+        "ગામ અને ગ્રામ પંચાયત વેક્ટર સીમાઓ"
+      ],
+      "count": 66,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "adminjoin",
+      "title": [
+        "Administrative and demographic joins",
+        "વહીવટી અને વસ્તી સંયોજન"
+      ],
+      "count": 3,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "census",
+      "title": [
+        "Census 2011 Primary Census Abstract",
+        "વસ્તી ગણતરી 2011 પ્રાથમિક સાર"
+      ],
+      "count": 1,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "crz",
+      "title": [
+        "Coastal regulation GIS and derived screening",
+        "દરિયાકાંઠા નિયમન GIS અને ઉત્પન્ન તપાસ"
+      ],
+      "count": 5,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "crzempty",
+      "title": [
+        "Empty or unmatched coastal files",
+        "ખાલી અથવા મેળ ન ખાતી દરિયાકાંઠા ફાઇલો"
+      ],
+      "count": 5,
+      "priorDisposition": "exclude-empty"
+    },
+    {
+      "id": "worldmap",
+      "title": [
+        "WorldCover map and historical DataMeet mask",
+        "WorldCover નકશો અને જૂનું DataMeet આવરણ"
+      ],
+      "count": 8,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "env",
+      "title": [
+        "WorldCover village and district environmental screening",
+        "WorldCover ગામ અને જિલ્લા પર્યાવરણ તપાસ"
+      ],
+      "count": 35,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "worldhist",
+      "title": [
+        "Historical WorldCover screening",
+        "ઐતિહાસિક WorldCover તપાસ"
+      ],
+      "count": 1,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "csr",
+      "title": [
+        "CSR expenditure transcription",
+        "CSR ખર્ચના આંકડાની નકલ"
+      ],
+      "count": 1,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "energy",
+      "title": [
+        "Renewable energy statistics",
+        "નવીનીકરણીય ઊર્જા આંકડા"
+      ],
+      "count": 1,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "legacySource",
+      "title": [
+        "Legacy mixed research compilation",
+        "જૂનું મિશ્ર સંશોધન સંકલન"
+      ],
+      "count": 20,
+      "priorDisposition": "link-only"
+    },
+    {
+      "id": "withheld",
+      "title": [
+        "Legacy numerical extract under hold",
+        "સ્થગિત જૂનો આંકડાકીય ઉતારો"
+      ],
+      "count": 15,
+      "priorDisposition": "exclude-held"
+    },
+    {
+      "id": "original",
+      "title": [
+        "Original illustrative GCO research outputs",
+        "GCOના મૂળ ઉદાહરણાત્મક સંશોધન પરિણામ"
+      ],
+      "count": 7,
+      "priorDisposition": "original-review"
+    },
+    {
+      "id": "bibliography",
+      "title": [
+        "Bibliography and legal/source index",
+        "ગ્રંથસૂચિ અને કાનૂની/સ્ત્રોત યાદી"
+      ],
+      "count": 9,
+      "priorDisposition": "original-review"
+    },
+    {
+      "id": "doc",
+      "title": [
+        "Legacy chapter Word report",
+        "જૂનો પ્રકરણ Word અહેવાલ"
+      ],
+      "count": 1,
+      "priorDisposition": "exclude-held"
+    },
+    {
+      "id": "page",
+      "title": [
+        "Website page / mixed presentation",
+        "વેબસાઇટ પાનું / મિશ્ર રજૂઆત"
+      ],
+      "count": 66,
+      "priorDisposition": "original-review"
+    },
+    {
+      "id": "code",
+      "title": [
+        "Site code, style or presentation logic",
+        "સાઇટ કોડ, શૈલી કે રજૂઆત લોજિક"
+      ],
+      "count": 38,
+      "priorDisposition": "original-review"
+    },
+    {
+      "id": "metadata",
+      "title": [
+        "GCO documentation or audit metadata",
+        "GCO દસ્તાવેજ કે ઓડિટ મેટાડેટા"
+      ],
+      "count": 2,
+      "priorDisposition": "original-review"
+    }
+  ],
+  "sources": [
+    {
+      "id": "lgd",
+      "title": [
+        "LGD administrative directory",
+        "LGD વહીવટી ડિરેક્ટરી"
+      ],
+      "publisher": "Ministry of Panchayati Raj",
+      "edition": "Monthly catalogue, updated 17 Nov 2026",
+      "url": "https://data.gov.in/catalog/local-government-directory-lgd",
+      "status": "candidate",
+      "licence": "OGD/GODL route; verify each resource",
+      "use": [
+        "District/subdistrict/village/local-body codes; retain many-to-many jurisdiction links.",
+        "જિલ્લા, તાલુકા, ગામ અને સ્થાનિક સંસ્થાના કોડ; બહુ-થી-બહુ સંબંધ જાળવો."
+      ],
+      "gate": "Exact resource download/hash and four-record reconciliation; not boundary geometry.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "OGD/GODL માર્ગ; દરેક સંસાધન તપાસો",
+      "gateGu": "ચોક્કસ ડાઉનલોડ અને હૅશ, ચાર નોંધનો તફાવત તપાસો; આ ભૂમિતિ નથી."
+    },
+    {
+      "id": "lgd-gp",
+      "title": [
+        "LGD local bodies",
+        "LGD સ્થાનિક સંસ્થાઓ"
+      ],
+      "publisher": "Ministry of Panchayati Raj",
+      "edition": "16 Nov 2026 resource listing",
+      "url": "https://data.gov.in/resource/local-government-directory-lgd-local-bodies",
+      "status": "candidate",
+      "licence": "OGD/GODL route; verify resource",
+      "use": [
+        "Gram Panchayat directory; partial links are possible.",
+        "ગ્રામ પંચાયત યાદી; ગામના આંશિક જોડાણ શક્ય છે."
+      ],
+      "gate": "Confirm village-to-GP mapping fields and source date; no official group status inferred.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "OGD/GODL માર્ગ; સંસાધન તપાસો",
+      "gateGu": "ગામ–પંચાયત સંબંધના ક્ષેત્ર અને તારીખ ચકાસો; અધિકૃત સમૂહ દરજ્જો ન માનો."
+    },
+    {
+      "id": "pca",
+      "title": [
+        "Village and town Census 2011",
+        "ગામ અને શહેરની વસ્તી ગણતરી 2011"
+      ],
+      "publisher": "Registrar General and Census Commissioner, India",
+      "edition": "Census 2011",
+      "url": "https://data.gov.in/catalog/villagetown-wise-primary-census-abstract-2011-gujarat",
+      "status": "candidate",
+      "licence": "NDSAP catalogue; verify individual resource/download terms",
+      "use": [
+        "Historical population, workers and cultivators; never household-level identities.",
+        "ઐતિહાસિક વસ્તી, કામદારો અને ખેડૂતના સમૂહ આંકડા; વ્યક્તિગત ઓળખ નહીં."
+      ],
+      "gate": "Crosswalk historical districts/villages; no current population claim.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "NDSAP કેટલોગ; દરેક ડાઉનલોડની શરત તપાસો",
+      "gateGu": "ઐતિહાસિક જિલ્લા અને ગામના કોડ મેળવો; હાલની વસ્તીનો દાવો નહીં."
+    },
+    {
+      "id": "forest",
+      "title": [
+        "District forest cover — historical",
+        "જિલ્લાવાર વન આવરણ — ઐતિહાસિક"
+      ],
+      "publisher": "NITI Aayog / OGD",
+      "edition": "Gujarat 2013",
+      "url": "https://data.gov.in/catalog/district-wise-forest-cover",
+      "status": "candidate",
+      "licence": "NDSAP catalogue; verify exact resource",
+      "use": [
+        "Historical forest cover comparison, not legal forest land.",
+        "ઐતિહાસિક વન આવરણની સરખામણી; કાનૂની વન જમીન નહીં."
+      ],
+      "gate": "Verify exact Gujarat resource, units, boundary vintage; recent FSI data separate.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "NDSAP કેટલોગ; ચોક્કસ સંસાધન તપાસો",
+      "gateGu": "ગુજરાતનો ચોક્કસ સંસાધન, એકમ અને સીમા વર્ષ ચકાસો; તાજેતરનો FSI ડેટા અલગ."
+    },
+    {
+      "id": "vahan",
+      "title": [
+        "Vehicle registrations by RTO",
+        "RTO પ્રમાણે વાહન નોંધણી"
+      ],
+      "publisher": "Ministry of Road Transport and Highways",
+      "edition": "28 Dec 2026 listing update",
+      "url": "https://data.gov.in/resource/stateut-wise-rto-wise-and-maker-wise-count-vehicles",
+      "status": "candidate",
+      "licence": "NDSAP catalogue, open resource listed",
+      "use": [
+        "RTO-based vehicle counts, not direct emissions or district counts.",
+        "RTO આધારિત વાહન ગણતરી; સીધા ઉત્સર્જન કે જિલ્લા આંકડા નહીં."
+      ],
+      "gate": "Exact period, RTO-to-district crosswalk and stock/flow definition required.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "NDSAP કેટલોગ; ખુલ્લો સંસાધન દર્શાવેલ",
+      "gateGu": "ચોક્કસ સમય, RTO–જિલ્લા મેળ અને કુલ/નવી નોંધણી વ્યાખ્યા જરૂરી."
+    },
+    {
+      "id": "energy",
+      "title": [
+        "Renewable energy capacity added",
+        "નવીનીકરણીય ઊર્જા ક્ષમતા ઉમેરો"
+      ],
+      "publisher": "Rajya Sabha / OGD",
+      "edition": "2021–22 to 2024–25 catalogue title",
+      "url": "https://data.gov.in/resource/stateut-wise-details-total-renewable-energy-capacity-added-2021-22-2024-25",
+      "status": "candidate",
+      "licence": "OGD resource; verify exact table",
+      "use": [
+        "State-level additions; not plant locations or current stock.",
+        "રાજ્ય સ્તરે ક્ષમતા ઉમેરો; પ્લાન્ટ સ્થાન કે હાલની કુલ ક્ષમતા નહીં."
+      ],
+      "gate": "Title/field year discrepancy, unit, technology and stock vs addition check.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "OGD સંસાધન; ચોક્કસ કોષ્ટક તપાસો",
+      "gateGu": "શીર્ષક અને ક્ષેત્રના વર્ષનો તફાવત, એકમ, ટેકનોલોજી અને કુલ/ઉમેરો ચકાસો."
+    },
+    {
+      "id": "csr",
+      "title": [
+        "CSR spending by top 500 companies",
+        "ટોચની 500 કંપનીઓનો CSR ખર્ચ"
+      ],
+      "publisher": "OGD / parliamentary data",
+      "edition": "2018–19 to 2020–21",
+      "url": "https://data.gov.in/resource/stateuts-wise-and-year-wise-corporate-social-responsibility-csr-expenditure-top-500",
+      "status": "candidate",
+      "licence": "OGD resource; verify licence and table",
+      "use": [
+        "Historical state-level subset; not all CSR expenditure.",
+        "ઐતિહાસિક રાજ્ય સ્તરનો મર્યાદિત સમૂહ; સમગ્ર CSR ખર્ચ નહીં."
+      ],
+      "gate": "Find district-level and full 10-year coverage separately; don't substitute.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "OGD સંસાધન; લાઇસન્સ અને કોષ્ટક ચકાસો",
+      "gateGu": "જિલ્લાવાર અને સંપૂર્ણ દસ વર્ષનો ડેટા અલગ શોધો; આ તેનો વિકલ્પ નથી."
+    },
+    {
+      "id": "berkeley",
+      "title": [
+        "Voluntary Registry Offsets Database",
+        "સ્વૈચ્છિક રજિસ્ટ્રી ઑફસેટ ડેટાબેઝ"
+      ],
+      "publisher": "Berkeley Carbon Trading Project",
+      "edition": "v2026-10",
+      "url": "https://gspp.berkeley.edu/berkeley-carbon-trading-project/offsets-database",
+      "status": "candidate",
+      "licence": "CC BY 4.0 stated by publisher",
+      "use": [
+        "Six-registry harmonized project/issuance/retirement analysis; not official site boundaries.",
+        "છ રજિસ્ટ્રીના સમન્વિત પ્રોજેક્ટ, ઇશ્યુઅન્સ અને રિટાયરમેન્ટ વિશ્લેષણ; અધિકૃત સ્થળ સીમા નહીં."
+      ],
+      "gate": "Independently obtain exact workbook/hash, record-level provenance, third-party rights, no title-only Gujarat proof.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "પ્રકાશક મુજબ CC BY 4.0",
+      "gateGu": "ચોક્કસ વર્કબુક અને હૅશ સ્વતંત્ર રીતે મેળવો, રેકોર્ડનું મૂળ અને તૃતીય પક્ષના હકો તપાસો; માત્ર શીર્ષકથી ગુજરાતનું સ્થળ સાબિત નહીં."
+    },
+    {
+      "id": "worldcover",
+      "title": [
+        "ESA WorldCover land cover",
+        "ESA WorldCover જમીન આવરણ"
+      ],
+      "publisher": "ESA WorldCover consortium",
+      "edition": "2021 v200 (10 m product)",
+      "url": "https://esa-worldcover.org/en/data-access",
+      "status": "candidate",
+      "licence": "CC BY 4.0; required attribution",
+      "use": [
+        "Land-cover classes and dated analyses; not land ownership or eligibility.",
+        "જમીન આવરણના વર્ગો અને તારીખવાળું વિશ્લેષણ; માલિકી કે પાત્રતા નહીં."
+      ],
+      "gate": "Exact tile hashes, boundary licence and spatial validation; 2020 vs 2021 algorithm differences.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "CC BY 4.0; જરૂરી ઉલ્લેખ",
+      "gateGu": "ચોક્કસ ટાઇલ હૅશ, સીમા લાઇસન્સ અને ભૂસ્થાનિક માન્યતા; 2020 અને 2021ની વિધિ અલગ છે."
+    },
+    {
+      "id": "soi",
+      "title": [
+        "Survey of India village boundaries",
+        "ભારતીય સર્વેક્ષણ ગામની સીમાઓ"
+      ],
+      "publisher": "Survey of India",
+      "edition": "2024 archive under review",
+      "url": "https://surveyofindia.gov.in/pages/village-boundary-data-base-of-entire-india",
+      "status": "reference",
+      "licence": "Public download does not establish unrestricted redistribution",
+      "use": [
+        "Official boundary acquisition route; no geometry in preview.",
+        "અધિકૃત સીમા મેળવવાનો માર્ગ; પૂર્વદર્શનમાં ભૂમિતિ નથી."
+      ],
+      "gate": "Product terms, accuracy, India storage rules, code crosswalk, topology, current geography.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "જાહેર ડાઉનલોડ એટલે અમર્યાદિત પુનર્વિતરણ નહીં",
+      "gateGu": "ઉત્પાદન શરતો, ચોકસાઈ, ભારતમાં સંગ્રહ નિયમો, કોડ મેળ અને ભૂમિતિ તથા હાલની ભૂગોળ તપાસો."
+    },
+    {
+      "id": "crz",
+      "title": [
+        "Coastal zone management plans",
+        "દરિયાકાંઠા વિસ્તાર વ્યવસ્થાપન યોજના"
+      ],
+      "publisher": "NCSCM / MoEFCC",
+      "edition": "Applicable approved edition to establish",
+      "url": "https://ncscm.res.in/czmp/",
+      "status": "reference",
+      "licence": "No geometry redistribution licence established",
+      "use": [
+        "Official context for coastal screening; do not determine parcel CRZ class.",
+        "દરિયાકાંઠાની તપાસ માટે અધિકૃત સંદર્ભ; જમીનનો CRZ વર્ગ નક્કી ન કરવો."
+      ],
+      "gate": "Signed district approval, exact map edition and permission.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "ભૂમિતિ પુનર્વિતરણનું લાઇસન્સ સ્થાપિત નથી",
+      "gateGu": "સહીવાળી જિલ્લાવાર મંજૂરી, નકશાની આવૃત્તિ અને પરવાનગી."
+    },
+    {
+      "id": "iges",
+      "title": [
+        "IGES CDM historical database",
+        "IGES CDM ઐતિહાસિક ડેટાબેઝ"
+      ],
+      "publisher": "IGES",
+      "edition": "v13.7, Feb 2025",
+      "url": "https://www.iges.or.jp/en/pub/iges-cdm-project-database/en",
+      "status": "reference",
+      "licence": "Use with attribution stated; copyrights reserved",
+      "use": [
+        "Research lead for historical CDM learning, no copied rows.",
+        "ઐતિહાસિક CDM અભ્યાસનો સંદર્ભ; રેકોર્ડની નકલ નહીં."
+      ],
+      "gate": "Clarify exact redistribution, commercial and derivative terms; reconcile conversions.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "ઉલ્લેખ સાથે ઉપયોગ જણાવેલ; કૉપિરાઇટ અનામત",
+      "gateGu": "ચોક્કસ પુનર્વિતરણ, વ્યાપારી અને રૂપાંતર શરતો સ્પષ્ટ કરો; રૂપાંતર સરખાવો."
+    },
+    {
+      "id": "carbonplan",
+      "title": [
+        "CarbonPlan OffsetsDB",
+        "CarbonPlan ઑફસેટ્સ ડેટાબેઝ"
+      ],
+      "publisher": "CarbonPlan",
+      "edition": "May 2026 methods update",
+      "url": "https://carbonplan.org/research/offsets-db-methods",
+      "status": "reference",
+      "licence": "MIT code; data terms separate",
+      "use": [
+        "Methods reference, no registry data imported.",
+        "પદ્ધતિનો સંદર્ભ; રજિસ્ટ્રી ડેટા આયાત નહીં."
+      ],
+      "gate": "Inspect data terms per registry.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "MIT કોડ; ડેટાની શરતો અલગ",
+      "gateGu": "દરેક રજિસ્ટ્રીની ડેટા શરતો તપાસો."
+    },
+    {
+      "id": "ipcc",
+      "title": [
+        "IPCC greenhouse gas inventory guidance",
+        "IPCC ગ્રીનહાઉસ ગેસ સૂચિ માર્ગદર્શન"
+      ],
+      "publisher": "IPCC TFI",
+      "edition": "2019 Refinement",
+      "url": "https://www.ipcc-nggip.iges.or.jp/guidelines/2019rf",
+      "status": "reference",
+      "licence": "Reference only; no reproduced texts or factors",
+      "use": [
+        "Scientific method framing; not crediting methodology or issuance.",
+        "વૈજ્ઞાનિક પદ્ધતિનો આધાર; ક્રેડિટ પદ્ધતિ કે ઇશ્યુઅન્સ નહીં."
+      ],
+      "gate": "Validate factors, units, uncertainty and source terms before import.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "માત્ર સંદર્ભ; લખાણ કે ગુણાંકની નકલ નહીં",
+      "gateGu": "આયાત પહેલાં ગુણાંક, એકમ, અનિશ્ચિતતા અને સ્ત્રોત શરતો ચકાસો."
+    },
+    {
+      "id": "kyoto",
+      "title": [
+        "Kyoto Protocol",
+        "ક્યોટો પ્રોટોકોલ"
+      ],
+      "publisher": "UNFCCC",
+      "edition": "1997 treaty",
+      "url": "https://unfccc.int/resource/docs/convkp/kpeng.html",
+      "status": "reference",
+      "licence": "Citation only",
+      "use": [
+        "Historical treaty context.",
+        "ઐતિહાસિક સંધિનો સંદર્ભ."
+      ],
+      "gate": "No registry content or reproduced text.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "માત્ર સંદર્ભ",
+      "gateGu": "રજિસ્ટ્રી સામગ્રી કે લખાણની નકલ નહીં."
+    },
+    {
+      "id": "cdm",
+      "title": [
+        "Clean Development Mechanism",
+        "સ્વચ્છ વિકાસ વ્યવસ્થા"
+      ],
+      "publisher": "UNFCCC",
+      "edition": "Kyoto mechanism",
+      "url": "https://unfccc.int/process-and-meetings/the-kyoto-protocol/mechanisms-under-the-kyoto-protocol/the-clean-development-mechanism",
+      "status": "reference",
+      "licence": "Citation only",
+      "use": [
+        "Distinguish project registration from issuance.",
+        "પ્રોજેક્ટ નોંધણી અને ઇશ્યુઅન્સ અલગ રાખો."
+      ],
+      "gate": "No copied project records.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "માત્ર સંદર્ભ",
+      "gateGu": "પ્રોજેક્ટ રેકોર્ડની નકલ નહીં."
+    },
+    {
+      "id": "paris",
+      "title": [
+        "Paris Agreement",
+        "પેરિસ કરાર"
+      ],
+      "publisher": "UNFCCC",
+      "edition": "2015 treaty",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement",
+      "status": "reference",
+      "licence": "Citation only",
+      "use": [
+        "Climate governance and NDC context.",
+        "જલવાયુ શાસન અને NDC સંદર્ભ."
+      ],
+      "gate": "Do not conflate NDC with offsets.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "માત્ર સંદર્ભ",
+      "gateGu": "NDC અને ઑફસેટને એક ન ગણો."
+    },
+    {
+      "id": "article6",
+      "title": [
+        "Article 6 of Paris Agreement",
+        "પેરિસ કરારની કલમ 6"
+      ],
+      "publisher": "UNFCCC",
+      "edition": "Current mechanism reference",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement/article6",
+      "status": "reference",
+      "licence": "Citation only",
+      "use": [
+        "International cooperation context.",
+        "આંતરરાષ્ટ્રીય સહકારનો સંદર્ભ."
+      ],
+      "gate": "Verify authorisation and accounting rules at project date.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "માત્ર સંદર્ભ",
+      "gateGu": "પ્રોજેક્ટની તારીખે અધિકૃતિ અને હિસાબ નિયમો તપાસો."
+    },
+    {
+      "id": "bee",
+      "title": [
+        "India Carbon Market",
+        "ભારતનું કાર્બન બજાર"
+      ],
+      "publisher": "Bureau of Energy Efficiency",
+      "edition": "Current homepage; procedure separately reviewed",
+      "url": "https://beeindia.gov.in/",
+      "status": "reference",
+      "licence": "Conflicting copyright/website terms; written permission for copying",
+      "use": [
+        "Education on pathways without provider document extracts.",
+        "પુરવઠાકર્તાના દસ્તાવેજની નકલ વગર માર્ગોનો અભ્યાસ."
+      ],
+      "gate": "Check applicable official notifications; no methodology replication.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "કૉપિરાઇટ અને વેબસાઇટ શરતોમાં તફાવત; નકલ માટે લેખિત મંજૂરી",
+      "gateGu": "અધિકૃત લાગુ જાહેરનામાં તપાસો; પદ્ધતિની નકલ નહીં."
+    },
+    {
+      "id": "godl",
+      "title": [
+        "Government Open Data Licence – India",
+        "ભારત સરકાર ખુલ્લા ડેટાનું લાઇસન્સ"
+      ],
+      "publisher": "MeitY",
+      "edition": "Gazette 13 Feb 2017",
+      "url": "https://www.meity.gov.in/static/uploads/2024/02/Gazette-Notification_OpenDataLicense_13.02.2017.pdf",
+      "status": "reference",
+      "licence": "Licence text reference; not universal permission",
+      "use": [
+        "Licence framework for covered non-sensitive data.",
+        "લાગુ બિનસંવેદનશીલ ડેટા માટે લાઇસન્સ માળખું."
+      ],
+      "gate": "Confirm each resource covered, attribution and exclusions.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "લાઇસન્સનો સંદર્ભ; સર્વગ્રાહી મંજૂરી નહીં",
+      "gateGu": "દરેક સંસાધનનો સમાવેશ, ઉલ્લેખ અને બાકાત શરતો ચકાસો."
+    },
+    {
+      "id": "dst",
+      "title": [
+        "Geospatial data guidelines",
+        "ભૂસ્થાનિક ડેટા માર્ગદર્શિકા"
+      ],
+      "publisher": "Department of Science and Technology",
+      "edition": "15 Feb 2021",
+      "url": "https://dst.gov.in/sites/default/files/Final%20Approved%20Guidelines%20on%20Geospatial%20Data.pdf",
+      "status": "reference",
+      "licence": "Regulatory reference, not product-specific licence",
+      "use": [
+        "Map publication and geospatial accuracy/storage compliance framework.",
+        "નકશા પ્રકાશન અને ભૂસ્થાનિક ચોકસાઈ/સંગ્રહ અનુપાલનનો આધાર."
+      ],
+      "gate": "Determine accuracy, domestic hosting and negative-list obligations.",
+      "checked": "2027-01-01",
+      "bytesRetrieved": false,
+      "rawPublish": false,
+      "professionalPublish": false,
+      "licenceGu": "નિયમન સંદર્ભ; ઉત્પાદનનું ચોક્કસ લાઇસન્સ નહીં",
+      "gateGu": "ચોકસાઈ, ભારતમાં હોસ્ટિંગ અને પ્રતિબંધિત વિશેષતાઓની ફરજ નક્કી કરો."
+    }
+  ],
+  "programmeScope": {
+    "priorIssueCount": 42,
+    "observedRows": 43,
+    "uniqueNames": 43,
+    "rosterBlob": "55fa0c8d93d42960697788bca0a07f92ce22f6a5",
+    "note": "Candidate names only; entries are not a census of active registries or accepted methodologies."
+  },
+  "programmes": [
+    {
+      "name": "Verra VCS",
+      "status": "restricted",
+      "finding": "Direct extraction, analysis and republishing require written permission; homepage-only linking terms.",
+      "evidence": "https://verra.org/verra-website-terms-and-conditions-of-use/",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Gold Standard",
+      "status": "restricted",
+      "finding": "Crawling/scraping prohibited; no universal reuse grant.",
+      "evidence": "https://www.goldstandard.org/terms-and-conditions",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Puro Standard",
+      "status": "restricted",
+      "finding": "Website reproduction or distribution requires consent except specified public documents.",
+      "evidence": "https://puro.earth/legal-notice/",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Isometric",
+      "status": "conditional",
+      "finding": "Protocols/modules CC BY-NC-ND; no distributed adaptation/translation or commercial reuse without consent.",
+      "evidence": "https://isometric.com/terms",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "ACR",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Climate Action Reserve",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Plan Vivo",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Global Carbon Council",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "ART TREES",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "BioCarbon Standard",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Rainbow",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Cercarbono",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Social Carbon",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Article 6.4",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Universal Carbon Registry (UCR)",
+      "status": "unresolved-reviewed",
+      "finding": "Registry and privacy terms identified; public dataset redistribution not established.",
+      "evidence": "https://www.ucarbonregistry.io/PrivacyPolicy",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "India CCTS",
+      "status": "unresolved-reviewed",
+      "finding": "BEE copyright page and broader policy conflict; seek written permission before reproducing.",
+      "evidence": "https://www.beeindia.gov.in/show_content.php?lang=1&level=0&lid=775&ls_id=940",
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Equitable Earth",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "UNFCCC CDM",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Joint Implementation",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Japan JCM",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Australia ACCU",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "China CCER",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Japan J-Credit",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Korea offset mechanism",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Thailand T-VER",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Thailand Premium T-VER",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "UK Woodland Carbon Code",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "UK Peatland Code",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "EU CRCF",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Canada federal offset system",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Alberta emission offsets",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "California compliance offsets",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Washington offsets",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "RGGI offsets",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Saudi GCOM",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Indonesia carbon mechanism",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "South Africa carbon offset system",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Taiwan offset mechanism",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Chile offset system",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Colombia domestic offset framework",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Switzerland offset mechanism",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Spain carbon footprint registry",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    },
+    {
+      "name": "Portugal voluntary carbon market",
+      "status": "unreviewed-held",
+      "finding": "Specific publication/translation/commercial terms not verified in this pass.",
+      "evidence": null,
+      "rawPublish": false,
+      "professionalPublish": false
+    }
+  ],
+  "releaseApproved": false,
+  "rawAssetsCleared": 0,
+  "policy": "Metadata inventory and source leads only; no original source dataset copied, no rights clearance, no automatic release or commercial use."
+}
