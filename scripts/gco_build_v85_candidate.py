@@ -42,6 +42,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .gco-site-links a{font-size:13px;line-height:1.5;display:block;padding:8px 11px;text-decoration:none;color:#234b3a;border-radius:8px;border:1px solid transparent}
 .gco-site-links a[aria-current="page"]{color:#153b2c;background:#e1eddc;border-color:#cadbc4;font-weight:700}
 .gco-site-links a:hover{background:#edf4eb}
+header a.gco-held-link,header a[href^="availability.html"]{color:#f5d7a6!important;text-decoration:underline dotted!important}
+header nav{gap:8px 16px!important}
+header nav a{font-size:15px}
+.gco-language-choice .gco-language-caption{color:#405947;font-size:12px;line-height:1.5}
 .gco-language-choice{display:flex;gap:5px;flex-wrap:wrap;align-items:center}
 .gco-language-choice button{background:#fff;color:#234b3a;border:1px solid #bacabb;border-radius:7px;padding:6px 10px;font-size:13px;cursor:pointer}
 .gco-language-choice button[aria-pressed="true"]{background:#164d3d;color:white;border-color:#164d3d}
@@ -69,7 +73,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .gco-held-link{color:#78552b!important;text-decoration:underline dotted}
 .gco-cite-panel{overflow-wrap:anywhere}
 [lang="gu"]{letter-spacing:0}
-@media(max-width:720px){.gco-site-nav{padding:12px 4%;gap:10px}.gco-site-links{margin-left:0;flex-basis:100%;gap:3px}.gco-site-links a{padding:7px 9px;font-size:12px}.gco-home-main .gco-modules{grid-template-columns:1fr;gap:12px}.gco-home-main .gco-module{padding:19px}.gco-home-header h1{letter-spacing:-.02em}}
+@media(max-width:720px){.gco-site-nav{padding:12px 4%;gap:10px}.gco-site-links{margin-left:0;flex-basis:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.gco-site-links a{padding:7px 5px;font-size:12px;line-height:1.35;text-align:center;min-height:44px;overflow-wrap:anywhere}.gco-site-links a span{display:block}.gco-site-links a span[lang="gu"]{font-size:11px}.gco-language-choice{margin-top:0}.gco-preview-note{font-size:12px}.gco-home-main .gco-modules{grid-template-columns:1fr;gap:12px}.gco-home-main .gco-module{padding:19px}.gco-home-header h1{letter-spacing:-.02em}}
 @media print{.gco-site-nav,.gco-preview-note,.gco-skip{display:none!important}}
 """
 
@@ -92,9 +96,9 @@ document.addEventListener('DOMContentLoaded',()=>{
  const symbol=b('span','gco-site-mark','GCO');symbol.setAttribute('aria-hidden','true');
  const brandText=b('span');brandText.append(b('strong','','Gujarat Carbon Observatory'),b('small','','ગુજરાત કાર્બન ઓબ્ઝર્વેટરી'));brandText.lastChild.lang='gu';
  brand.append(symbol,brandText);navigation.append(brand);
- const group=b('div','gco-site-links');for(const [f,en,gu] of links){const a=b('a');const enText=b('span','',en);enText.lang='en';const guText=b('span','',' / '+gu);guText.lang='gu';a.append(enText,guText);a.href=f;a.dataset.file=f;if(f===current)a.setAttribute('aria-current','page');group.append(a)}navigation.append(group);
+ const group=b('div','gco-site-links');for(const [f,en,gu] of links){const a=b('a');const enText=b('span','',en);enText.lang='en';const guText=b('span','',gu);guText.lang='gu';a.append(enText,document.createTextNode(' '),guText);a.href=f;a.dataset.file=f;if(f===current)a.setAttribute('aria-current','page');group.append(a)}navigation.append(group);
  const choices=b('div','gco-language-choice');
- if(!nativeSwitch){choices.setAttribute('aria-label','Navigation language / વિભાગોની ભાષા');
+ if(!nativeSwitch){choices.setAttribute('aria-label','Tool language / સાધનની ભાષા');choices.append(b('span','gco-language-caption','Tool language / સાધનની ભાષા'));
  for(const [code,label] of [['en','English'],['gu','ગુજરાતી']]){const button=b('button','',label);button.type='button';button.dataset.lang=code;button.lang=code;button.title='Choose language for the learning tools / અભ્યાસ સાધનોની ભાષા પસંદ કરો';button.addEventListener('click',()=>{preferred=code;updateNav();});choices.append(button)}navigation.append(choices)}
  // Keep language in links only. No client-side storage, visitor data or query forwarding.
  function updateNav(){

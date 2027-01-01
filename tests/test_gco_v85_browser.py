@@ -73,6 +73,8 @@ def run(output,screenshots):
                 page.locator('.gco-language-choice button[data-lang="gu"]').click()
                 check(page.locator('.gco-site-links a[data-file="learn.html"]').get_attribute('href')=='learn.html?lang=gu','navigation language preference lost')
                 page.locator('.gco-site-links a[data-file="learn.html"]').click()
+                page.wait_for_url('**/learn.html?lang=gu')
+                page.wait_for_function("document.documentElement.lang==='gu'")
                 check(page.locator('html').get_attribute('lang')=='gu','Gujarati navigation handoff failed')
                 page.locator('#lang').click()
                 check(page.locator('html').get_attribute('lang')=='en','English navigation toggle failed')
