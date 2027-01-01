@@ -155,12 +155,16 @@ def run(output,screenshots):
                 check(page.evaluate('window.__printTriggered===true'),'PDF print action missing')
                 page.emulate_media(media='print')
                 check(page.locator('.gco-print-mark').is_visible(),'print watermark missing')
+                check(not page.locator('.gco-print-top').is_visible() and not page.locator('.gco-print-bottom').is_visible(),'fixed print metadata overlaps')
+                check(page.locator('#printReport .print-citation').count()==8,'in-flow citations missing')
                 check(page.locator('#printReport .print-doc').count()==8,'PDF worksheet pack incomplete')
                 pdf=page.pdf(path=str(screenshots/f'{w}-worksheet-pack.pdf'),format='A4',print_background=True)
                 check(pdf.startswith(b'%PDF') and len(pdf)>10000,'PDF generation failed')
                 from pypdf import PdfReader
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
+                extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
+                check('V8.10 educational release candidate' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')
