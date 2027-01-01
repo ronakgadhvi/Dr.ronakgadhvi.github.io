@@ -1,0 +1,33 @@
+{
+  "stage": "V8.4.5",
+  "mode": "fail-closed",
+  "public": {
+    "enabledForProduction": false,
+    "previewOnly": true,
+    "build": "scripts/gco_build_public_candidate.py",
+    "assetDisposition": "release/gco-v843-review-final.json",
+    "allowRawSources": false,
+    "allowProductionDeploy": false,
+    "allowExternalRuntimeDependencies": false
+  },
+  "professional": {
+    "enabled": false,
+    "allowPayment": false,
+    "allowClientSidePaywall": false,
+    "allowRedistributionWithoutAssetPermission": false,
+    "requirements": ["server-side authorization", "asset-specific commercial rights", "privacy and billing review", "separate managed hosting"]
+  },
+  "private": {
+    "importToPublicRepository": false,
+    "serveToBrowser": false,
+    "retention": "authorized sources only, access and retention terms apply",
+    "note": "Private workspace and source archives are not public or professional deliverables."
+  },
+  "releaseHold": {
+    "issue": 21,
+    "productionMerge": false,
+    "productionPublish": false,
+    "historicalPublicRepositoryAuditRequired": true,
+    "note": "A preview allowlist does not make pre-existing public Git history private, and noindex is not access control."
+  }
+}

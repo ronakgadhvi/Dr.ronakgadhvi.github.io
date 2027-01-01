@@ -1,0 +1,26 @@
+12 lessons; 117 activity-stage checklists; 8 worksheets/51 prompts; 7 numeric formulas; attributed bilingual export: PASS
+{
+  "result": "PASS",
+  "files": 17,
+  "htmlDependenciesChecked": 107,
+  "javascriptSyntaxChecks": 9,
+  "outputSHA256": {
+    "about.html": "986864476c0311a21800f7b787cd92a787c9d5f309f5e9de49d064fdd1cc35f6",
+    "availability.html": "bfb91a25006839b45c3aef15356aaec4cbafb0da5be418273229b53c88534411",
+    "calculators.html": "aba58015c14623010fd5becd1997a000ca3f06f21f3149103bcf4d25f0293175",
+    "candidate.css": "fa0959a58be6599560a001d9753ddbc41f5cade479d39ee19b4e4047680ad942",
+    "candidate.js": "e27188558705c4ec621cead250e241994ac4a5971b651d2a72b09b855f51db1a",
+    "carbon-academy-data.js": "12df9cbc7baf4ea3aa475e495a0e4ec6530baecfe0ee6d8763e48bfaa8dfa09e",
+    "data-rights.html": "8c08f53c11f944938de91e7d9c71036ee9e21a79cff272a17853a1529bb257b3",
+    "documentation-toolkit-data.js": "1806ab1bfccc56a782b17dc7ba9b781f1d3b128a1b568610e18c1c7881035a50",
+    "documentation-toolkit.html": "d7e35abfe43a7350d2842a823bcda05be50ed765e330e16d785c8cd7911cea3d",
+    "download-rights.html": "761dbff62e328958d3e3655757a7528b2208fcad8257c50047efe2cd3248abd9",
+    "gco-attribution.css": "fdf3667169f0cc39479ce31eb16de1d3dff22106392ae0e8d32c83574f251d6c",
+    "gco-attribution.js": "c7201926d4c752560ae4519e9a84e0e605602bdcc9889aadd324340562c65ef8",
+    "gco.css": "c140ddd2a2e28701e9eb1c33e87846b548f6340a29386907807a3c3d84a87c0f",
+    "index.html": "2cdab5577f578ec8a3228335a46891b9339c47022392eb9e6047ed13fe9e0b45",
+    "learn.html": "4e30f9204adef5a1c0781a400e42d5d945a18ab061bb3a623c6460afa19030a9",
+    "project-roadmap-data.js": "7ed829c10406448d91151c906b1113def2cae4c9ccbe8decad319ab2ba419a73",
+    "project-roadmap.html": "5f77ca25c91c9cf212187112293cee65231116c359d7a344494184a2ded8a2c2"
+  }
+}
