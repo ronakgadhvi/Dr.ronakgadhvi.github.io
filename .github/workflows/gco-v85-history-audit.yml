@@ -1,0 +1,31 @@
+name: GCO public history metadata audit
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'scripts/gco_audit_reachable_history.py'
+      - '.github/workflows/gco-v85-history-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reachable-history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Inventory reachable Git metadata only
+        run: python scripts/gco_audit_reachable_history.py --output build/gco-history-audit.json
+      - name: Upload aggregate report, not source files
+        uses: actions/upload-artifact@v4
+        with:
+          name: gco-v85-reachable-history-metadata
+          path: build/gco-history-audit.json
+          if-no-files-found: error
+          retention-days: 7
