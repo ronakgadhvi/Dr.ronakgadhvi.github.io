@@ -1,0 +1,37 @@
+name: GCO V8.9.1 private map QA (fictional data only)
+on:
+  push:
+    branches: [gco-v8-home]
+    paths:
+      - 'private-atlas/v891/**'
+      - 'scripts/gco_v891_*.py'
+      - 'tests/test_gco_v891_*'
+      - '.github/workflows/gco-v891-private-map.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fictional-browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate template and pure map math
+        run: |
+          python -m py_compile scripts/gco_v891_validate_display_geometry.py scripts/gco_v891_assemble_private.py tests/test_gco_v891_browser.py
+          node --check private-atlas/v891/atlas.js
+          node tests/test_gco_v891_map_core.cjs
+          test ! -e private-atlas/v891/gco-private-data.js
+          test ! -e private-atlas/v891/gco-private-soi.js
+          test ! -e private-atlas/v891/gco-private-nwdp.js
+      - name: Install browser test dependencies
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test fictional pixels, click drilldown, zoom, Gujarati and directory
+        run: python tests/test_gco_v891_browser.py

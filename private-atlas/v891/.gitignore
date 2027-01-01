@@ -1,0 +1,16 @@
+# Generated private datasets and audit output: never commit these.
+gco-private-data.js
+*-private.json
+*.zip
+*.rar
+*.shp
+*.shx
+*.dbf
+*.prj
+*.sbn
+*.sbx
+*.geojson
+*.gpkg
+*.xls
+*.xlsx
+gco-private-*.js
