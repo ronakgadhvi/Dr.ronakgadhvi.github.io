@@ -52,10 +52,16 @@ def main():
                 page.locator('#zoomIn').click();check('1.5' in page.locator('#zoomLevel').inner_text(),'zoom')
                 page.locator('#fitMap').click()
                 # Three clicks in a known polygon's interior perform district→taluka→village drilldown.
-                for _ in range(3):
+                for stage in range(3):
                     box=page.locator('#map').bounding_box()
-                    xy=page.locator('#map').evaluate('''c=>{const w=c.width,h=c.height,a=c.getContext("2d").getImageData(0,0,w,h).data;for(let y=Math.floor(h*.50);y<h-6;y++)for(let x=8;x<w*.49;x++){const i=4*(y*w+x);if(a[i]===113&&a[i+1]===183&&a[i+2]===160&&a[i+3]===255)return {x:x/w,y:y/h}}return null}''')
-                    check(xy is not None,'fictional interior');page.locator('#map').click(position={'x':xy['x']*box['width'],'y':xy['y']*box['height']})
+                    xy=page.locator('#map').evaluate('''c=>{const w=c.width,h=c.height,a=c.getContext("2d").getImageData(0,0,w,h).data;let sx=0,sy=0,n=0;for(let y=0;y<h;y++)for(let x=0;x<w;x++){const i=4*(y*w+x);if(a[i]===113&&a[i+1]===183&&a[i+2]===160&&a[i+3]===255){sx+=x;sy+=y;n++}}return n?{x:sx/n/w,y:sy/n/h}:null}''')
+                    check(xy is not None,'fictional interior')
+                    pos={'x':xy['x']*box['width'],'y':xy['y']*box['height']}
+                    page.locator('#map').hover(position=pos)
+                    check('Alpha' in page.locator('#tip').inner_text(),f'polygon hover stage {stage}: '+page.locator('#tip').inner_text())
+                    page.locator('#map').click(position=pos)
+                    expected=['Fictional North','Demo A','Alpha'][stage]
+                    check(expected in page.locator('#mapContext').inner_text(),f'polygon stage {stage}: '+page.locator('#mapContext').inner_text())
                 check('Alpha' in page.locator('#detail').inner_text(),'polygon drilldown')
                 page.locator('#focusVillage').click();check('Alpha' in page.locator('#mapContext').inner_text(),'focused village')
                 page.locator('#detail button').click();check('Group Gram Panchayat candidate' in page.locator('#detail').inner_text(),'group relationship')
