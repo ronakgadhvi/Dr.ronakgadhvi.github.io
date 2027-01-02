@@ -10,5 +10,8 @@ document.addEventListener('DOMContentLoaded',()=>{
  }
  if(button)button.addEventListener('click',()=>{gu=!gu;redraw()});
  if(q)q.addEventListener('input',redraw);if(status)status.addEventListener('change',redraw);if(gp)gp.addEventListener('change',redraw);
- redraw();
+ function revealChapter(){const hash=location.hash.slice(1);if(/^chapter-\d{2}$/.test(hash)&&q){const card=document.getElementById(hash);if(card&&card.hidden){q.value="";redraw();}if(card)card.scrollIntoView({block:"start"});}}
+ window.addEventListener("hashchange",revealChapter);
+ document.querySelectorAll("#chapter-index a").forEach(a=>a.addEventListener("click",()=>{if(q){q.value="";redraw();}}));
+ redraw();revealChapter();
 });
