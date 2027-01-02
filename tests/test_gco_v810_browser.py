@@ -19,8 +19,8 @@ def run(output,screenshots):
     all_pages=sorted(output.glob('*.html'))
     pages=[p for p in all_pages if 'candidate.js' in p.read_text()]
     held=[p for p in all_pages if p not in pages]
-    assert len(pages)==15 and len(held)==44
-    assert len(list(output.iterdir()))==78
+    assert len(pages)==17 and len(held)==42
+    assert len(list(output.iterdir()))==81
     assert not any(p.suffix not in ('.html','.css','.js','.ttf','.txt') for p in output.iterdir())
     class Handler(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*args):pass
@@ -70,10 +70,10 @@ def run(output,screenshots):
                     check(page.evaluate('localStorage.length===0 && sessionStorage.length===0'), 'unexpected browser storage')
                     check(not ctx.cookies(),'unexpected cookies')
                     check(page.locator('.gco-site-nav').count()==1,'shared navigation missing')
-                    check(page.locator('.gco-site-links a').count()==14,'shared module links missing')
+                    check(page.locator('.gco-site-links a').count()==16,'shared module links missing')
                     check(page.locator('.gco-site-brand').get_attribute('href').startswith('index.html'),'GCO brand home missing')
                     check(page.locator('.gco-skip').count()==1,'skip link missing')
-                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html','visual-intelligence.html','thematic-intelligence.html','spatial-explorer.html') else 0),'active navigation missing')
+                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html','visual-intelligence.html','thematic-intelligence.html','spatial-explorer.html','open-geoatlas.html','coastal-geoatlas.html') else 0),'active navigation missing')
                     loaded=page.evaluate("async()=>{await document.fonts.ready;let a=await document.fonts.load('400 16px GCOGujarati','ગુજરાતી');let b=await document.fonts.load('700 16px GCOGujarati','ગુજરાતી');return a.length>0&&b.length>0&&a.every(x=>x.status==='loaded')&&b.every(x=>x.status==='loaded')}")
                     check(loaded,'Gujarati font did not load')
                     if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-{path.stem}-en.png'),full_page=path.name=='index.html',animations='disabled')
