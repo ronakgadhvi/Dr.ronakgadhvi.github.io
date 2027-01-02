@@ -35,7 +35,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    const label=d.csrDistrict+' / '+d.gu+' — '+(n===null?missing(d):'₹'+amount(n)+' crore, FY 2023–24');
    const marker=svg('g',{'class':'marker'+(selected===d.csrDistrict?' selected':''),'data-csr-point':d.csrDistrict,role:'button',tabindex:0,'aria-label':label,transform:'translate('+x(+d.lon)+','+y(+d.lat)+')'});
    marker.append(svg('title',{},label),svg('circle',{r:9,fill:color,stroke:'#fff','stroke-width':1.8}));marker.addEventListener('click',()=>choose(d.csrDistrict));marker.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(d.csrDistrict);sel.focus();}});group.append(marker);
- const tile=mk('button','','district-tile '+n===null?'unknown':n>100?'high':n>25?'mid':'low');tile.type='button';tile.setAttribute('data-tile',d.csrDistrict);
+ const tile=mk('button','','district-tile '+(n===null?'unknown':n>100?'high':n>25?'mid':'low'));tile.type='button';tile.setAttribute('aria-label',label);tile.setAttribute('data-tile',d.csrDistrict);
  tile.setAttribute('aria-pressed',String(selected===d.csrDistrict));tile.append(mk('span',d.csrDistrict,'tile-en'),mk('span',d.gu,'tile-gu'),mk('strong',n===null?'—':('₹'+amount(n)+' cr'),'tile-value'));
  tile.addEventListener('click',()=>choose(d.csrDistrict));gridTiles.append(tile);
 

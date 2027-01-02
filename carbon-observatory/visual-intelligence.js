@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    marker.append(svg('title',{},d.district+' / '+d.gu+' · '+number(n)+' records'),svg('circle',{r:9,fill:color,stroke:'#fff','stroke-width':1.8}));
    marker.addEventListener('click',()=>choose(d.district));marker.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(d.district);select.focus();}});
    group.append(marker);
- const tile=mk('button','','district-tile '+n>700?'high':n>400?'mid':'low');tile.type='button';tile.setAttribute('data-tile',d.district);
+ const tile=mk('button','','district-tile '+(n>700?'high':n>400?'mid':'low'));tile.type='button';tile.setAttribute('aria-label',d.district+' / '+d.gu+' — '+number(n)+' village records');tile.setAttribute('data-tile',d.district);
  tile.setAttribute('aria-pressed',String(selected===d.district));tile.append(mk('span',d.district,'tile-en'),mk('span',d.gu,'tile-gu'),mk('strong',number(n),'tile-value'));
  tile.addEventListener('click',()=>choose(d.district));gridTiles.append(tile);
 
