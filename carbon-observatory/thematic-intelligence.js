@@ -18,11 +18,15 @@ document.addEventListener('DOMContentLoaded',()=>{
  for(let lat=21;lat<=24;lat++)grid.append(svg('line',{x1:46,x2:644,y1:y(lat),y2:y(lat),stroke:'#b6d7c8','stroke-dasharray':'4 5'}),svg('text',{x:40,y:y(lat)+4,'text-anchor':'end','font-size':13,fill:'#38594a'},lat+'°N'));
  grid.append(svg('text',{x:644,y:20,'text-anchor':'end','font-size':13,fill:'#38594a'},'N ↑'));map.append(grid);
  const group=svg('g',{});map.append(group);
+ const gridTiles=q('csr-tiles'),tilesButton=q('csr-tiles-button'),pointsButton=q('csr-points-button');
+ function viewTiles(show){q('csr-tiles-view').hidden=!show;q('csr-points-view').hidden=show;tilesButton.setAttribute('aria-pressed',String(show));pointsButton.setAttribute('aria-pressed',String(!show));}
+ tilesButton.addEventListener('click',()=>viewTiles(true));pointsButton.addEventListener('click',()=>viewTiles(false));
+
  function choose(name){sel.value=name;search.value='';render();}
  function render(){
   const filter=norm(search.value), selected=sel.value;
   const ordered=[...rows].sort((a,b)=>{const da=a.dataset,db=b.dataset,va=money(da),vb=money(db);if(sort.value==='name')return da.csrDistrict.localeCompare(db.csrDistrict);if(va===null&&vb===null)return da.csrDistrict.localeCompare(db.csrDistrict);if(va===null)return 1;if(vb===null)return -1;return sort.value==='desc'?vb-va:va-vb;});
-  group.replaceChildren();let visible=0,known=0,total=0;
+  group.replaceChildren();gridTiles.replaceChildren();let visible=0,known=0,total=0;
   for(const r of ordered){
    const d=r.dataset, match=(!selected||d.csrDistrict===selected)&&(!filter||norm([d.csrDistrict,d.gu,d.alias].join(' ')).includes(filter));
    r.hidden=!match;r.classList.toggle('selected',selected===d.csrDistrict);tbody.append(r);if(!match)continue;
@@ -31,6 +35,10 @@ document.addEventListener('DOMContentLoaded',()=>{
    const label=d.csrDistrict+' / '+d.gu+' — '+(n===null?missing(d):'₹'+amount(n)+' crore, FY 2023–24');
    const marker=svg('g',{'class':'marker'+(selected===d.csrDistrict?' selected':''),'data-csr-point':d.csrDistrict,role:'button',tabindex:0,'aria-label':label,transform:'translate('+x(+d.lon)+','+y(+d.lat)+')'});
    marker.append(svg('title',{},label),svg('circle',{r:9,fill:color,stroke:'#fff','stroke-width':1.8}));marker.addEventListener('click',()=>choose(d.csrDistrict));marker.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(d.csrDistrict);sel.focus();}});group.append(marker);
+ const tile=mk('button','','district-tile '+n===null?'unknown':n>100?'high':n>25?'mid':'low');tile.type='button';tile.setAttribute('data-tile',d.csrDistrict);
+ tile.setAttribute('aria-pressed',String(selected===d.csrDistrict));tile.append(mk('span',d.csrDistrict,'tile-en'),mk('span',d.gu,'tile-gu'),mk('strong',n===null?'—':('₹'+amount(n)+' cr'),'tile-value'));
+ tile.addEventListener('click',()=>choose(d.csrDistrict));gridTiles.append(tile);
+
   }
   status.textContent=visible+' of 34 district names / 34માંથી '+visible+' જિલ્લા · '+known+' with values / નોંધાયેલ · '+(known?'₹'+amount(total)+' crore reported subtotal / નોંધાયેલ પેટાકુલ':'No reported amount / નોંધાયેલ ખર્ચ નથી');
   detail.replaceChildren();const active=rows.find(r=>r.dataset.csrDistrict===selected&&!r.hidden);

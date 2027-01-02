@@ -13,11 +13,15 @@ document.addEventListener('DOMContentLoaded',()=>{
  grid.append(svg('text',{x:644,y:20,'text-anchor':'end','font-size':13,fill:'#38594a'},'N ↑'));
  map.append(grid);
  const group=svg('g',{});map.append(group);
+ const gridTiles=q('district-tiles'),tilesButton=q('district-tiles-button'),pointsButton=q('district-points-button');
+ function viewTiles(show){q('district-tiles-view').hidden=!show;q('district-points-view').hidden=show;tilesButton.setAttribute('aria-pressed',String(show));pointsButton.setAttribute('aria-pressed',String(!show));}
+ tilesButton.addEventListener('click',()=>viewTiles(true));pointsButton.addEventListener('click',()=>viewTiles(false));
+
  function choose(name){selected=name;select.value=name;search.value='';render();}
  function render(){
   const query=norm(search.value), district=select.value;selected=district;
   const ordered=[...rows].sort((a,b)=>sort.value==='desc'?+b.dataset.count-+a.dataset.count:sort.value==='asc'?+a.dataset.count-+b.dataset.count:a.dataset.district.localeCompare(b.dataset.district));
-  let count=0,total=0;group.replaceChildren();
+  let count=0,total=0;group.replaceChildren();gridTiles.replaceChildren();
   for(const r of ordered){
    const d=r.dataset,match=(!district||d.district===district)&&(!query||norm([d.district,d.gu,d.town,d.townGu,d.alias].join(' ')).includes(query));
    r.hidden=!match;r.classList.toggle('selected',selected===d.district);tbody.append(r);
@@ -28,6 +32,10 @@ document.addEventListener('DOMContentLoaded',()=>{
    marker.append(svg('title',{},d.district+' / '+d.gu+' · '+number(n)+' records'),svg('circle',{r:9,fill:color,stroke:'#fff','stroke-width':1.8}));
    marker.addEventListener('click',()=>choose(d.district));marker.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(d.district);select.focus();}});
    group.append(marker);
+ const tile=mk('button','','district-tile '+n>700?'high':n>400?'mid':'low');tile.type='button';tile.setAttribute('data-tile',d.district);
+ tile.setAttribute('aria-pressed',String(selected===d.district));tile.append(mk('span',d.district,'tile-en'),mk('span',d.gu,'tile-gu'),mk('strong',number(n),'tile-value'));
+ tile.addEventListener('click',()=>choose(d.district));gridTiles.append(tile);
+
   }
   status.textContent=count+' of 34 districts / 34માંથી '+count+' જિલ્લા · '+number(total)+' village records / ગામ નોંધો';
   const active=rows.find(r=>r.dataset.district===selected&&!r.hidden);

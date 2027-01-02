@@ -5,13 +5,13 @@ document.addEventListener('DOMContentLoaded',()=>{
  const nativeSwitch=document.getElementById('lang');
  let preferred=new URLSearchParams(location.search).get('lang')==='gu'?'gu':'en';
  const links=[
- ['index.html','Home','મુખ્ય પૃષ્ઠ'],['visual-intelligence.html','Visual atlas','દૃશ્ય માહિતી'],['thematic-intelligence.html','Sector intelligence','વિષયવાર માહિતી'],['learn.html','Academy','અકાદમી'],
+ ['index.html','Home','મુખ્ય પૃષ્ઠ'],['spatial-explorer.html','Polygon explorer','પોલિગોન નકશા'],['visual-intelligence.html','Visual atlas','દૃશ્ય માહિતી'],['thematic-intelligence.html','Sector intelligence','વિષયવાર માહિતી'],['learn.html','Academy','અકાદમી'],
  ['calculators.html','Calculators','ગણતરીઓ'],['project-roadmap.html','Project roadmap','પ્રોજેક્ટ માર્ગ'],
  ['documentation-toolkit.html','Worksheets','કાર્યપત્રકો'],['research.html','Research','સંશોધન'],['source-clearance.html','Sources','સ્ત્રોતો'],['administrative-integration.html','Administration','વહીવટ'],['data-rights.html','Rights & privacy','હકો અને ગોપનીયતા'],
  ['availability.html','Availability','ઉપલબ્ધતા'],['about.html','About','પરિચય']
  ];
  const b=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
- const notice=b('p','gco-preview-note','V8.13 · Free education · Detailed evidence under review / મફત શિક્ષણ · વિગતવાર પુરાવાની તપાસ ચાલુ');
+ const notice=b('p','gco-preview-note','V8.14 · Free education · Detailed evidence under review / મફત શિક્ષણ · વિગતવાર પુરાવાની તપાસ ચાલુ');
  const navigation=b('nav','gco-site-nav');navigation.setAttribute('aria-label','GCO navigation / GCO વિભાગો');
  const brand=b('a','gco-site-brand');brand.href='index.html';brand.dataset.file='index.html';
  const symbol=b('span','gco-site-mark','GCO');symbol.setAttribute('aria-hidden','true');

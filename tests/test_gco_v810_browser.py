@@ -19,8 +19,8 @@ def run(output,screenshots):
     all_pages=sorted(output.glob('*.html'))
     pages=[p for p in all_pages if 'candidate.js' in p.read_text()]
     held=[p for p in all_pages if p not in pages]
-    assert len(pages)==14 and len(held)==45
-    assert len(list(output.iterdir()))==74
+    assert len(pages)==15 and len(held)==44
+    assert len(list(output.iterdir()))==78
     assert not any(p.suffix not in ('.html','.css','.js','.ttf','.txt') for p in output.iterdir())
     class Handler(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*args):pass
@@ -70,10 +70,10 @@ def run(output,screenshots):
                     check(page.evaluate('localStorage.length===0 && sessionStorage.length===0'), 'unexpected browser storage')
                     check(not ctx.cookies(),'unexpected cookies')
                     check(page.locator('.gco-site-nav').count()==1,'shared navigation missing')
-                    check(page.locator('.gco-site-links a').count()==13,'shared module links missing')
+                    check(page.locator('.gco-site-links a').count()==14,'shared module links missing')
                     check(page.locator('.gco-site-brand').get_attribute('href').startswith('index.html'),'GCO brand home missing')
                     check(page.locator('.gco-skip').count()==1,'skip link missing')
-                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html','visual-intelligence.html','thematic-intelligence.html') else 0),'active navigation missing')
+                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html','visual-intelligence.html','thematic-intelligence.html','spatial-explorer.html') else 0),'active navigation missing')
                     loaded=page.evaluate("async()=>{await document.fonts.ready;let a=await document.fonts.load('400 16px GCOGujarati','ગુજરાતી');let b=await document.fonts.load('700 16px GCOGujarati','ગુજરાતી');return a.length>0&&b.length>0&&a.every(x=>x.status==='loaded')&&b.every(x=>x.status==='loaded')}")
                     check(loaded,'Gujarati font did not load')
                     if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-{path.stem}-en.png'),full_page=path.name=='index.html',animations='disabled')
@@ -97,6 +97,10 @@ def run(output,screenshots):
                 page.locator('#district-search').fill('Sabarkantha')
                 check(page.locator('#district-rows tr:visible').count()==1,'district alias search')
                 check('723' in page.locator('#district-status').inner_text(),'Sabarkantha count')
+                check(page.locator('#district-tiles [data-tile]').count()==1,'filtered district tile')
+                page.locator('#district-tiles [data-tile]').click()
+                check('723' in page.locator('#district-detail').inner_text(),'district tile drilldown')
+                page.locator('#district-points-button').click()
                 page.locator('#district-map [data-point]').click()
                 check('723' in page.locator('#district-detail').inner_text(),'map drilldown')
                 page.locator('#district-reset').click()
@@ -115,6 +119,7 @@ def run(output,screenshots):
                 check(page.locator('#official-maps a[href^="https://stategisportal.nic.in"]').count()==1,'official GIS link missing')
                 check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'dashboard overflow')
                 validate_links(page)
+                page.locator('#district-tiles-button').click()
                 if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-visual-dashboard.png'),full_page=True,animations='disabled')
                 page.goto(base+'thematic-intelligence.html')
                 check(page.locator('[data-sector]:visible').count()==6,'thematic panel coverage')
@@ -123,6 +128,10 @@ def run(output,screenshots):
                 check('2,603.87' in page.locator('#csr-status').inner_text(),'historical district subtotal')
                 page.locator('#csr-search').fill('Sabarkantha')
                 check(page.locator('#csr-rows tr:visible').count()==1 and '13.37' in page.locator('#csr-status').inner_text(),'CSR English alias search')
+                check(page.locator('#csr-tiles [data-tile]').count()==1,'filtered CSR tile')
+                page.locator('#csr-tiles [data-tile]').click()
+                check('13.37' in page.locator('#csr-detail').inner_text(),'CSR tile drilldown')
+                page.locator('#csr-points-button').click()
                 page.locator('#csr-map [data-csr-point]').click()
                 check('13.37' in page.locator('#csr-detail').inner_text(),'CSR point drilldown')
                 page.locator('#csr-reset').click()
@@ -160,7 +169,14 @@ def run(output,screenshots):
                 check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'thematic dashboard overflow')
                 check(not ctx.cookies() and page.evaluate('localStorage.length===0 && sessionStorage.length===0'),'unexpected thematic storage')
                 validate_links(page)
+                page.locator('#csr-tiles-button').click()
                 if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-thematic-dashboard.png'),full_page=True,animations='disabled')
+                page.goto(base+'spatial-explorer.html')
+                check(page.locator('#local-atlas').is_hidden() and page.locator('#atlas-file').is_visible(),'local renderer gate')
+                page.locator('#atlas-file').set_input_files({'name':'invalid.zip','mimeType':'application/zip','buffer':b'not a valid zip'})
+                page.wait_for_function("document.getElementById('atlas-load-status').textContent.includes('Could not open')")
+                check(page.locator('#local-atlas').is_hidden() and page.locator('#atlas-file').is_enabled(),'invalid archive did not fail closed')
+                check(not ctx.cookies() and page.evaluate('localStorage.length===0 && sessionStorage.length===0'),'local loader wrote persistent state')
                 page.goto(base+'availability.html')
                 check(page.locator('.gco-access-grid a').count()==9,'access directory count')
                 check(page.locator('.gco-site-nav a[data-file="availability.html"].gco-held-link').count()==0,'available navigation mislabeled')
@@ -250,7 +266,7 @@ def run(output,screenshots):
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
                 extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
-                check('V8.13 public educational edition' in extracted,'PDF citation version absent')
+                check('V8.14 public educational edition' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')
