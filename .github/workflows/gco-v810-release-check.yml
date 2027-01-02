@@ -1,7 +1,7 @@
-name: GCO V8.11.1 navigation and publication gate
+name: GCO V8.12.1 visual dashboard and publication gate
 on:
   push:
-    branches: [gco-v810-release-candidate, gco-v8111-navigation, main]
+    branches: [gco-v810-release-candidate, gco-v8111-navigation, gco-v8121-visual-intelligence, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,6 +29,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: v8111-education-visual-review-only
+          name: v8121-education-visual-review-only
           path: /tmp/gco-v810-review
           retention-days: 7
