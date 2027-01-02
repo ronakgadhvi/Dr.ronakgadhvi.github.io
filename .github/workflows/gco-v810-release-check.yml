@@ -1,7 +1,7 @@
-name: GCO V8.13 thematic intelligence and publication gate
+name: GCO V8.14 polygon explorer and improved visual intelligence and publication gate
 on:
   push:
-    branches: [gco-v810-release-candidate, gco-v8111-navigation, gco-v8121-visual-intelligence, gco-v813-thematic-intelligence, main]
+    branches: [gco-v810-release-candidate, gco-v8111-navigation, gco-v8121-visual-intelligence, gco-v813-thematic-intelligence, gco-v814-polygon-explorer, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,10 +25,11 @@ jobs:
       - run: |
           python -m pip install playwright pypdf
           python -m playwright install --with-deps chromium
+      - run: python tests/test_gco_v814_local_viewer.py --output carbon-observatory --screenshots /tmp/gco-v810-review
       - run: python tests/test_gco_v810_browser.py --output carbon-observatory --screenshots /tmp/gco-v810-review
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: v813-education-visual-review-only
+          name: v814-education-visual-review-only
           path: /tmp/gco-v810-review
           retention-days: 7
