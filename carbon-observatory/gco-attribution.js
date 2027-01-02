@@ -1,7 +1,7 @@
 /* GCO attribution and download policy. No network, tracking, storage or personal identifiers. */
 (function(root){
   'use strict';
-  const VERSION='V8.12.1 public educational edition';
+  const VERSION='V8.13 public educational edition';
   const BASE='https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/';
   const BRAND='Gujarat Carbon Observatory (GCO) / ગુજરાત કાર્બન ઓબ્ઝર્વેટરી';
   const RIGHTS='GCO attribution identifies the preparation and presentation, not ownership of underlying data or visitor-entered information. Retain the original source credits, licences and limitations. / GCO ઉલ્લેખ તૈયારી અને રજૂઆત દર્શાવે છે, મૂળ ડેટા કે મુલાકાતીએ દાખલ કરેલી માહિતીની માલિકી નહીં. મૂળ સ્ત્રોતના ઉલ્લેખ, લાઇસન્સ અને મર્યાદા જાળવો.';

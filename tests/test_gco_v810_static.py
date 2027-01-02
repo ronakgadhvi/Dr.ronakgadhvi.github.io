@@ -5,8 +5,8 @@ from urllib.parse import urlsplit
 import argparse, hashlib, re, subprocess, json
 
 FONT_HASHES={'NotoSansGujarati-Regular.ttf':'4468a3a24516831874fb4a867b760a22257944584e478d32a97e3c4d4bfc6400','NotoSansGujarati-Bold.ttf':'db2b642c28b021da8cb0f3463bf41376549c850aa718ca863ec3ff5d5df0f2f7','OFL.txt':'0a779413f9d3807a46f67b369b8d0530e3bffeab13c4f11d8cff852253a114a6'}
-PAGES={'index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','about.html','data-rights.html','download-rights.html','availability.html','research.html','source-clearance.html','administrative-integration.html','visual-intelligence.html'}
-EXPECTED=PAGES|{'candidate.css','candidate.js','gco.css','gco-attribution.css','gco-attribution.js','carbon-academy-data.js','project-roadmap-data.js','documentation-toolkit-data.js','v86.css','v86.js','visual-intelligence.js'}|set(FONT_HASHES)
+PAGES={'index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','about.html','data-rights.html','download-rights.html','availability.html','research.html','source-clearance.html','administrative-integration.html','visual-intelligence.html','thematic-intelligence.html'}
+EXPECTED=PAGES|{'candidate.css','candidate.js','gco.css','gco-attribution.css','gco-attribution.js','carbon-academy-data.js','project-roadmap-data.js','documentation-toolkit-data.js','v86.css','v86.js','visual-intelligence.js','thematic-intelligence.js'}|set(FONT_HASHES)
 class Parser(HTMLParser):
     def __init__(self):super().__init__();self.refs=[];self.ids=[];self.js=[];self.capture=False;self.parts=[]
     def handle_starttag(self,tag,attrs):
@@ -22,7 +22,7 @@ class Parser(HTMLParser):
 def run(output):
     out=Path(output).resolve();manifest=json.loads((Path(__file__).resolve().parent.parent/'review/gco-v810-allowlist.json').read_text())
     expected=manifest['files'];assert {p.name for p in out.iterdir()}==set(expected)
-    assert len(expected)==72 and len(manifest['educationalPages'])==13 and len(manifest['heldRoutes'])==45
+    assert len(expected)==74 and len(manifest['educationalPages'])==14 and len(manifest['heldRoutes'])==45
     assert manifest['publicationApproved'] and not manifest['professionalAccessEnabled'] and not manifest['privateDataIncluded']
     for name,digest in expected.items(): assert hashlib.sha256((out/name).read_bytes()).hexdigest()==digest,name
     refs=0;checks=0
@@ -64,6 +64,13 @@ def run(output):
             assert f'href="{href}"' in legacy,(anchor,href)
     assert (out/'research.html').read_text().count('class="gco-brief-links"')==20
     assert all('href="index.html"' in (out/n).read_text() for n in manifest['heldRoutes'])
+    thematic=(out/'thematic-intelligence.html').read_text()
+    assert thematic.count('data-csr-district=')==34
+    values=re.findall(r'data-csr="([0-9.]+)"',thematic)
+    assert len(values)==28 and abs(sum(map(float,values))+103.67-2707.54)<0.01
+    assert thematic.count('data-record-status="missing"')==5 and thematic.count('data-record-status="new"')==1
+    assert all(v in thematic for v in ['74.086','4,549.10','56,723.11','9.704','14.926','1,164.06','2,340.62','−36.39','2024-25 (p)'])
+    assert all(f'id="{v}"' in thematic for v in ['population','csr','energy','agriculture','coastal','carbon','evidence-scope'])
     assert 'SIL'  in (out/'OFL.txt').read_text()
     assert 'Resource URL:' in (out/'gco-attribution.js').read_text()
     assert 'સમૂહ ગ્રામ પંચાયત' in (out/'index.html').read_text()
