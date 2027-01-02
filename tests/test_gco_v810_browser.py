@@ -9,7 +9,7 @@ import re
 import tempfile
 import threading
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, parse_qs
 
 from playwright.sync_api import sync_playwright
 
@@ -212,7 +212,7 @@ def run(output,screenshots):
                     check(card.count()==1,'chapter anchor missing '+anchor)
                     links=card.locator('.gco-brief-links ul a')
                     check(links.count()>=2,'chapter internal links missing '+anchor)
-                    check(all('?lang=gu' in href for href in links.evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')),'chapter Gujarati handoff missing '+anchor)
+                    check(all(parse_qs(urlsplit(href).query).get('lang')==['gu'] for href in links.evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')),'chapter Gujarati handoff missing '+anchor)
                 check(page.locator('#chapter-index a').count()==20,'chapter index incomplete')
                 page.locator('#chapter-index summary').click()
                 page.locator('#chapter-index a[href="#chapter-11"]').click()
@@ -235,7 +235,8 @@ def run(output,screenshots):
                     page.goto(base+anchor+'.html')
                     dest='research.html?lang=gu#'+anchor if w==360 else 'research.html#'+anchor
                     page.locator('a[href='+json.dumps(dest)+']').click()
-                    page.wait_for_url('**/'+dest)
+                    page.wait_for_url(base+dest)
+                    page.wait_for_function("document.documentElement.lang==="+json.dumps('gu' if w==360 else 'en'))
                     check(page.locator('#'+anchor).is_visible(),'legacy chapter destination missing '+anchor)
                     check(page.locator('html').get_attribute('lang')==('gu' if w==360 else 'en'),'legacy chapter language mismatch '+anchor)
                 
