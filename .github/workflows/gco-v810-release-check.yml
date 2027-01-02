@@ -1,7 +1,7 @@
 name: GCO V8.14 polygon explorer and improved visual intelligence and publication gate
 on:
   push:
-    branches: [gco-v810-release-candidate, gco-v8111-navigation, gco-v8121-visual-intelligence, gco-v813-thematic-intelligence, gco-v814-polygon-explorer, main]
+    branches: [gco-v810-release-candidate, gco-v8111-navigation, gco-v8121-visual-intelligence, gco-v813-thematic-intelligence, gco-v814-polygon-explorer, gco-v814-visual-correction, main]
   workflow_dispatch:
 permissions:
   contents: read
