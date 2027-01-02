@@ -274,7 +274,7 @@ def run(output,screenshots):
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
                 extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
-                check('V8.14 public educational edition' in extracted,'PDF citation version absent')
+                check('V8.15 public educational edition' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')
