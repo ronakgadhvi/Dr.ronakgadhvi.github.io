@@ -1,7 +1,7 @@
 /* GCO attribution and download policy. No network, tracking, storage or personal identifiers. */
 (function(root){
   'use strict';
-  const VERSION='V8.10 educational release candidate (not deployed)';
+  const VERSION='V8.11 public educational edition';
   const BASE='https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/carbon-observatory/';
   const BRAND='Gujarat Carbon Observatory (GCO) / ગુજરાત કાર્બન ઓબ્ઝર્વેટરી';
   const RIGHTS='GCO attribution identifies the preparation and presentation, not ownership of underlying data or visitor-entered information. Retain the original source credits, licences and limitations. / GCO ઉલ્લેખ તૈયારી અને રજૂઆત દર્શાવે છે, મૂળ ડેટા કે મુલાકાતીએ દાખલ કરેલી માહિતીની માલિકી નહીં. મૂળ સ્ત્રોતના ઉલ્લેખ, લાઇસન્સ અને મર્યાદા જાળવો.';
@@ -14,8 +14,8 @@
   const LIMIT='Educational or preliminary material; not certification, legal approval or assured credit issuance. / શૈક્ષણિક અથવા પ્રારંભિક સામગ્રી; પ્રમાણન, કાનૂની મંજૂરી કે ક્રેડિટ જારી થવાની ખાતરી નથી.';
   function info(title,path,when=new Date()){
     const safe=/^[a-zA-Z0-9_-]+\.html$/.test(path||'')?path:'index.html';
-    const page=BASE+safe; // Intended publication URL; candidate has not been published.
-    return {publisher:BRAND,title:String(title||'GCO resource'),version:VERSION,generated_utc:when.toISOString(),page,preferred_citation:'Gujarat Carbon Observatory (GCO). ('+when.getUTCFullYear()+'). '+String(title||'GCO resource')+'. '+VERSION+'. Intended publication location (not yet live): '+page+' (prepared '+when.toISOString().slice(0,10)+').',source_rights_policy:'Bundled candidate: data-rights.html (not a production clearance)',reference_context:REF[safe]||['See original source references and limitations on the cited GCO page. / ઉલ્લેખિત GCO પાનાં પર મૂળ સ્ત્રોત અને મર્યાદા જુઓ.'],rights:RIGHTS,limitations:LIMIT};
+    const page=BASE+safe; // Canonical resource URL.
+    return {publisher:BRAND,title:String(title||'GCO resource'),version:VERSION,generated_utc:when.toISOString(),page,preferred_citation:'Gujarat Carbon Observatory (GCO). ('+when.getUTCFullYear()+'). '+String(title||'GCO resource')+'. '+VERSION+'. Resource URL: '+page+' (prepared '+when.toISOString().slice(0,10)+').',source_rights_policy:'Educational edition: data-rights.html',reference_context:REF[safe]||['See original source references and limitations on the cited GCO page. / ઉલ્લેખિત GCO પાનાં પર મૂળ સ્ત્રોત અને મર્યાદા જુઓ.'],rights:RIGHTS,limitations:LIMIT};
   }
   function current(){return info(document.title.split(' | ')[0],location.pathname.split('/').pop());}
   function text(payload,meta){

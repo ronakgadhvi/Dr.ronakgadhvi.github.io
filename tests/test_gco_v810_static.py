@@ -22,7 +22,7 @@ def run(output):
     out=Path(output).resolve();manifest=json.loads((Path(__file__).resolve().parent.parent/'review/gco-v810-allowlist.json').read_text())
     expected=manifest['files'];assert {p.name for p in out.iterdir()}==set(expected)
     assert len(expected)==71 and len(manifest['educationalPages'])==12 and len(manifest['heldRoutes'])==46
-    assert not manifest['publicationApproved'] and not manifest['professionalAccessEnabled'] and not manifest['privateDataIncluded']
+    assert manifest['publicationApproved'] and not manifest['professionalAccessEnabled'] and not manifest['privateDataIncluded']
     for name,digest in expected.items(): assert hashlib.sha256((out/name).read_bytes()).hexdigest()==digest,name
     refs=0;checks=0
     for name in sorted(expected):
@@ -31,7 +31,8 @@ def run(output):
             assert hashlib.sha256(p.read_bytes()).hexdigest()==FONT_HASHES[name];continue
         s=p.read_text()
         if p.suffix=='.html':
-            assert 'noindex,nofollow' in s and "connect-src 'none'" in s and 'no-referrer' in s
+            assert "connect-src 'none'" in s and 'no-referrer' in s
+            assert ('content="index,follow"' if name in manifest['educationalPages'] else 'content="noindex,nofollow"') in s
             if name in manifest['educationalPages']:assert "form-action 'none'" in s and '<script defer src="candidate.js"></script>' in s
             else:assert 'Module under review' in s and '<script' not in s and 'index.html' in s
             h=Parser();h.feed(s)
@@ -48,7 +49,7 @@ def run(output):
             for url in re.findall(r'url\(["\']?([^)"\']+)',s):
                 assert url in FONT_HASHES,(name,url)
     assert 'SIL' in (out/'OFL.txt').read_text()
-    assert 'Intended publication location (not yet live)' in (out/'gco-attribution.js').read_text()
+    assert 'Resource URL:' in (out/'gco-attribution.js').read_text()
     assert 'સમૂહ ગ્રામ પંચાયત' in (out/'index.html').read_text()
     assert 'id="download"' not in (out/'documentation-toolkit.html').read_text()
     assert 'id="print"' in (out/'documentation-toolkit.html').read_text()
@@ -59,6 +60,14 @@ def run(output):
     assert (out/'administrative-integration.html').read_text().count('data-gp=')==4
     assert 'fictional' in (out/'administrative-integration.html').read_text().lower()
     assert not any(re.search(r'\b(?:fetch|XMLHttpRequest|sendBeacon|localStorage|sessionStorage|indexedDB|WebSocket)\s*[.(\[]',p.read_text()) for p in out.iterdir() if p.suffix in ('.html','.js'))
+    from xml.etree import ElementTree as ET
+    ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
+    urls={e.text for e in ET.parse(out.parent/'sitemap.xml').findall('s:url/s:loc',ns)}
+    base='https://ronakgadhvi.github.io/Dr.ronakgadhvi.github.io/'
+    assert urls=={base}|{base+'carbon-observatory/'+n for n in manifest['educationalPages']}
+    assert all(x in (out.parent/'_config.yml').read_text() for x in ['- scripts','- tests','- review'])
+    for p in out.glob('*.html'):
+        assert not re.search(r'<(?:iframe|object|embed|form)\b',p.read_text(),re.I),p.name
     print(json.dumps({'status':'PASS','files':len(expected),'htmlReferences':refs,'javascriptChecks':checks,'fontHashesVerified':3,'rawDataAssets':0,'hashes':{p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.iterdir())}},indent=2))
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--output',type=Path,required=True);run(p.parse_args().output)

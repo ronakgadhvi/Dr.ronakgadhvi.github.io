@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  ['availability.html','Availability','ઉપલબ્ધતા'],['about.html','About','પરિચય']
  ];
  const b=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
- const notice=b('p','gco-preview-note','V8.10 educational release candidate · Not live / શૈક્ષણિક પ્રકાશન પૂર્વરૂપ · ચાલુ નથી');
+ const notice=b('p','gco-preview-note','V8.11 · Free education · Detailed evidence under review / મફત શિક્ષણ · વિગતવાર પુરાવાની તપાસ ચાલુ');
  const navigation=b('nav','gco-site-nav');navigation.setAttribute('aria-label','GCO navigation / GCO વિભાગો');
  const brand=b('a','gco-site-brand');brand.href='index.html';brand.dataset.file='index.html';
  const symbol=b('span','gco-site-mark','GCO');symbol.setAttribute('aria-hidden','true');

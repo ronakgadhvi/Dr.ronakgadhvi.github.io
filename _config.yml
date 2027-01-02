@@ -1,0 +1,6 @@
+exclude:
+  - scripts
+  - tests
+  - review
+  - Gemfile
+  - Gemfile.lock

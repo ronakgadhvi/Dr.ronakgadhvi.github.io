@@ -1,4 +1,4 @@
-"""V8.10 actual browser and bilingual/visual checks. Never targets live Pages."""
+"""V8.11 actual browser and bilingual/visual checks. Never targets live Pages."""
 import argparse
 import os
 import functools
@@ -60,7 +60,7 @@ def run(output,screenshots):
                     page.wait_for_load_state('networkidle')
                     check(page.locator('.gco-preview-note').count()==1,'missing preview marker')
                     check(page.locator('#gco-cite-panel').count()==1,'missing attribution')
-                    check(page.locator('meta[name=robots]').get_attribute('content')=='noindex,nofollow','noindex missing')
+                    check(page.locator('meta[name=robots]').get_attribute('content')=='index,follow','public education indexing policy missing')
                     check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),f'{path.name}: horizontal overflow {w}')
                     check(page.evaluate('localStorage.length===0 && sessionStorage.length===0'), 'unexpected browser storage')
                     check(not ctx.cookies(),'unexpected cookies')
@@ -76,6 +76,7 @@ def run(output,screenshots):
                     page.goto(base+path.name,wait_until='load')
                     check(page.locator('h1').inner_text().startswith('Module under review'),'held route not marked')
                     check(page.locator('script').count()==0,'held route has scripts')
+                    check(page.locator('meta[name=robots]').get_attribute('content')=='noindex,nofollow','held route must not be indexed')
                     check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'held route overflow')
                     validate_links(page)
                 page.goto(base+'availability.html')
@@ -164,7 +165,7 @@ def run(output,screenshots):
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
                 extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
-                check('V8.10 educational release candidate' in extracted,'PDF citation version absent')
+                check('V8.11 public educational edition' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')

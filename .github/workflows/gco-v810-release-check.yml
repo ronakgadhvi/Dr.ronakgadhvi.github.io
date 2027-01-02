@@ -1,7 +1,7 @@
-name: GCO V8.10 isolated release candidate
+name: GCO V8.11 publication gate
 on:
   push:
-    branches: [gco-v810-release-candidate]
+    branches: [gco-v810-release-candidate, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,6 +17,11 @@ jobs:
         with:
           python-version: '3.12'
       - run: python tests/test_gco_v810_static.py --output carbon-observatory
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+      - run: python tests/test_gco_v811_built_site.py --site _site
       - run: |
           python -m pip install playwright pypdf
           python -m playwright install --with-deps chromium
@@ -24,6 +29,6 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: success()
         with:
-          name: v810-education-visual-review-only
+          name: v811-education-visual-review-only
           path: /tmp/gco-v810-review
           retention-days: 7
