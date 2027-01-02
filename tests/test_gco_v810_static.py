@@ -5,8 +5,8 @@ from urllib.parse import urlsplit
 import argparse, hashlib, re, subprocess, json
 
 FONT_HASHES={'NotoSansGujarati-Regular.ttf':'4468a3a24516831874fb4a867b760a22257944584e478d32a97e3c4d4bfc6400','NotoSansGujarati-Bold.ttf':'db2b642c28b021da8cb0f3463bf41376549c850aa718ca863ec3ff5d5df0f2f7','OFL.txt':'0a779413f9d3807a46f67b369b8d0530e3bffeab13c4f11d8cff852253a114a6'}
-PAGES={'index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','about.html','data-rights.html','download-rights.html','availability.html','research.html','source-clearance.html','administrative-integration.html'}
-EXPECTED=PAGES|{'candidate.css','candidate.js','gco.css','gco-attribution.css','gco-attribution.js','carbon-academy-data.js','project-roadmap-data.js','documentation-toolkit-data.js','v86.css','v86.js'}|set(FONT_HASHES)
+PAGES={'index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','about.html','data-rights.html','download-rights.html','availability.html','research.html','source-clearance.html','administrative-integration.html','visual-intelligence.html'}
+EXPECTED=PAGES|{'candidate.css','candidate.js','gco.css','gco-attribution.css','gco-attribution.js','carbon-academy-data.js','project-roadmap-data.js','documentation-toolkit-data.js','v86.css','v86.js','visual-intelligence.js'}|set(FONT_HASHES)
 class Parser(HTMLParser):
     def __init__(self):super().__init__();self.refs=[];self.ids=[];self.js=[];self.capture=False;self.parts=[]
     def handle_starttag(self,tag,attrs):
@@ -22,7 +22,7 @@ class Parser(HTMLParser):
 def run(output):
     out=Path(output).resolve();manifest=json.loads((Path(__file__).resolve().parent.parent/'review/gco-v810-allowlist.json').read_text())
     expected=manifest['files'];assert {p.name for p in out.iterdir()}==set(expected)
-    assert len(expected)==71 and len(manifest['educationalPages'])==12 and len(manifest['heldRoutes'])==46
+    assert len(expected)==72 and len(manifest['educationalPages'])==13 and len(manifest['heldRoutes'])==45
     assert manifest['publicationApproved'] and not manifest['professionalAccessEnabled'] and not manifest['privateDataIncluded']
     for name,digest in expected.items(): assert hashlib.sha256((out/name).read_bytes()).hexdigest()==digest,name
     refs=0;checks=0

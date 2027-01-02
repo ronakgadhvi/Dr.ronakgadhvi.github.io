@@ -40,3 +40,6 @@ Only 12 educational/policy HTML pages are indexable. All 46 held HTML notices re
 
 ## V8.11.1 link regression correction
 All 20 approved study briefs have stable anchors, related GCO resource links and exact bilingual links from the legacy withheld chapter routes. All 12 Academy lessons route to specific educational modules or clearly marked review notices. The 46 withheld routes still contain no data and are noindex. The current release scope, licensing holds and privacy policy are unchanged.
+
+## V8.12.1 public dashboard
+Approved scope: original district-level LGD aggregates (34 districts, 19,205 village records, 29 Dec 2026), statewide GP aggregates supplied by project owner, published state-level FSI and wetland numerical facts, and 34 rounded approximate public town/station reference points. All original source maps and GIS records remain excluded. GeoNames attribution, Wikidata licensing and other source links displayed; map is a point plot, not geometry/centroids. Official NIC viewer and SOI 2026 maps are links only; SOI map reproduction requires written permission and Vav-Tharad boundary awaits state verification. No external runtime requests, user data, private records, subscription or payment. Prior private material and detailed rights gate remain held. Deployment requires static, built-artifact and browser tests to pass.

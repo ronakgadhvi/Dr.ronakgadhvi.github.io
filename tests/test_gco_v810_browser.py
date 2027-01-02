@@ -19,8 +19,8 @@ def run(output,screenshots):
     all_pages=sorted(output.glob('*.html'))
     pages=[p for p in all_pages if 'candidate.js' in p.read_text()]
     held=[p for p in all_pages if p not in pages]
-    assert len(pages)==12 and len(held)==46
-    assert len(list(output.iterdir()))==71
+    assert len(pages)==13 and len(held)==45
+    assert len(list(output.iterdir()))==72
     assert not any(p.suffix not in ('.html','.css','.js','.ttf','.txt') for p in output.iterdir())
     class Handler(http.server.SimpleHTTPRequestHandler):
         def log_message(self,*args):pass
@@ -70,10 +70,10 @@ def run(output,screenshots):
                     check(page.evaluate('localStorage.length===0 && sessionStorage.length===0'), 'unexpected browser storage')
                     check(not ctx.cookies(),'unexpected cookies')
                     check(page.locator('.gco-site-nav').count()==1,'shared navigation missing')
-                    check(page.locator('.gco-site-links a').count()==11,'shared module links missing')
+                    check(page.locator('.gco-site-links a').count()==12,'shared module links missing')
                     check(page.locator('.gco-site-brand').get_attribute('href').startswith('index.html'),'GCO brand home missing')
                     check(page.locator('.gco-skip').count()==1,'skip link missing')
-                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html') else 0),'active navigation missing')
+                    check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html','visual-intelligence.html') else 0),'active navigation missing')
                     loaded=page.evaluate("async()=>{await document.fonts.ready;let a=await document.fonts.load('400 16px GCOGujarati','ગુજરાતી');let b=await document.fonts.load('700 16px GCOGujarati','ગુજરાતી');return a.length>0&&b.length>0&&a.every(x=>x.status==='loaded')&&b.every(x=>x.status==='loaded')}")
                     check(loaded,'Gujarati font did not load')
                     if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-{path.stem}-en.png'),full_page=path.name=='index.html',animations='disabled')
@@ -90,8 +90,34 @@ def run(output,screenshots):
                     check(page.locator('meta[name=robots]').get_attribute('content')=='noindex,nofollow','held route must not be indexed')
                     check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'held route overflow')
                     validate_links(page)
+                page.goto(base+'visual-intelligence.html')
+                check(page.locator('#district-rows tr:visible').count()==34,'district rows missing')
+                check(page.locator('#district-map [data-point]').count()==34,'district map points missing')
+                check('19,205' in page.locator('#district-status').inner_text(),'state total mismatch')
+                page.locator('#district-search').fill('Sabarkantha')
+                check(page.locator('#district-rows tr:visible').count()==1,'district alias search')
+                check('723' in page.locator('#district-status').inner_text(),'Sabarkantha count')
+                page.locator('#district-map [data-point]').click()
+                check('723' in page.locator('#district-detail').inner_text(),'map drilldown')
+                page.locator('#district-reset').click()
+                page.locator('#district-search').fill('સાબરકાંઠા')
+                check(page.locator('#district-rows tr:visible').count()==1,'Gujarati search')
+                page.locator('#district-reset').click()
+                page.locator('#district-select').select_option('Vav-Tharad')
+                check('418' in page.locator('#district-detail').inner_text(),'Vav-Tharad selected')
+                page.locator('#district-reset').click()
+                page.locator('#district-sort').select_option('desc')
+                check(page.locator('#district-rows tr').first.get_attribute('data-district')=='Kachchh','district sort')
+                page.locator('#visual-theme').select_option('forest')
+                check(page.locator('#forest').is_visible() and not page.locator('#districts').is_visible(),'theme filter')
+                page.locator('#visual-theme').select_option('all')
+                check(page.locator('#districts').is_visible() and page.locator('#wetland').is_visible(),'reset theme')
+                check(page.locator('#official-maps a[href^="https://stategisportal.nic.in"]').count()==1,'official GIS link missing')
+                check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'dashboard overflow')
+                validate_links(page)
+                if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-visual-dashboard.png'),full_page=True,animations='disabled')
                 page.goto(base+'availability.html')
-                check(page.locator('.gco-access-grid a').count()==7,'access directory count')
+                check(page.locator('.gco-access-grid a').count()==8,'access directory count')
                 check(page.locator('.gco-site-nav a[data-file="availability.html"].gco-held-link').count()==0,'available navigation mislabeled')
                 page.locator('.gco-language-choice button[data-lang="gu"]').click()
                 check(page.locator('.gco-access-grid a').first.get_attribute('href')=='learn.html?lang=gu','availability Gujarati handoff failed')
@@ -179,7 +205,7 @@ def run(output,screenshots):
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
                 extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
-                check('V8.11.1 public educational edition' in extracted,'PDF citation version absent')
+                check('V8.12.1 public educational edition' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')
