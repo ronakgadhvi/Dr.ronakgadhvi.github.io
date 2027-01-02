@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  ['availability.html','Availability','ઉપલબ્ધતા'],['about.html','About','પરિચય']
  ];
  const b=(tag,cls,text)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text)n.textContent=text;return n};
- const notice=b('p','gco-preview-note','V8.11 · Free education · Detailed evidence under review / મફત શિક્ષણ · વિગતવાર પુરાવાની તપાસ ચાલુ');
+ const notice=b('p','gco-preview-note','V8.11.1 · Free education · Detailed evidence under review / મફત શિક્ષણ · વિગતવાર પુરાવાની તપાસ ચાલુ');
  const navigation=b('nav','gco-site-nav');navigation.setAttribute('aria-label','GCO navigation / GCO વિભાગો');
  const brand=b('a','gco-site-brand');brand.href='index.html';brand.dataset.file='index.html';
  const symbol=b('span','gco-site-mark','GCO');symbol.setAttribute('aria-hidden','true');
@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    for(const a of navigation.querySelectorAll('a[data-file]')){const target=a.dataset.file+(preferred==='gu'?'?lang=gu':'');if(a.getAttribute('href')!==target)a.href=target}
    for(const button of choices.querySelectorAll('button'))button.setAttribute('aria-pressed',String(button.dataset.lang===preferred));
    for(const a of document.querySelectorAll('a[href^="availability.html"]'))if(!a.closest('.gco-site-nav')&&!a.hasAttribute('data-access-overview'))a.classList.add('gco-held-link');
-   for(const a of document.querySelectorAll('[data-gco-module]')){const target=a.dataset.gcoModule+(preferred==='gu'?'?lang=gu':'');if(a.getAttribute('href')!==target)a.href=target}
+   for(const a of document.querySelectorAll('[data-gco-module]')){const [dest,fragment]=a.dataset.gcoModule.split('#');const target=dest+(preferred==='gu'?(dest.includes('?')?'&':'?')+'lang=gu':'')+(fragment?'#'+fragment:'');if(a.getAttribute('href')!==target)a.href=target}
  }
  body.prepend(notice,navigation);
  if(main){if(!main.id)main.id='gco-main';main.tabIndex=-1;const skip=b('a','gco-skip','Skip to content / મુખ્ય સામગ્રી પર જાઓ');skip.href='#'+main.id;body.prepend(skip)}

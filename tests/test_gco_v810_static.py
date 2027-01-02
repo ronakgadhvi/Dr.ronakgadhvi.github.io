@@ -8,9 +8,10 @@ FONT_HASHES={'NotoSansGujarati-Regular.ttf':'4468a3a24516831874fb4a867b760a22257
 PAGES={'index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','about.html','data-rights.html','download-rights.html','availability.html','research.html','source-clearance.html','administrative-integration.html'}
 EXPECTED=PAGES|{'candidate.css','candidate.js','gco.css','gco-attribution.css','gco-attribution.js','carbon-academy-data.js','project-roadmap-data.js','documentation-toolkit-data.js','v86.css','v86.js'}|set(FONT_HASHES)
 class Parser(HTMLParser):
-    def __init__(self):super().__init__();self.refs=[];self.js=[];self.capture=False;self.parts=[]
+    def __init__(self):super().__init__();self.refs=[];self.ids=[];self.js=[];self.capture=False;self.parts=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if "id" in a:self.ids.append(a["id"])
         for k in ('href','src','action','data'):
             if k in a:self.refs.append((tag,a[k]))
         if tag=='script' and 'src' not in a:self.capture=True;self.parts=[]
@@ -37,10 +38,16 @@ def run(output):
             else:assert 'Module under review' in s and '<script' not in s and 'index.html' in s
             h=Parser();h.feed(s)
             for tag,url in h.refs:
-                if url.startswith('#'):continue
+                if url.startswith('#'):
+                    assert url[1:] in h.ids,(name,url,"missing local fragment")
+                    refs+=1;continue
                 r=urlsplit(url)
                 if r.scheme:assert tag=='a' and r.scheme=='https',(name,tag,url)
-                else:assert not r.path.startswith('/') and (out/r.path).is_file(),(name,tag,url)
+                else:
+                    assert not r.path.startswith('/') and (out/r.path).is_file(),(name,tag,url)
+                    if r.fragment:
+                        target=Parser();target.feed((out/r.path).read_text())
+                        assert r.fragment in target.ids,(name,url,"missing destination fragment")
                 refs+=1
             for script in h.js:subprocess.run(['node','--check','-'],input=script,text=True,check=True,capture_output=True);checks+=1
         elif p.suffix=='.js':
@@ -48,7 +55,16 @@ def run(output):
         elif p.suffix=='.css':
             for url in re.findall(r'url\(["\']?([^)"\']+)',s):
                 assert url in FONT_HASHES,(name,url)
-    assert 'SIL' in (out/'OFL.txt').read_text()
+    for i in range(1,21):
+        anchor=f"chapter-{i:02}"
+        research=(out/'research.html').read_text()
+        assert f'id="{anchor}"' in research and f'href="#{anchor}"' in research, anchor
+        legacy=(out/f'{anchor}.html').read_text()
+        for href in (f'research.html#{anchor}',f'research.html?lang=gu#{anchor}'):
+            assert f'href="{href}"' in legacy,(anchor,href)
+    assert (out/'research.html').read_text().count('class="gco-brief-links"')==20
+    assert all('href="index.html"' in (out/n).read_text() for n in manifest['heldRoutes'])
+    assert 'SIL'  in (out/'OFL.txt').read_text()
     assert 'Resource URL:' in (out/'gco-attribution.js').read_text()
     assert 'સમૂહ ગ્રામ પંચાયત' in (out/'index.html').read_text()
     assert 'id="download"' not in (out/'documentation-toolkit.html').read_text()

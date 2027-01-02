@@ -34,12 +34,17 @@ def run(output,screenshots):
         assertions+=1
     def validate_links(page):
         for href in page.locator('a[href],link[href],script[src]').evaluate_all('(els)=>els.map(e=>e.getAttribute("href")||e.getAttribute("src"))'):
-            if not href or href.startswith('#'):continue
+            if not href:continue
+            if href.startswith('#'):
+                check(page.locator('[id='+json.dumps(href[1:])+']').count()==1,'missing current fragment: '+href)
+                continue
             p=urlsplit(href)
             if p.scheme:
                 check(p.scheme=='https','external link not HTTPS: '+href)
             else:
                 check(not p.path.startswith('/') and (output/p.path).is_file(),'missing local link: '+href)
+                if p.fragment:
+                    check(re.search(r'\bid=[\"\']'+re.escape(p.fragment)+r'[\"\']',(output/p.path).read_text()) is not None,'missing target fragment: '+href)
     try:
         with sync_playwright() as pw:
             browser=pw.chromium.launch(args=['--no-sandbox'], **({'executable_path':os.environ['GCO_CHROMIUM']} if os.environ.get('GCO_CHROMIUM') else {}))
@@ -66,6 +71,7 @@ def run(output,screenshots):
                     check(not ctx.cookies(),'unexpected cookies')
                     check(page.locator('.gco-site-nav').count()==1,'shared navigation missing')
                     check(page.locator('.gco-site-links a').count()==11,'shared module links missing')
+                    check(page.locator('.gco-site-brand').get_attribute('href').startswith('index.html'),'GCO brand home missing')
                     check(page.locator('.gco-skip').count()==1,'skip link missing')
                     check(page.locator('.gco-site-links a[aria-current="page"]').count() == (1 if path.name in ('index.html','learn.html','calculators.html','project-roadmap.html','documentation-toolkit.html','data-rights.html','about.html','research.html','source-clearance.html','administrative-integration.html','availability.html') else 0),'active navigation missing')
                     loaded=page.evaluate("async()=>{await document.fonts.ready;let a=await document.fonts.load('400 16px GCOGujarati','ગુજરાતી');let b=await document.fonts.load('700 16px GCOGujarati','ગુજરાતી');return a.length>0&&b.length>0&&a.every(x=>x.status==='loaded')&&b.every(x=>x.status==='loaded')}")
@@ -76,6 +82,11 @@ def run(output,screenshots):
                     page.goto(base+path.name,wait_until='load')
                     check(page.locator('h1').inner_text().startswith('Module under review'),'held route not marked')
                     check(page.locator('script').count()==0,'held route has scripts')
+                    for dest in ('index.html','learn.html','research.html','source-clearance.html'):
+                        check(page.locator('a[href='+json.dumps(dest)+']').count()>0,'held route missing GCO link: '+dest)
+                    if path.stem.startswith('chapter-'):
+                        for dest in ('research.html#'+path.stem,'research.html?lang=gu#'+path.stem):
+                            check(page.locator('a[href='+json.dumps(dest)+']').count()==1,'chapter handoff missing: '+dest)
                     check(page.locator('meta[name=robots]').get_attribute('content')=='noindex,nofollow','held route must not be indexed')
                     check(page.evaluate('document.documentElement.scrollWidth <= innerWidth+1'),'held route overflow')
                     validate_links(page)
@@ -95,9 +106,12 @@ def run(output,screenshots):
                 page.locator('#lang').click()
                 check(page.locator('html').get_attribute('lang')=='en','English navigation toggle failed')
                 check(page.locator('#steps button').count()==12,'academy count')
+                check(page.locator('#research').get_attribute('href')=='research.html','Academy research link misdirected')
                 for i in range(12):
                     page.locator('#steps button').nth(i).click()
                     check(page.locator('#lessonTitle').inner_text().strip(),'lesson missing')
+                    check(page.locator('#internal a').count()>0,'lesson GCO link missing')
+                    check(page.locator('#internal a[href^="availability.html"]').count()==0,'generic availability misdirection')
                     check(page.locator('#options button').count()>=2,'quiz missing')
                     page.locator('#options button').first.click()
                     check(page.locator('#feedback').inner_text().strip(),'quiz feedback missing')
@@ -165,7 +179,7 @@ def run(output,screenshots):
                 reader=PdfReader(str(screenshots/f'{w}-worksheet-pack.pdf'))
                 check(len(reader.pages)>=8,'PDF pages missing')
                 extracted=' '.join(pg.extract_text() or '' for pg in reader.pages)
-                check('V8.11 public educational edition' in extracted,'PDF citation version absent')
+                check('V8.11.1 public educational edition' in extracted,'PDF citation version absent')
                 for pg in reader.pages:
                     check('GCO' in (pg.extract_text() or ''),'PDF page missing brand mark')
                 page.emulate_media(media='screen')
@@ -183,14 +197,28 @@ def run(output,screenshots):
                 page.locator('#filter').select_option('Industry')
                 check(page.locator('.tool:visible').count()==3,'category filter failed')
                 page.goto(base+'learn.html')
-                page.locator('a[href^="availability.html"]:visible').first.click()
-                check(page.url.startswith(base+'availability.html'),'held link not isolated')
+                page.locator('#steps button').nth(4).click()
+                page.locator('#internal a[href^="district-atlas.html"]').click()
+                check(page.url.startswith(base+'district-atlas.html'),'held atlas link not isolated')
                 page.wait_for_load_state('networkidle')
                 # Regression of the three newly restored original modules.
                 page.goto(base+'research.html?lang=gu')
                 page.wait_for_load_state('networkidle')
                 page.wait_for_function("document.documentElement.lang==='gu'")
                 check(page.locator('[data-chapter]:visible').count()==20,'brief count')
+                for i in range(1,21):
+                    anchor=f'chapter-{i:02}'
+                    card=page.locator('#'+anchor)
+                    check(card.count()==1,'chapter anchor missing '+anchor)
+                    links=card.locator('.gco-brief-links ul a')
+                    check(links.count()>=2,'chapter internal links missing '+anchor)
+                    check(all('?lang=gu' in href for href in links.evaluate_all('(els)=>els.map(e=>e.getAttribute("href"))')),'chapter Gujarati handoff missing '+anchor)
+                check(page.locator('#chapter-index a').count()==20,'chapter index incomplete')
+                page.locator('#chapter-index summary').click()
+                page.locator('#chapter-index a[href="#chapter-11"]').click()
+                check(page.url.endswith('#chapter-11'),'chapter index navigation failed')
+                check(page.locator('#chapter-11').is_visible(),'chapter target hidden')
+                validate_links(page)
                 check(re.search('[\u0a80-\u0aff]',page.locator('[data-chapter] h2').first.inner_text()),'Gujarati chapter title missing')
                 if w in (360,1440):page.screenshot(path=str(screenshots/f'{w}-research-gu.png'),animations='disabled')
                 page.locator('#lang').click()
@@ -199,6 +227,18 @@ def run(output,screenshots):
                 check(page.locator('[data-chapter]:visible').count()==1,'research filter')
                 page.locator('#v86-search').fill('no match xyz')
                 check(page.locator('[data-chapter]:visible').count()==0,'research empty state')
+                page.locator('#chapter-index a[href="#chapter-11"]').click()
+                check(page.locator('#chapter-11').is_visible(),'filtered chapter index failed')
+                # Click the actual legacy link and ensure language and fragment are honored.
+                for i in range(1,21):
+                    anchor=f'chapter-{i:02}'
+                    page.goto(base+anchor+'.html')
+                    dest='research.html?lang=gu#'+anchor if w==360 else 'research.html#'+anchor
+                    page.locator('a[href='+json.dumps(dest)+']').click()
+                    page.wait_for_url('**/'+dest)
+                    check(page.locator('#'+anchor).is_visible(),'legacy chapter destination missing '+anchor)
+                    check(page.locator('html').get_attribute('lang')==('gu' if w==360 else 'en'),'legacy chapter language mismatch '+anchor)
+                
                 page.goto(base+'source-clearance.html?lang=gu')
                 page.wait_for_load_state('networkidle')
                 page.wait_for_function("document.documentElement.lang==='gu'")

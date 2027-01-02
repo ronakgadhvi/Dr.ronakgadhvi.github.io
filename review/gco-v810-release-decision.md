@@ -37,3 +37,6 @@ This branch contains only public-review-safe candidate content and metadata. It 
 
 ## V8.11 publication guard
 Only 12 educational/policy HTML pages are indexable. All 46 held HTML notices retain noindex/nofollow. Jekyll excludes scripts, tests and review from hosted files. Source links are voluntary navigation, not imported datasets. The guard is read-only and verifies every GCO artifact file by SHA-256. It is a diagnostic gate, not repository-level branch protection. GitHub Pages may retain standard hosting logs; no promise of absolute privacy or jurisdictional compliance. Opening the limited release does not close issue #21.
+
+## V8.11.1 link regression correction
+All 20 approved study briefs have stable anchors, related GCO resource links and exact bilingual links from the legacy withheld chapter routes. All 12 Academy lessons route to specific educational modules or clearly marked review notices. The 46 withheld routes still contain no data and are noindex. The current release scope, licensing holds and privacy policy are unchanged.
