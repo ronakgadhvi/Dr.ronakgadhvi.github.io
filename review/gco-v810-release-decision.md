@@ -56,3 +56,6 @@ Checked 2027-01-02. Approved scope is independently constructed charts of select
 
 ### V8.14 visual correction
 Live inspection identified a JavaScript class-selection precedence error. Parenthesized the classifier for both district tiles and CSR tiles, added readable accessibility labels and explicit browser checks for correct visual class and flex layout. No new data.
+
+## V8.15 — recovered V4.1B7 geographic and coastal atlas
+Public pages are code only. A holder of an authorized V4.1B7 local archive can reopen both original atlas datasets in memory via two SHA-256-pinned ZIP entries; archived scripts are not executed. No network, upload, storage, or data-export feature. Recoverable historical groups: 34 districts, 283 talukas, 18,004 matched villages, land-cover composition from ESA WorldCover 2021; not current certified boundaries, ownership, population or parcel records. The earlier coastal research overlays were limited to three districts, with 16 district directory entries; source was third-party NCSCM-attributed and not approved CZMP. Regulatory categories overlap, and mangrove village colouring is not a pixel map. Missing ownership / revenue / Panchayat / gauchar values are not fabricated. Source clearance and production restrictions remain in force. Actual local archive test uses a DOM/SVG stub; browser release CI uses a synthetic dataset only.
